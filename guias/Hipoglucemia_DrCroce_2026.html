@@ -869,7 +869,7 @@ p { margin-bottom: 10px; }
 </tr>
 <tr style="background:var(--blue-bg);">
 <td><strong>Alcohol en sangre detectable + paciente desnutrido</strong></td>
-<td>No dar glucagón. Solo dextrosa IV. Tiamina 100mg IV ANTES de dextrosa.</td>
+<td>No dar glucagón. Solo dextrosa IV, sin demora. Tiamina IV en el mismo acto (no retrasar la dextrosa por esperarla).</td>
 <td>✅ Sí — cambio de protocolo</td>
 </tr>
 <tr style="background:var(--purple-bg);">
@@ -1508,7 +1508,7 @@ p { margin-bottom: 10px; }
             • Insulinoma → cirugía electiva + diazóxido transitorio<br/>
             • Sulfonilurea → octreotida + hospitalización 24-48h<br/>
             • Insuf. suprarrenal → hidrocortisona sistémica<br/>
-            • Alcohol → glucosa + tiamina 100mg IV (siempre antes de glucosa)</p>
+            • Alcohol → glucosa IV inmediata + tiamina IV simultánea</p>
 </div>
 </div>
 </div>
@@ -1546,11 +1546,11 @@ p { margin-bottom: 10px; }
 </div>
 <div class="card-body">
 <div class="alert alert-red">
-<strong>🚨 REGLA ABSOLUTA:</strong> En paciente alcohólico o con desnutrición severa: SIEMPRE administrar Tiamina (Vitamina B1) 100mg IV ANTES de la dextrosa. La dextrosa sin tiamina puede precipitar encefalopatía de Wernicke irreversible.
+<strong>🚨 REGLA:</strong> En paciente alcohólico o con desnutrición severa, la hipoglucemia se corrige de inmediato y la tiamina (vitamina B1) se administra en el mismo momento o lo antes posible. No hay evidencia de que un bolo único de dextrosa precipite Wernicke; el riesgo está en cargas de glucosa prolongadas sin tiamina, mientras que retrasar la dextrosa causa daño neurológico seguro. Si se sospecha Wernicke: tiamina 200–500 mg IV c/8h.
         </div>
 <div class="protocol-step">
 <div class="step-number s-orange">1</div>
-<div class="step-content"><h4>Tiamina 100mg IV lento (5 min)</h4></div>
+<div class="step-content"><h4>Tiamina 100 mg IV junto con la dextrosa (200–500 mg c/8h si sospecha de Wernicke)</h4></div>
 </div>
 <div class="step-connector"></div>
 <div class="protocol-step">
@@ -1842,19 +1842,19 @@ p { margin-bottom: 10px; }
 <strong>🔵 Presentación:</strong> Masculino, 24 años, sin diabetes. Encontrado en vía pública inconsciente. Aliento etílico. Glasgow 8/15. Glucemia: 32 mg/dL. Paramédicos administran dextrosa 33% 50 mL IV. El paciente despierta, luego de 2h vuelve a presentar hipoglucemia (38 mg/dL).
         </div>
 <div class="alert alert-red">
-<strong>🚨 Error identificado:</strong> No se administró tiamina antes de la dextrosa. Además, el glucagón no hubiera funcionado: el alcohol depleta el glucógeno hepático → sin sustrato para glucogenólisis. La hipoglucemia recurrió porque no se inició infusión de mantenimiento.
+<strong>🚨 Error identificado:</strong> No se administró tiamina junto con la dextrosa. Además, el glucagón no hubiera funcionado: el alcohol depleta el glucógeno hepático → sin sustrato para glucogenólisis. La hipoglucemia recurrió porque no se inició infusión de mantenimiento.
         </div>
 <h4 style="margin:12px 0 8px;">Manejo correcto:</h4>
 <ul>
-<li>Tiamina 100mg IV → PRIMERO</li>
-<li>Dextrosa 33% 50mL IV</li>
+<li>Dextrosa 33% 50mL IV de inmediato</li>
+<li>Tiamina 100mg IV en el mismo acto</li>
 <li>Iniciar infusión D10% a 80-100 mL/h hasta que el paciente pueda comer</li>
 <li>Monitoreo glucémico c/1h</li>
 <li>Descartar traumatismo craneoencefálico concomitante</li>
 <li>Evaluar cetoacidosis alcohólica (pH, bicarbonato, cetonas)</li>
 </ul>
 <div class="alert alert-blue">
-<strong>🎓 Lección:</strong> El mecanismo del alcohol es dual: (1) inhibe gluconeogénesis al consumir NAD⁺, y (2) depleta glucógeno. Por tanto, la hipoglucemia alcohólica solo responde a glucosa exógena, no al glucagón. La tiamina es obligatoria antes de cualquier carga de glucosa.
+<strong>🎓 Lección:</strong> El mecanismo del alcohol es dual: (1) inhibe gluconeogénesis al consumir NAD⁺, y (2) depleta glucógeno. Por tanto, la hipoglucemia alcohólica solo responde a glucosa exógena, no al glucagón. La tiamina es obligatoria en estos pacientes, administrada junto con la glucosa y sin retrasarla.
         </div>
 </div>
 </div>
@@ -2204,10 +2204,10 @@ var quizData = {
      opts:["Dumping gástrico tardío con hipoglucemia reactiva, mediado por hipersecreción de GLP-1 post-prandial","Hipoglucemia en ayuno por insulinoma","Déficit de glucagón por resección pancreática accidental","Resistencia periférica a insulina con hiperinsulinemia compensatoria"],
      correct:0,
      feedback:"La hipoglucemia hiperinsulinémica post-bariátrica es característica del bypass gástrico en Y de Roux. El tránsito acelerado hacia el yeyuno produce un pico masivo de GLP-1, que estimula hipersecreción de insulina postprandial exagerada. Ocurre típicamente 2-3 horas post-ingesta. La histología puede mostrar nesidioblastosis. El tratamiento incluye modificación dietética (comidas pequeñas frecuentes, evitar carbohidratos simples) y a veces octreotida o diazóxido."},
-    {q:"Paciente alcohólico crónico, 38 años, sin diabetes. Encontrado inconsciente. Glucemia: 29 mg/dL. El médico de urgencias administra dextrosa 33% 50mL IV sin tiamina previa. ¿Cuál es el riesgo principal de esta conducta?",
+    {q:"Paciente alcohólico crónico, 38 años, sin diabetes. Encontrado inconsciente. Glucemia: 29 mg/dL. El médico de urgencias administra dextrosa 33% 50mL IV y luego deja infusión glucosada sin indicar tiamina. ¿Cuál es el riesgo principal de esta conducta?",
      opts:["Hiperglucemia de rebote severa","Encefalopatía de Wernicke por agotamiento agudo de tiamina","Edema cerebral por hiperosmolaridad","Hipocalemia severa por translocación intracelular"],
      correct:1,
-     feedback:"La carga de glucosa en un paciente con déficit de tiamina (vitamina B1) puede precipitar la Encefalopatía de Wernicke, una emergencia neurológica con confusión, oftalmoplejia y ataxia que puede ser irreversible si no se trata. La tiamina es esencial para el metabolismo oxidativo de la glucosa (pirofosfato de tiamina en el complejo piruvato deshidrogenasa y α-cetoglutarato deshidrogenasa). En alcohólicos/desnutridos: SIEMPRE tiamina 100mg IV ANTES de dextrosa."},
+     feedback:"La carga de glucosa en un paciente con déficit de tiamina (vitamina B1) puede precipitar la Encefalopatía de Wernicke, una emergencia neurológica con confusión, oftalmoplejia y ataxia que puede ser irreversible si no se trata. La tiamina es esencial para el metabolismo oxidativo de la glucosa (pirofosfato de tiamina en el complejo piruvato deshidrogenasa y α-cetoglutarato deshidrogenasa). En alcohólicos/desnutridos: tiamina IV junto con la dextrosa, sin retrasar la corrección de la hipoglucemia."},
     {q:"Anciana de 78 años con DM2, FA tratada con carvedilol y verapamilo, además de glimepirida 4mg/día. FG: 38 mL/min. Llega por confusión sin síntomas previos de glucosa baja. Glucemia: 36 mg/dL. Después de dextrosa IV se recupera, pero a las 6 horas vuelve a presentar glucosa de 44 mg/dL. ¿Por qué recurrió?",
      opts:["La dosis de dextrosa fue insuficiente para el peso de la paciente","La glimepirida tiene larga duración de acción y con FG reducido su metabolismo está enlentecido; el carvedilol enmascara síntomas","El carvedilol activa directamente la secreción de insulina","El verapamilo bloquea la gluconeogénesis hepática"],
      correct:1,
