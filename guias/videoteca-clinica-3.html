@@ -119,7 +119,7 @@ footer a{color:var(--accent)}
 <header>
   <span class="eyebrow">Temas clínicos · Dr. Luis Croce</span>
   <h1>Videoteca Clínica 3</h1>
-  <span class="eyebrow">Urgencias, críticos y medio interno · pestañas 25–31, 43, 47, 48, 50 y 52</span>
+  <span class="eyebrow">Urgencias, críticos y medio interno · pestañas 25–31, 43, 47, 48, 50, 52, 53 y 55</span>
 </header>
 
 
@@ -137,6 +137,7 @@ footer a{color:var(--accent)}
   <button class="tab" role="tab" id="t-v50" aria-controls="v50" aria-selected="false">50 · Lesión renal aguda</button>
   <button class="tab" role="tab" id="t-v52" aria-controls="v52" aria-selected="false">52 · Delta-delta</button>
   <button class="tab" role="tab" id="t-v53" aria-controls="v53" aria-selected="false">53 · Neumonía nosocomial y NAV</button>
+  <button class="tab" role="tab" id="t-v55" aria-controls="v55" aria-selected="false">55 · Derrame pleural: volumen por POCUS</button>
 </nav>
 
 <!-- ============ PESTAÑA 25 (antes 11) ============ -->
@@ -1466,8 +1467,112 @@ footer a{color:var(--accent)}
   <p class="note">Referencias: Kalil AC, Metersky ML, Klompas M et al. Management of adults with hospital-acquired and ventilator-associated pneumonia: 2016 clinical practice guidelines by the IDSA and ATS, Clin Infect Dis 2016;63:e61–e111; Torres A, Niederman MS, Chastre J et al. International ERS/ESICM/ESCMID/ALAT guidelines for the management of hospital-acquired and ventilator-associated pneumonia, Eur Respir J 2017;50:1700582; Tamma PD et al. IDSA guidance on the treatment of antimicrobial-resistant gram-negative infections (2024; actualización 2026); Jones BE et al. Diagnosis and management of community-acquired pneumonia, an official ATS clinical practice guideline, Am J Respir Crit Care Med 2025; Metlay JP et al. ATS/IDSA CAP 2019; Harris PNA et al. MERINO, JAMA 2018; Dequin PF et al. CAPE COD, NEJM 2023; Parente DM et al. Nasal MRSA PCR in pneumonia, Clin Infect Dis 2018.</p>
 </article>
 
+<!-- ============ PESTAÑA 55 ============ -->
+<article class="panel" id="v55" role="tabpanel" aria-labelledby="t-v55" hidden>
+  <div>
+    <h2>Derrame pleural: cuánto líquido hay, con el ecógrafo</h2>
+    <div class="meta"><span>Bases: Balik et al. (Intensive Care Med 2006), Goecke y Schwerk (1990), Eibenberger et al. (Radiology 1994), Usta et al. (2010), Vignon et al. (Crit Care Med 2005), guía de patología pleural de la BTS 2023</span></div>
+  </div>
+  <nav class="subnav" aria-label="Secciones de la pestaña 55">
+    <a href="#v55-resumen">Resumen</a><a href="#v55-tecnica">Técnica</a><a href="#v55-formulas">Fórmulas</a><a href="#v55-calc">Calculadora</a><a href="#v55-urgencia">En urgencias</a><a href="#v55-analisis">Análisis</a><a href="#v55-quiz">Autoevaluación</a>
+  </nav>
 
-<footer>Contenido de actualización clínica basado en guías y literatura citadas en cada pestaña. No reemplaza las guías institucionales. Colección organizada por temas: <a href="videoteca-clinica-1.html">Videoteca Clínica 1: Cardiología y ECG (pestañas 1–16, 42 y 54)</a> · <a href="videoteca-clinica-2.html">Videoteca Clínica 2: Diabetes y metabolismo (pestañas 17–24, 41, 44, 46 y 49)</a> · <b>Videoteca Clínica 3: Urgencias, críticos y medio interno (pestañas 25–31, 43, 47, 48, 50, 52 y 53)</b> · <a href="videoteca-clinica-4.html">Videoteca Clínica 4: Hígado, hematología, reumatología y neurología (pestañas 32–40, 45 y 51)</a>.</footer>
+  <section id="v55-resumen">
+    <h3>Resumen</h3>
+    <p class="lead">El video muestra dos maneras rápidas de estimar el volumen de un derrame pleural con ecografía POCUS. La <b>fórmula de Balik</b> se usa con el paciente acostado: se mide en milímetros la máxima separación entre la pleura visceral y la parietal en la base del pulmón y se multiplica por <span class="dose">20</span>. La <b>fórmula de Goecke</b> se usa con el paciente sentado: se suman la altura lateral del líquido y la altura subpulmonar, en centímetros, y se multiplica por <span class="dose">70</span>. En el video, 31 mm × 20 dan 620 mL, y (10,8 + 4,7) cm × 70 dan 1 085 mL.</p>
+    <p class="note">Son estimaciones con un error de ±150–220 mL. Sirven para decidir (¿hay suficiente para puncionar?, ¿explica la disnea?) y para seguir la evolución en el mismo paciente con la misma técnica, no para informar un volumen exacto. La ecografía detecta derrames desde pocos mililitros; la radiografía de pie necesita unos 150–200 mL para borrar el seno costofrénico.</p>
+  </section>
+
+  <section id="v55-tecnica">
+    <h3>Técnica de adquisición</h3>
+    <ol class="steps">
+      <li class="step"><span class="num">1</span><h4>Sonda y preset</h4>
+        <ul><li>Convexa o sectorial (2–5 MHz), preset abdominal o pulmonar, profundidad 15–20 cm para ver diafragma, hígado o bazo y columna.</li><li>Con el portátil SonoScape E3 o el Acclarix, la lineal no sirve para cuantificar: no alcanza la profundidad.</li></ul></li>
+      <li class="step"><span class="num">2</span><h4>Confirma que es líquido pleural</h4>
+        <ul><li>Espacio anecoico (o con ecos) por encima del diafragma, limitado por la pleura parietal y la visceral.</li><li><b>Signo de la columna:</b> la columna vertebral se ve por encima del diafragma porque el líquido transmite el sonido.</li><li><b>Signo del cuadrilátero</b> (pared, pleura visceral, costillas) y <b>signo sinusoidal</b> en modo M: la línea pulmonar se acerca a la pared en inspiración.</li><li>Pulmón atelectásico "flotando" (signo de la medusa) en derrames grandes.</li></ul></li>
+      <li class="step"><span class="num">3</span><h4>Balik: paciente en decúbito supino</h4>
+        <ul><li>Tronco elevado unos 15°. Sonda en la <b>línea axilar posterior</b>, en corte transversal (perpendicular al eje del cuerpo), subiendo hasta ver la base del pulmón.</li><li>Mide la <b>máxima distancia</b> entre pleura parietal y visceral <b>al final de la espiración</b>, en milímetros.</li><li>El video dice "línea axilar": en el estudio original es la posterior. Medir más adelante subestima el volumen.</li></ul></li>
+      <li class="step"><span class="num">4</span><h4>Goecke: paciente sentado</h4>
+        <ul><li>Sonda en la región dorsolateral, en <b>barrido vertical</b> (longitudinal).</li><li><b>Altura lateral (AL):</b> desde el receso costofrénico hasta el punto más alto del líquido, en cm.</li><li><b>Altura subpulmonar (ASP):</b> la columna de líquido entre la base del pulmón y la mitad del diafragma, en cm.</li></ul></li>
+    </ol>
+  </section>
+
+  <section id="v55-formulas">
+    <h3>Las fórmulas, lado a lado</h3>
+    <div class="tbl"><table>
+      <thead><tr><th>Fórmula</th><th>Posición</th><th>Qué se mide</th><th>Cálculo</th><th>Precisión</th></tr></thead>
+      <tbody>
+        <tr><td><b>Balik</b> (2006)</td><td>Supino, 15°</td><td>Separación interpleural máxima en la base (mm), línea axilar posterior, fin de espiración</td><td class="m">V (mL) = 20 × Sep</td><td>r 0,72; error medio 158 ± 161 mL. Validada en 81 ventilados con drenaje real</td></tr>
+        <tr><td><b>Goecke 2</b> (1990)</td><td>Sentado</td><td>Altura lateral + altura subpulmonar (cm)</td><td class="m">V (mL) = (AL + ASP) × 70</td><td>Buena correlación; la más usada en pacientes que se pueden sentar</td></tr>
+        <tr><td><b>Goecke 1</b></td><td>Sentado</td><td>Solo la altura lateral (cm)</td><td class="m">V (mL) = AL × 90</td><td>Más simple, menos exacta</td></tr>
+        <tr><td><b>Eibenberger</b> (1994)</td><td>Supino</td><td>Distancia máxima pulmón–pared en la base (mm)</td><td class="m">V (mL) = 47,6 × d − 837</td><td>Da valores negativos con d &lt; 18 mm; útil solo en derrames grandes</td></tr>
+        <tr><td><b>Usta</b> (2010)</td><td>Sentado</td><td>Distancia entre la mitad del diafragma y la pleura visceral (mm)</td><td class="m">V (mL) = 16 × D</td><td>Buena en posoperatorio cardíaco</td></tr>
+        <tr><td><b>Vignon</b> (2005)</td><td>Supino</td><td>Distancia interpleural en la base</td><td class="m">&gt; 45 mm (der.) o &gt; 50 mm (izq.)</td><td>Predice &gt; 800 mL. Regla de corte, no fórmula</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="v55-calc">
+    <h3>Calculadora de volumen</h3>
+    <div class="box">
+      <p class="note">Precargada con los dos ejemplos del video. Llena solo los datos de la técnica que usaste.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px">
+        <button type="button" class="p55-ej" style="padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg);font:inherit;cursor:pointer" data-ej="0">Ejemplos del video</button><button type="button" class="p55-ej" style="padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg);font:inherit;cursor:pointer" data-ej="1">Derrame pequeño (12 mm)</button><button type="button" class="p55-ej" style="padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg);font:inherit;cursor:pointer" data-ej="2">Derrame masivo (65 mm)</button>
+      </div>
+      <div class="calc">
+        <label for="p55-sep">Supino: separación interpleural en la base (mm)<input id="p55-sep" type="number" min="0" max="150" value="31"></label>
+        <label for="p55-lado">Lado<select id="p55-lado"><option value="d">Derecho</option><option value="i">Izquierdo</option></select></label>
+        <label for="p55-al">Sentado: altura lateral (cm)<input id="p55-al" type="number" step="0.1" min="0" max="40" value="10.8"></label>
+        <label for="p55-asp">Sentado: altura subpulmonar (cm)<input id="p55-asp" type="number" step="0.1" min="0" max="20" value="4.7"></label>
+        <label for="p55-peso">Peso (kg, opcional)<input id="p55-peso" type="number" min="20" max="250" value="70"></label>
+      </div>
+      <div class="result"><span class="big" id="p55-dx">—</span><span id="p55-pill"></span></div>
+      <div class="tbl" style="margin-top:12px"><table style="min-width:0"><tbody id="p55-out"></tbody></table></div>
+      <p class="note" style="margin-top:8px">No aplica en derrames tabicados o loculados, en empiema organizado ni con el pulmón adherido. Herramienta educativa.</p>
+    </div>
+  </section>
+
+  <section id="v55-urgencia">
+    <h3>En urgencias: qué hacer con el número</h3>
+    <ol class="steps">
+      <li class="step"><span class="num">1</span><h4>¿El derrame explica la insuficiencia respiratoria?</h4>
+        <ul><li>En el protocolo BLUE, un derrame grande con líneas A o B en el resto del pulmón orienta la causa de la disnea. Un derrame de 300 mL rara vez la explica; uno de más de 1 000–1 500 mL sí.</li><li>Derrame masivo con desviación mediastínica, hipotensión o hipoxemia grave: drenaje urgente.</li></ul></li>
+      <li class="step"><span class="num">2</span><h4>¿Es puncionable con seguridad?</h4>
+        <ul><li>La BTS 2023 recomienda guiar con ecografía <b>todo</b> procedimiento pleural: reduce el neumotórax y la punción de órganos.</li><li>Profundidad de líquido de al menos 10–20 mm en el punto de punción, marcado inmediatamente antes, en la misma posición en que se va a puncionar. Usa la lineal para buscar los vasos intercostales.</li></ul></li>
+      <li class="step"><span class="num">3</span><h4>¿Cuánto sacar?</h4>
+        <ul><li>En toracocentesis evacuadora, no más de <span class="dose">1,5 L</span> por sesión (BTS 2023). Detener antes si aparece tos persistente, dolor torácico o desaturación: riesgo de edema pulmonar por reexpansión.</li></ul></li>
+      <li class="step"><span class="num">4</span><h4>Lo que el aspecto ecográfico sugiere</h4>
+        <ul><li><b>Anecoico:</b> trasudado o exudado (no los distingue).</li><li><b>Complejo con tabiques o ecos:</b> exudado; piensa en paraneumónico complicado, empiema o TB pleural. Necesita análisis del líquido y a menudo drenaje.</li><li><b>Ecogénico homogéneo:</b> empiema o hemotórax. En trauma, un derrame ecogénico es hemotórax hasta demostrar lo contrario.</li><li>Nódulos o engrosamiento pleural &gt; 10 mm: sospecha de malignidad.</li></ul></li>
+    </ol>
+  </section>
+
+  <section id="v55-analisis">
+    <h3>Análisis experto</h3>
+    <div class="verdicts">
+      <div class="vd"><span class="tag ok">Correcto</span><p>Las dos fórmulas del video están bien enunciadas y los ejemplos están bien calculados (31 × 20 = 620 mL; 15,5 × 70 = 1 085 mL). Balik es la mejor validada contra volumen drenado real, en pacientes ventilados en supino. Goecke es la práctica cuando el paciente puede sentarse.</p></div>
+      <div class="vd"><span class="tag add">Precisión</span><p><b>La línea es la axilar posterior</b> y la medición se hace <b>al final de la espiración</b>. Son dos detalles que el video no dice y que cambian el resultado: en inspiración el pulmón se acerca a la pared y la separación disminuye.</p></div>
+      <div class="vd"><span class="tag add">Matiz</span><p><b>No mezcles fórmulas con posiciones.</b> Balik se validó en supino y Goecke sentado. Si se usa la fórmula de supino en un paciente sentado, el líquido baja al fondo de saco y la separación basal sobreestima el volumen.</p></div>
+      <div class="vd"><span class="tag add">Matiz</span><p><b>El error de ±160 mL importa en derrames pequeños.</b> Con 10 mm, Balik da 200 mL, pero el volumen real puede estar entre 50 y 350 mL. En derrames grandes el error relativo es menor. Para el seguimiento, repite siempre la misma fórmula, en la misma posición y en el mismo punto.</p></div>
+      <div class="vd"><span class="tag crit">Precaución</span><p><b>No sirve en derrames loculados o tabicados,</b> ni en empiema: el líquido no se distribuye por gravedad. Ahí la ecografía sirve para elegir el bolsillo más grande y guiar el drenaje, no para calcular volumen. Tampoco cuantifiques en el paciente obeso con mala ventana: la TC es superior.</p></div>
+      <div class="vd"><span class="tag crit">Contexto local</span><p><b>En Guayas:</b></p>
+        <p><b>Dengue:</b> el derrame pleural (con ascitis y engrosamiento de la pared vesicular) es signo de fuga plasmática y aparece en la ecografía antes que en la radiografía. Es señal de alarma, pero <b>no se drena</b>: se resuelve con la fase de recuperación y la punción es peligrosa por la plaquetopenia. Medir el volumen ayuda a vigilar la sobrecarga hídrica en la fase de reabsorción.</p>
+        <p><b>Tuberculosis pleural:</b> frecuente en Ecuador. Derrame exudativo linfocitario, a menudo tabicado en la ecografía. Pide ADA en el líquido.</p>
+        <p><b>Neumonía:</b> un derrame paraneumónico con tabiques o pH &lt; 7,2 necesita drenaje; la ecografía ve los tabiques mejor que la TC.</p>
+        <p><b>Insuficiencia cardíaca:</b> derrame bilateral, mayor a la derecha, que baja con diuréticos. Una medición seriada con Balik documenta la respuesta.</p></div>
+      <div class="vd"><span class="tag add">Para la cátedra</span><p>Pedir a los alumnos que midan el mismo derrame en supino (Balik) y sentado (Goecke) y comparar los resultados con el volumen drenado. Enseña que ninguna fórmula es exacta y que la posición cambia el número.</p></div>
+    </div>
+    <div class="callout"><strong>En la guardia:</strong> paciente acostado, sonda en la línea axilar posterior, mide la separación pleural en la base al final de la espiración y multiplícala por 20. Más de 45–50 mm son más de 800 mL. Antes de puncionar, marca el sitio con ecografía en la misma posición, y no saques más de 1,5 L de una vez. En dengue, el derrame se vigila; no se drena.</div>
+  </section>
+
+  <section id="v55-quiz">
+    <h3>Autoevaluación</h3>
+    <div class="quiz" data-quiz="v55"></div>
+  </section>
+  <p class="note">Referencias: Balik M, Plasil P, Waldauf P, et al. Ultrasound estimation of volume of pleural fluid in mechanically ventilated patients, Intensive Care Med 2006;32:318–321; Goecke W, Schwerk WB. Die Real-Time-Sonographie in der Diagnostik von Pleuraergüssen, en Ultraschalldiagnostik 1990; Eibenberger KL et al. Quantification of pleural effusions: sonography versus radiography, Radiology 1994;191:681–684; Usta E et al. Evaluation of pleural effusion by ultrasound after cardiac surgery, Ann Thorac Surg 2010;89:204–208; Vignon P et al. Quantitative assessment of pleural effusion in critically ill patients by means of ultrasonography, Crit Care Med 2005;33:1757–1763; Hassan M et al. Ultrasonographic quantification of pleural effusion: comparison of four formulae, Ultrasonography 2018;37:254–260; Roberts ME et al. British Thoracic Society Guideline for pleural disease, Thorax 2023;78(Suppl 3):s1–s42; OMS 2025, guías de manejo clínico de arbovirosis.</p>
+</article>
+
+
+<footer>Contenido de actualización clínica basado en guías y literatura citadas en cada pestaña. No reemplaza las guías institucionales. Colección organizada por temas: <a href="videoteca-clinica-1.html">Videoteca Clínica 1: Cardiología y ECG (pestañas 1–16, 42 y 54)</a> · <a href="videoteca-clinica-2.html">Videoteca Clínica 2: Diabetes y metabolismo (pestañas 17–24, 41, 44, 46 y 49)</a> · <b>Videoteca Clínica 3: Urgencias, críticos y medio interno (pestañas 25–31, 43, 47, 48, 50, 52, 53 y 55)</b> · <a href="videoteca-clinica-4.html">Videoteca Clínica 4: Hígado, hematología, reumatología y neurología (pestañas 32–40, 45 y 51)</a>.</footer>
 </div>
 
 <script>
@@ -1675,6 +1780,26 @@ const QUIZ = {
     {q:"EPOC con HCO₃⁻ basal 33. Hoy HCO₃⁻ 27 y AG 19 (albúmina 4). ¿Qué haces?",
      o:["Calcular ΔHCO₃⁻ con 24: no hay acidosis","Usar su basal: ΔHCO₃⁻ 6, ΔAG 7 → acidosis con AG alto pura","Diagnosticar alcalosis metabólica","Ignorar el AG"], a:1,
      e:"Con 24 de referencia el delta no tiene sentido. Con el basal del paciente, el cociente es ≈ 1,2: acidosis con AG alto."}
+  ],
+  v55: [
+    {q:"Paciente en supino a 15°, sonda en la línea axilar posterior. Separación interpleural máxima en la base al final de la espiración: 40 mm. ¿Volumen estimado con Balik?",
+     o:["400 mL","800 mL","1 200 mL","2 800 mL"], a:1,
+     e:"Balik: V (mL) = 20 × Sep (mm) = 20 × 40 = 800 mL, con un error medio de unos ±160 mL."},
+    {q:"Paciente sentado: altura lateral 8 cm y altura subpulmonar 3 cm. ¿Volumen con la fórmula de Goecke?",
+     o:["330 mL","560 mL","770 mL","990 mL"], a:2,
+     e:"Goecke: V = (AL + ASP) × 70 = (8 + 3) × 70 = 770 mL."},
+    {q:"¿En qué momento del ciclo respiratorio se mide la separación interpleural de Balik?",
+     o:["Final de la inspiración","Final de la espiración","Es indiferente","Durante una maniobra de Valsalva"], a:1,
+     e:"Al final de la espiración. En inspiración el pulmón se expande hacia la pared y la separación disminuye, lo que subestima el volumen."},
+    {q:"Derrame tabicado con múltiples septos en un paciente con neumonía. ¿Qué haces con las fórmulas de volumen?",
+     o:["Aplicar Balik como siempre","Aplicar Goecke porque es más exacta","No son válidas: el líquido no se distribuye por gravedad; usa la ecografía para elegir el bolsillo y guiar el drenaje","Multiplicar Balik por 2"], a:2,
+     e:"Las fórmulas suponen un líquido libre. En el derrame loculado o el empiema no son válidas. Los tabiques indican un exudado complicado que suele requerir drenaje."},
+    {q:"Paciente con dengue en el día 5, plaquetas 35 000, con derrame pleural derecho de 700 mL estimado por ecografía, SpO₂ 95 %. ¿Conducta?",
+     o:["Toracocentesis evacuadora","Drenaje con tubo","Vigilar como signo de fuga plasmática y ajustar los líquidos; no puncionar","Transfundir plaquetas y puncionar"], a:2,
+     e:"En dengue el derrame es fuga plasmática: es signo de alarma, pero no se drena porque se reabsorbe en la recuperación y la punción es riesgosa con plaquetopenia. Se vigila la sobrecarga hídrica."},
+    {q:"Según la BTS 2023, ¿cuál es el volumen máximo recomendado por sesión en una toracocentesis evacuadora?",
+     o:["500 mL","1 000 mL","1,5 L","Todo lo que salga"], a:2,
+     e:"No más de 1,5 L por sesión, y detener antes si hay tos, dolor torácico o desaturación, por riesgo de edema pulmonar por reexpansión."}
   ],
   v53: [
     {q:"Paciente intubado hace 7 días, NAV nueva con choque séptico; la UCI no tiene antibiograma publicado. ¿Esquema empírico?",
@@ -2199,6 +2324,37 @@ function renderQuiz(el){
   el.appendChild(sc); el.style.display='flex'; el.style.flexDirection='column'; el.style.gap='10px';
 }
 document.querySelectorAll('[data-quiz]').forEach(renderQuiz);
+
+// ---- Pestaña 55: volumen de derrame pleural ----
+const P55EJ=[{sep:31,lado:'d',al:10.8,asp:4.7},{sep:12,lado:'i',al:3,asp:1},{sep:65,lado:'d',al:18,asp:6}];
+function p55Calc(){
+  const v=id=>parseFloat(document.getElementById(id).value);
+  const sep=v('p55-sep'), al=v('p55-al'), asp=v('p55-asp'), peso=v('p55-peso'), lado=document.getElementById('p55-lado').value;
+  const rows=[]; let ref=null;
+  if(sep>0){
+    const b=20*sep; ref=b; rows.push(['Balik (supino): 20 × '+sep+' mm', Math.round(b)+' mL (≈ '+Math.max(0,Math.round(b-160))+'–'+Math.round(b+160)+')']);
+    const e=47.6*sep-837; rows.push(['Eibenberger (supino): 47,6 × '+sep+' − 837', sep<18?'No aplicable (&lt; 18 mm da valor negativo)':Math.round(e)+' mL']);
+    const corte=lado==='d'?45:50; rows.push(['Vignon: corte para &gt; 800 mL ('+(lado==='d'?'derecho':'izquierdo')+')', sep>corte?'Supera '+corte+' mm: probable &gt; 800 mL':'No supera '+corte+' mm']);
+  }
+  if(al>0){
+    const g2=(al+(asp>0?asp:0))*70; if(ref===null) ref=g2;
+    rows.push(['Goecke 2 (sentado): ('+al+' + '+(asp||0)+') × 70', Math.round(g2)+' mL']);
+    rows.push(['Goecke 1 (sentado): '+al+' × 90', Math.round(al*90)+' mL']);
+  }
+  if(peso>0 && ref!==null) rows.push(['Volumen por kg (referencia)', (ref/peso).toFixed(1)+' mL/kg']);
+  document.getElementById('p55-out').innerHTML=rows.map(r=>'<tr><td>'+r[0]+'</td><td class="m">'+r[1]+'</td></tr>').join('');
+  const dx=document.getElementById('p55-dx'), pill=document.getElementById('p55-pill');
+  if(ref===null){dx.textContent='Ingresa una medición'; pill.innerHTML=''; return;}
+  dx.textContent='≈ '+Math.round(ref)+' mL';
+  let c='ok', t='Pequeño';
+  if(ref>=1500){c='crit'; t='Masivo: drenar si hay compromiso';}
+  else if(ref>=800){c='crit'; t='Grande';}
+  else if(ref>=300){c='add'; t='Moderado';}
+  pill.innerHTML='<span class="pill '+c+'">'+t+'</span>';
+}
+['p55-sep','p55-lado','p55-al','p55-asp','p55-peso'].forEach(id=>{const e=document.getElementById(id);e.addEventListener('input',p55Calc);e.addEventListener('change',p55Calc);});
+document.querySelectorAll('.p55-ej').forEach(b=>b.addEventListener('click',()=>{const x=P55EJ[+b.dataset.ej];document.getElementById('p55-sep').value=x.sep;document.getElementById('p55-lado').value=x.lado;document.getElementById('p55-al').value=x.al;document.getElementById('p55-asp').value=x.asp;p55Calc();}));
+p55Calc();
 
 const tabs=[...document.querySelectorAll('.tab[role="tab"]')];
 function show(id){
