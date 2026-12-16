@@ -119,7 +119,7 @@ footer a{color:var(--accent)}
 <header>
   <span class="eyebrow">Temas clínicos · Dr. Luis Croce</span>
   <h1>Videoteca Clínica 2</h1>
-  <span class="eyebrow">Diabetes y metabolismo · pestañas 17–24, 41, 44, 46 y 49</span>
+  <span class="eyebrow">Diabetes y metabolismo · pestañas 17–24, 41, 44, 46, 49 y 56</span>
 </header>
 
 
@@ -136,6 +136,7 @@ footer a{color:var(--accent)}
   <button class="tab" role="tab" id="t-v44" aria-controls="v44" aria-selected="false">44 · Estado hiperosmolar</button>
   <button class="tab" role="tab" id="t-v46" aria-controls="v46" aria-selected="false">46 · Síndrome CKM 2026</button>
   <button class="tab" role="tab" id="t-v49" aria-controls="v49" aria-selected="false">49 · Hipotiroidismo subclínico</button>
+  <button class="tab" role="tab" id="t-v56" aria-controls="v56" aria-selected="false">56 · ADA 2027: qué cambió</button>
 </nav>
 
 <!-- ============ PESTAÑA 17 (antes 7) ============ -->
@@ -810,16 +811,76 @@ footer a{color:var(--accent)}
 <article class="panel" id="v2" role="tabpanel" aria-labelledby="t-v2" hidden>
   <div>
     <h2>Cetoacidosis diabética en 4 pasos, y en orden</h2>
-    <div class="meta"><span>Bases: consenso ADA/EASD/JBDS/AACE/DTS 2024 (Umpierrez, Diabetes Care 2024)</span></div>
+    <div class="meta"><span>Bases: consenso ADA/EASD/JBDS/AACE/DTS 2024 (Umpierrez, Diabetes Care 2024), Dhatariya, Nat Rev Dis Primers 2020, Palmer y Clegg (NEJM 2015; CJASN 2021), Stentz, Diabetes 2004</span></div>
   </div>
   <nav class="subnav" aria-label="Secciones de la pestaña">
-    <a href="#v2-resumen">Resumen</a><a href="#v2-algoritmo">Algoritmo</a><a href="#v2-dosis">Cálculo 70 kg</a><a href="#v2-analisis">Puntos clave</a><a href="#v2-calc">Fórmulas</a><a href="#v2-quiz">Autoevaluación</a>
+    <a href="#v2-resumen">Resumen</a><a href="#v2-fisio">Fisiopatología</a><a href="#v2-algoritmo">Algoritmo</a><a href="#v2-dosis">Cálculo 70 kg</a><a href="#v2-analisis">Puntos clave</a><a href="#v2-calc">Fórmulas</a><a href="#v2-quiz">Autoevaluación</a>
   </nav>
 
   <section id="v2-resumen">
     <h3>Resumen</h3>
     <p class="lead">Caso guía: paciente de 70 kg, pH 7,1, glucosa 480 mg/dL y cetonas elevadas. El manejo se ordena en <b>líquidos → potasio → insulina → bicarbonato</b>, e incluye los 3 criterios de resolución y la transición a insulina subcutánea.</p>
     <p>Mensajes centrales: medir el potasio <strong>antes de la primera unidad de insulina</strong>; cuando la glucosa baja, <strong>no apagar la insulina, agregar dextrosa</strong>; y la glucosa <strong>no</strong> es criterio de resolución.</p>
+  </section>
+
+  <section id="v2-fisio">
+    <h3>Fisiopatología: de la falta de insulina al pH 7,1</h3>
+    <p>Dos cosas a la vez: déficit de insulina (absoluto en DM1, relativo en DM2 con un desencadenante) y exceso de hormonas contrarreguladoras. Cada paso del tratamiento corrige un eslabón de esta cadena.</p>
+    <ol class="steps">
+      <li class="step"><span class="num">1</span><h4>Las hormonas contrarreguladoras</h4>
+        <ul>
+          <li><b>Glucagón:</b> gluconeogénesis y glucogenólisis hepáticas; además baja el malonil-CoA y abre la puerta a la cetogénesis.</li>
+          <li><b>Catecolaminas:</b> activan la lipólisis, la glucogenólisis y frenan la poca insulina que queda.</li>
+          <li><b>Cortisol:</b> proteólisis muscular; los aminoácidos (alanina) son sustrato para la gluconeogénesis. Suma resistencia a la insulina.</li>
+          <li><b>Hormona de crecimiento:</b> más lipólisis y más resistencia a la insulina.</li>
+        </ul></li>
+      <li class="step"><span class="num">2</span><h4>Hiperglucemia por dos vías</h4>
+        <ul>
+          <li>Sin insulina, el GLUT4 se queda en vesículas intracelulares: músculo y tejido adiposo no captan glucosa.</li>
+          <li>El hígado sigue produciendo glucosa. La mayor parte de la hiperglucemia viene de esta producción, no de la falta de captación.</li>
+        </ul></li>
+      <li class="step"><span class="num">3</span><h4>Lipólisis y cetogénesis</h4>
+        <ul>
+          <li>La lipasa sensible a hormonas, sin el freno de la insulina, libera glicerol y ácidos grasos libres.</li>
+          <li>En el hígado, la caída del malonil-CoA (por glucagón alto e insulina baja) libera a la <b>CPT1</b>, que deja entrar los ácidos grasos a la mitocondria.</li>
+          <li>La β-oxidación produce acetil-CoA en exceso; la <b>HMG-CoA sintasa</b> mitocondrial lo convierte en acetoacetato, y este pasa a <b>β-hidroxibutirato</b> (en la CAD, 3 a 10 β-OHB por cada acetoacetato).</li>
+          <li>Los tejidos periféricos además usan menos cetonas, así que se acumulan por producción y por menor consumo.</li>
+        </ul></li>
+      <li class="step"><span class="num">4</span><h4>Acidosis con anión gap alto</h4>
+        <ul>
+          <li>Acetoacetato y β-OHB son ácidos fuertes (pKa 3,6 y 4,7): a pH 7,4 están casi totalmente disociados y cada H⁺ consume un HCO₃⁻.</li>
+          <li>El anión cetona ocupa el lugar del bicarbonato: sube el anión gap.</li>
+          <li>El centro respiratorio compensa con respiración de Kussmaul (bajar la PaCO₂). El aliento a fruta es la acetona.</li>
+        </ul></li>
+      <li class="step"><span class="num">5</span><h4>Diuresis osmótica y deshidratación</h4>
+        <ul>
+          <li>Por encima de ~180–200 mg/dL la glucosa supera la reabsorción tubular y arrastra agua, Na⁺, K⁺, fosfato y magnesio.</li>
+          <li>Menos volumen → menos filtrado → el riñón elimina menos glucosa y cetonas, y la hiperglucemia se agrava. Por eso el líquido solo ya baja la glucosa.</li>
+          <li>Las cetonas que se pierden por la orina como sales de Na⁺ y K⁺ son bicarbonato potencial perdido: explica la acidosis hiperclorémica de la recuperación.</li>
+        </ul></li>
+      <li class="step"><span class="num">6</span><h4>Potasio: el número engaña</h4>
+        <ul>
+          <li>Déficit corporal total de 3–5 mEq/kg (diuresis osmótica, hiperaldosteronismo secundario, vómitos).</li>
+          <li>Aun así el K⁺ sérico llega normal o alto: sin insulina no entra a la célula, y la hiperosmolalidad lo arrastra fuera con el agua.</li>
+          <li>La insulina lo mete de golpe a la célula: de ahí la regla de medirlo antes de la primera unidad.</li>
+        </ul></li>
+      <li class="step"><span class="num">7</span><h4>Inflamación sin infección</h4>
+        <ul>
+          <li>La hiperglucemia y las cetonas elevan TNF-α, IL-1β, IL-6, IL-8, PCR y marcadores de estrés oxidativo (entre 2 y 4 veces el valor basal), que se normalizan con la insulina.</li>
+          <li>Clínica: leucocitosis de 10.000–15.000 sin infección. Leucocitos &gt; 25.000 o bandas &gt; 10% obligan a buscarla.</li>
+        </ul></li>
+    </ol>
+    <div class="callout"><strong>Por qué la DM2 suele hacer estado hiperosmolar y no CAD:</strong> para frenar la lipólisis basta una fracción pequeña de la insulina que hace falta para que la glucosa entre al músculo. Con algo de insulina residual hay hiperglucemia extrema, pero casi sin cetonas (pestaña 44).</div>
+    <div class="tbl" style="margin-top:12px"><table>
+      <thead><tr><th>Eslabón</th><th>Qué lo corrige</th></tr></thead>
+      <tbody>
+        <tr><td>Hipovolemia, filtrado bajo</td><td>Líquidos: perfusión y excreción renal de glucosa</td></tr>
+        <tr><td>Lipólisis y cetogénesis</td><td>Insulina IV continua: solo ella frena la producción de cetonas</td></tr>
+        <tr><td>Déficit de K⁺ oculto</td><td>Potasio antes y durante la insulina</td></tr>
+        <tr><td>Acidosis</td><td>Se corrige sola al frenar las cetonas; el bicarbonato solo con pH &lt; 7,0</td></tr>
+        <tr><td>Glucosa que baja antes que las cetonas</td><td>Dextrosa, sin apagar la insulina</td></tr>
+      </tbody>
+    </table></div>
   </section>
 
   <section id="v2-algoritmo">
@@ -904,6 +965,8 @@ footer a{color:var(--accent)}
       <div class="vd"><span class="tag ok">Clave</span><p><b>CAD leve a moderada sin complicaciones:</b> el consenso 2024 acepta análogos rápidos SC (lispro/aspart) cada 1–2 h fuera de UCI, como alternativa a la bomba.</p></div>
       <div class="vd"><span class="tag ok">Clave</span><p><b>Basal temprana:</b> iniciar glargina 0,15–0,3 U/kg en las primeras horas, sin apagar la bomba, reduce la hiperglucemia de rebote al transicionar.</p></div>
       <div class="vd"><span class="tag ok">Clave</span><p><b>Fosfato:</b> no se repone de rutina. Indicado si P &lt; 1,0 mg/dL o hay disfunción cardíaca, respiratoria o hemólisis.</p></div>
+      <div class="vd"><span class="tag add">Matiz</span><p><b>Cetonas en orina engañan:</b> el nitroprusiato detecta acetoacetato y acetona, no β-OHB. Al inicio subestima la cetosis; con el tratamiento el β-OHB se convierte en acetoacetato y la tira se vuelve "más positiva" aunque el paciente mejore. Para diagnóstico y seguimiento, β-OHB en sangre.</p></div>
+      <div class="vd"><span class="tag add">Para la cátedra</span><p>Pedir que expliquen por qué la acidosis de la CAD cambia de tipo durante el tratamiento: al ingreso es de anión gap alto; en la recuperación queda hiperclorémica porque los cetoaniones se perdieron por la orina (bicarbonato potencial perdido) y se repuso con cloruro.</p></div>
       <div class="vd"><span class="tag crit">Precaución</span><p><b>Volumen en cardiópatas y ERC:</b> el ritmo de 500–1000 mL/h es para un adulto sin comorbilidad. En IC o ERC, bolos más pequeños y reevaluación frecuente.</p></div>
       <div class="vd"><span class="tag crit">Precaución</span><p><b>Edema cerebral:</b> más frecuente en niños y adultos jóvenes. Cefalea, deterioro de conciencia o bradicardia durante el tratamiento: manitol 0,5–1 g/kg o salina hipertónica. Evitar caídas de glucosa &gt; 100 mg/dL/h y de osmolaridad &gt; 3 mOsm/kg/h.</p></div>
     </div>
@@ -922,13 +985,26 @@ footer a{color:var(--accent)}
         <li>K⁺ c/2 h si &gt; 5 o en reposición activa</li>
       </ul></div>
     </div>
+    <div class="box" style="margin-top:12px">
+      <p class="note">Precargado: Na⁺ 132, Cl⁻ 96, HCO₃⁻ 8, glucosa 480, K⁺ 5,2, pH 7,1.</p>
+      <div class="calc">
+        <label for="c24-na">Na⁺ (mEq/L)<input id="c24-na" type="number" min="100" max="180" value="132"></label>
+        <label for="c24-cl">Cl⁻ (mEq/L)<input id="c24-cl" type="number" min="60" max="140" value="96"></label>
+        <label for="c24-hco3">HCO₃⁻ (mEq/L)<input id="c24-hco3" type="number" step="0.1" min="1" max="40" value="8"></label>
+        <label for="c24-glu">Glucosa (mg/dL)<input id="c24-glu" type="number" min="40" max="2000" value="480"></label>
+        <label for="c24-k">K⁺ (mEq/L)<input id="c24-k" type="number" step="0.1" min="1.5" max="9" value="5.2"></label>
+        <label for="c24-ph">pH<input id="c24-ph" type="number" step="0.01" min="6.5" max="7.7" value="7.1"></label>
+      </div>
+      <div class="result"><span class="big" id="c24-dx">—</span><span id="c24-pill"></span></div>
+      <div class="tbl" style="margin-top:12px"><table style="min-width:0"><tbody id="c24-out"></tbody></table></div>
+    </div>
   </section>
 
   <section id="v2-quiz">
     <h3>Autoevaluación</h3>
     <div class="quiz" data-quiz="v2"></div>
   </section>
-  <p class="note">Referencias: Umpierrez GE et al. Hyperglycemic crises in adults with diabetes: a consensus report. Diabetes Care 2024;47:1257–1275; Kitabchi AE et al. Diabetes Care 2009;32:1335–1343.</p>
+  <p class="note">Referencias: Umpierrez GE et al. Hyperglycemic crises in adults with diabetes: a consensus report. Diabetes Care 2024;47:1257–1275; Kitabchi AE et al. Diabetes Care 2009;32:1335–1343; Dhatariya KK et al. Diabetic ketoacidosis. Nat Rev Dis Primers 2020;6:40; Palmer BF, Clegg DJ. Electrolyte and acid–base disturbances in patients with diabetes mellitus. N Engl J Med 2015;373:548–559; Palmer BF, Clegg DJ. Euglycemic ketoacidosis as a complication of SGLT2 inhibitor therapy. CJASN 2021;16:1284–1291; Stentz FB et al. Proinflammatory cytokines, markers of cardiovascular risks, oxidative stress, and lipid peroxidation in patients with hyperglycemic crises. Diabetes 2004;53:2079–2086.</p>
 </article>
 
 <!-- ============ PESTAÑA 41 ============ -->
@@ -1254,11 +1330,117 @@ footer a{color:var(--accent)}
 </article>
 
 
-<footer>Contenido de actualización clínica basado en guías y literatura citadas en cada pestaña. No reemplaza las guías institucionales. Colección organizada por temas: <a href="videoteca-clinica-1.html">Videoteca Clínica 1: Cardiología y ECG (pestañas 1–16, 42 y 54)</a> · <b>Videoteca Clínica 2: Diabetes y metabolismo (pestañas 17–24, 41, 44, 46 y 49)</b> · <a href="videoteca-clinica-3.html">Videoteca Clínica 3: Urgencias, críticos y medio interno (pestañas 25–31, 43, 47, 48, 50, 52, 53 y 55)</a> · <a href="videoteca-clinica-4.html">Videoteca Clínica 4: Hígado, hematología, reumatología y neurología (pestañas 32–40, 45 y 51)</a>.</footer>
+<!-- ============ PESTAÑA 56 ============ -->
+<article class="panel" id="v56" role="tabpanel" aria-labelledby="t-v56" hidden>
+  <div>
+    <h2>ADA 2027: qué cambió en sensor, hospital, hígado, presión y lípidos</h2>
+    <div class="meta"><span>Bases: ADA Standards of Care in Diabetes 2027 (Diabetes Care 2027;50, supl. 1, publicado el 14 de diciembre de 2026), consenso internacional de tiempo en rango 2019, MAESTRO-NASH (NEJM 2024), ecuaciones PREVENT (AHA 2024)</span></div>
+  </div>
+  <nav class="subnav" aria-label="Secciones de la pestaña">
+    <a href="#v56-resumen">Resumen</a><a href="#v56-esq">Cambios</a><a href="#v56-calc">Revisión del paciente</a><a href="#v56-analisis">Puntos clave</a><a href="#v56-quiz">Autoevaluación</a>
+  </nav>
+
+  <section id="v56-resumen">
+    <h3>Resumen</h3>
+    <p class="lead">Cinco cambios con impacto directo en la consulta. <b>Sensor:</b> la MCG se considera desde el diagnóstico en adultos con cualquier tratamiento, y el GMI sustituye a la HbA1c cuando esta no es confiable. <b>Hospital:</b> con insulina, una glucosa &lt; 70 obliga a revisar el esquema y una &lt; 100 ya justifica ajustarlo. <b>Hígado:</b> en DM2 con obesidad, FIB-4 ≥ <b>1,0</b> lleva a elastografía; resmetirom en esteatohepatitis F2–F3 sin cirrosis; en cirrosis descompensada se suspende la estatina. <b>Presión:</b> desde <b>140/90</b> confirmada se inician dos fármacos, idealmente en una tableta. <b>Lípidos:</b> LDL &lt; 100 en prevención primaria sin factores, &lt; 70 en riesgo alto y &lt; 55 con ECVA.</p>
+    <p class="note">Claves: el umbral de combinación bajó de 150/90 a 140/90; el corte de FIB-4 para pedir elastografía en el obeso bajó de 1,3 a 1,0; con ECVA la meta es el número (&lt; 55), sin exigir además un porcentaje de reducción.</p>
+  </section>
+
+  <section id="v56-esq">
+    <h3>Qué cambió, tema por tema</h3>
+    <div class="tbl"><table>
+      <thead><tr><th>Tema</th><th>Hasta 2026</th><th>ADA 2027</th><th>Grado</th></tr></thead>
+      <tbody>
+        <tr><td><b>MCG</b></td><td>Sin insulina: solo casos seleccionados</td><td>Considerar desde el diagnóstico en adultos con cualquier tratamiento, incluida la DM2 sin insulina (base principal: ensayo CONNECT, 283 adultos)</td><td>A</td></tr>
+        <tr><td><b>GMI</b></td><td>Uso limitado (p. ej., prequirúrgico)</td><td>Aproximación a la HbA1c cuando esta no está disponible o no es confiable, junto con el tiempo en rango y el resto de las métricas del sensor</td><td>B</td></tr>
+        <tr><td><b>Hospital con insulina</b></td><td>Glucosa &lt; 70: revisar el esquema</td><td>Se mantiene; <b>nuevo:</b> glucosa &lt; 100 mg/dL, considerar ajustarlo</td><td>C</td></tr>
+        <tr><td><b>Fibrosis hepática</b></td><td>FIB-4 ≥ 1,3 → elastografía</td><td>DM2 + obesidad: FIB-4 ≥ <b>1,0</b> → considerar elastografía (o ELF)</td><td>B</td></tr>
+        <tr><td><b>Esteatohepatitis metabólica F2–F3</b></td><td>Resmetirom mencionado, uso por especialista</td><td>Puede considerarse resmetirom en F2–F3 sin cirrosis, con valoración especializada; seguimiento de la respuesta</td><td>A</td></tr>
+        <tr><td><b>Cirrosis descompensada</b></td><td>Estatina con precaución</td><td>La estatina se suspende; la glucemia se maneja con insulina</td><td>B</td></tr>
+        <tr><td><b>Hipertensión</b></td><td>Dos fármacos desde ≥ 150/90</td><td>Dos fármacos desde ≥ <b>140/90</b> confirmada, idealmente en combinación fija. Meta &lt; 130/80</td><td>A</td></tr>
+        <tr><td><b>LDL, 40–75 años sin ECVA ni factores</b></td><td>Estatina moderada, sin meta numérica</td><td><b>Nuevo:</b> LDL &lt; 100 mg/dL</td><td>A</td></tr>
+        <tr><td><b>LDL, riesgo alto</b></td><td>&lt; 70 y reducción ≥ 50 %</td><td>&lt; 70 mg/dL</td><td>A</td></tr>
+        <tr><td><b>LDL, ECVA</b></td><td>&lt; 55 y reducción ≥ 50 %</td><td>&lt; 55 mg/dL, sin porcentaje de reducción</td><td>A</td></tr>
+        <tr><td><b>Otros</b></td><td colspan="3">PREVENT para estimar riesgo; Lp(a) al menos una vez; un calcio coronario de 0 no aplaza el hipolipemiante; iSGLT2 temprano para prevenir ERC; arGLP-1 a considerar con IMC 27–30; meta inicial de pérdida de peso 5–7 %; insulinas semanales como opción; diabetes relacionada con desnutrición como tipo propio; AID ampliado a DM2 seleccionada y embarazo</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="v56-calc">
+    <h3>Revisión del paciente con DM2 según ADA 2027</h3>
+    <div class="box">
+      <p class="note">Precargado: hombre de 58 años, IMC 32, sin ECVA, hipertenso; PA confirmada 146/88, LDL 112, AST 38, ALT 45, plaquetas 210 000. Ambulatorio.</p>
+      <div class="calc">
+        <label for="k56-edad">Edad (años)<input id="k56-edad" type="number" min="18" max="100" value="58"></label>
+        <label for="k56-imc">IMC (kg/m²)<input id="k56-imc" type="number" step="0.1" min="12" max="70" value="32"></label>
+        <label for="k56-ecva">ECVA establecida<select id="k56-ecva"><option value="0" selected>No</option><option value="1">Sí</option></select></label>
+        <label for="k56-fr">Factores adicionales (HTA, tabaco, ERC, albuminuria, Lp(a) alta, PREVENT alto)<select id="k56-fr"><option value="1" selected>Sí</option><option value="0">No</option></select></label>
+        <label for="k56-ldl">LDL (mg/dL)<input id="k56-ldl" type="number" min="10" max="400" value="112"></label>
+        <label for="k56-pas">PAS confirmada (mmHg)<input id="k56-pas" type="number" min="70" max="260" value="146"></label>
+        <label for="k56-pad">PAD confirmada (mmHg)<input id="k56-pad" type="number" min="40" max="160" value="88"></label>
+        <label for="k56-ast">AST (U/L)<input id="k56-ast" type="number" min="1" max="2000" value="38"></label>
+        <label for="k56-alt">ALT (U/L)<input id="k56-alt" type="number" min="1" max="2000" value="45"></label>
+        <label for="k56-plq">Plaquetas (×10³/µL)<input id="k56-plq" type="number" min="5" max="1500" value="210"></label>
+        <label for="k56-cir">Cirrosis<select id="k56-cir"><option value="no" selected>No</option><option value="comp">Compensada</option><option value="desc">Descompensada</option></select></label>
+        <label for="k56-hosp">Glucosa mínima si está hospitalizado con insulina<input id="k56-hosp" type="number" min="20" max="600" placeholder="vacío si es ambulatorio"></label>
+      </div>
+      <div class="result"><span class="big" id="k56-dx">—</span><span id="k56-pill"></span></div>
+      <div class="tbl" style="margin-top:12px"><table style="min-width:0"><tbody id="k56-out"></tbody></table></div>
+      <p class="note" style="margin-top:8px">FIB-4 = edad × AST / (plaquetas [×10⁹/L] × √ALT). Reducción de LDL esperada: estatina de intensidad moderada 30–49 %, alta ≥ 50 %, ezetimiba ≈ 20–25 % adicional. Herramienta educativa basada en ADA 2027.</p>
+    </div>
+  </section>
+
+  <section id="v56-analisis">
+    <h3>Puntos clave</h3>
+    <div class="verdicts">
+      <div class="vd"><span class="tag ok">Clave</span><p><b>Sensor desde el diagnóstico.</b> La MCG deja de ser un recurso reservado al insulinizado: se considera en el adulto con DM2 recién diagnosticada aunque solo reciba metformina o un arGLP-1. Su valor en esa fase es educativo: el paciente ve el efecto de cada comida y del ejercicio. Metas del consenso internacional: tiempo en rango (70–180) &gt; 70 %, por debajo de 70 &lt; 4 %, por debajo de 54 &lt; 1 %, coeficiente de variación ≤ 36 %.</p></div>
+      <div class="vd"><span class="tag add">Matiz</span><p><b>GMI cuando la HbA1c miente:</b> anemia ferropénica o hemolítica, transfusión reciente, hemoglobinopatías, ERC avanzada o diálisis, embarazo y tratamiento con eritropoyetina. GMI (%) = 3,31 + 0,02392 × glucosa media (mg/dL), calculado con al menos 14 días de datos y ≥ 70 % de uso del sensor. Una diferencia de más de 0,5 puntos entre GMI y HbA1c es común y no indica error del sensor.</p></div>
+      <div class="vd"><span class="tag ok">Clave</span><p><b>Hospital: actuar antes de la hipoglucemia.</b> Una glucosa entre 70 y 99 con insulina es la señal previa; ya se considera reducir la dosis (en general 10–20 %), sobre todo si el paciente come menos, se suspendieron esteroides, empeoró la función renal o hay ayuno programado. Con &lt; 70 la revisión del esquema es obligatoria.</p></div>
+      <div class="vd"><span class="tag ok">Clave</span><p><b>FIB-4 ≥ 1,0 en el diabético obeso.</b> Bajar el corte aumenta la sensibilidad en la población con más riesgo de fibrosis avanzada. Lectura de la elastografía transitoria: &lt; 8 kPa riesgo bajo (control de FIB-4 cada 1–2 años); 8–12 kPa indeterminado; ≥ 12 kPa fibrosis avanzada probable, derivar a hepatología. En mayores de 65 años el FIB-4 sube con la edad y da falsos positivos.</p></div>
+      <div class="vd"><span class="tag add">Matiz</span><p><b>Resmetirom</b> (agonista del receptor β tiroideo): indicado en esteatohepatitis sin cirrosis con fibrosis F2–F3, junto con dieta y ejercicio. Dosis: 80 mg/día con peso &lt; 100 kg y 100 mg/día con ≥ 100 kg. Interacciones: con clopidogrel se baja la dosis; con gemfibrozilo no se usa; limita la estatina a rosuvastatina o simvastatina 20 mg o atorvastatina o pravastatina 40 mg. Se evita en cirrosis descompensada. Alternativas con beneficio hepático en el diabético: arGLP-1 (semaglutida), pioglitazona y tirzepatida.</p></div>
+      <div class="vd"><span class="tag crit">Precaución</span><p><b>Cirrosis descompensada:</b> se suspende la estatina y la glucemia se maneja con insulina. Metformina, iSGLT2 y arGLP-1 pierden seguridad o eficacia en esta fase. En la cirrosis compensada la estatina se mantiene: reduce descompensaciones y mortalidad.</p></div>
+      <div class="vd"><span class="tag ok">Clave</span><p><b>140/90 confirmada = dos fármacos de entrada.</b> Combinación preferida: IECA o ARA-II más calcioantagonista dihidropiridínico o diurético tiazídico, en una sola tableta para mejorar la adherencia. Meta &lt; 130/80, con PAS &lt; 120 cuando se logra sin efectos adversos. Entre 130–139/80–89, un fármaco más cambios del estilo de vida. Con albuminuria, el IECA o ARA-II va siempre.</p></div>
+      <div class="vd"><span class="tag ok">Clave</span><p><b>Lípidos por metas numéricas.</b> Sin ECVA ni factores: LDL &lt; 100. Riesgo alto: &lt; 70. ECVA: &lt; 55, y si no se alcanza con estatina de alta intensidad se agrega ezetimiba y luego un inhibidor de PCSK9. Medir Lp(a) una vez en la vida; la apoB y el colesterol no-HDL son metas secundarias útiles con triglicéridos altos.</p></div>
+      <div class="vd"><span class="tag crit">Contexto local</span><p><b>En Ecuador:</b></p>
+        <p><b>MCG:</b> los sensores se compran en el sector privado y el costo limita su uso continuo. Un sensor de 14 días cada 3–6 meses ya permite calcular GMI y tiempo en rango, y sirve como herramienta educativa en el recién diagnosticado.</p>
+        <p><b>Hígado:</b> el FIB-4 se calcula con exámenes del control habitual. La elastografía transitoria está concentrada en centros de referencia; si el ecógrafo tiene elastografía por onda de corte (2D-SWE), es una alternativa, con puntos de corte propios del equipo. Verificar el registro sanitario y el costo del resmetirom antes de plantearlo.</p>
+        <p><b>Presión:</b> las combinaciones fijas de losartán con amlodipino o con hidroclorotiazida, y de telmisartán con amlodipino, están disponibles en farmacia; en la red pública suele haber que usar los componentes por separado.</p>
+        <p><b>Lípidos:</b> atorvastatina y rosuvastatina están en la red pública; la ezetimiba es sobre todo de compra privada.</p></div>
+      <div class="vd"><span class="tag add">Para la cátedra</span><p>Tomar un mismo paciente (DM2, 60 años, IMC 31, PA 142/86, LDL 95, FIB-4 1,1) y decidir con los Standards 2026 y con los 2027: monoterapia antihipertensiva frente a combinación; sin elastografía frente a elastografía; LDL en meta o no según el riesgo. Muestra cómo cambian tres conductas con el mismo laboratorio.</p></div>
+    </div>
+    <div class="callout"><strong>En la consulta del diabético:</strong> en cada control, calcular el FIB-4, confirmar la PA y comparar el LDL con su meta por riesgo. PA ≥ 140/90 confirmada: dos fármacos en una tableta. FIB-4 ≥ 1,0 con obesidad: elastografía. Si la HbA1c no cuadra con la clínica, pedir un sensor y usar el GMI.</div>
+  </section>
+
+  <section id="v56-quiz">
+    <h3>Autoevaluación</h3>
+    <div class="quiz" data-quiz="v56"></div>
+  </section>
+  <p class="note">Referencias: American Diabetes Association Professional Practice Committee. Standards of Care in Diabetes—2027, Diabetes Care 2027;50(Suppl 1); Summary of Revisions: Standards of Care in Diabetes—2027, Diabetes Care 2027;50(Suppl 1):S6; Battelino T et al. Clinical targets for CGM data interpretation: recommendations from the International Consensus on Time in Range, Diabetes Care 2019; Bergenstal RM et al. Glucose Management Indicator (GMI), Diabetes Care 2018; Harrison SA et al. A phase 3, randomized, controlled trial of resmetirom in NASH with liver fibrosis (MAESTRO-NASH), NEJM 2024; Khan SS et al. Development and validation of the AHA PREVENT equations, Circulation 2024; ficha técnica de resmetirom (Rezdiffra), FDA.</p>
+</article>
+
+
+<footer>Contenido de actualización clínica basado en guías y literatura citadas en cada pestaña. No reemplaza las guías institucionales. Colección organizada por temas: <a href="videoteca-clinica-1.html">Videoteca Clínica 1: Cardiología y ECG (pestañas 1–16, 42 y 54)</a> · <b>Videoteca Clínica 2: Diabetes y metabolismo (pestañas 17–24, 41, 44, 46, 49 y 56)</b> · <a href="videoteca-clinica-3.html">Videoteca Clínica 3: Urgencias, críticos y medio interno (pestañas 25–31, 43, 47, 48, 50, 52, 53 y 55)</a> · <a href="videoteca-clinica-4.html">Videoteca Clínica 4: Hígado, hematología, reumatología y neurología (pestañas 32–40, 45 y 51)</a>.</footer>
 </div>
 
 <script>
 const QUIZ = {
+  v56: [
+    {q:"Adulto con DM2 recién diagnosticada, tratado solo con metformina. Según ADA 2027, ¿la MCG?",
+     o:["No está indicada sin insulina","Puede considerarse desde el diagnóstico","Solo si tiene hipoglucemias","Solo en DM1"], a:1,
+     e:"ADA 2027 (A) extiende la consideración de MCG a adultos con cualquier tratamiento, desde el diagnóstico."},
+    {q:"Paciente hospitalizado con insulina basal-bolo; glucosa matinal de 88 mg/dL, sin síntomas. ¿Conducta según ADA 2027?",
+     o:["Ninguna: está en rango normal","Considerar ajustar el esquema","Suspender toda la insulina","Dar 15 g de glucosa"], a:1,
+     e:"Nuevo en 2027 (C): con glucosa < 100 mg/dL se considera ajustar el esquema, antes de llegar a < 70."},
+    {q:"Mujer con DM2, IMC 33, FIB-4 de 1,15. ¿Qué corresponde?",
+     o:["Riesgo bajo, repetir en 2 años","Considerar elastografía","Biopsia hepática","Iniciar resmetirom"], a:1,
+     e:"En DM2 con obesidad, ADA 2027 (B) baja el corte a FIB-4 ≥ 1,0 para pedir elastografía. El resmetirom requiere F2–F3 documentada."},
+    {q:"DM2 sin ECVA, PA confirmada de 144/86. ¿Tratamiento inicial según ADA 2027?",
+     o:["Estilo de vida 3 meses","Un IECA en monoterapia","Dos fármacos, idealmente en una tableta","Tres fármacos"], a:2,
+     e:"El umbral para iniciar dos antihipertensivos bajó de 150/90 a 140/90 (A)."},
+    {q:"DM2 con infarto previo, LDL 62 mg/dL con atorvastatina 80 mg. ¿Qué indica ADA 2027?",
+     o:["Está en meta porque bajó más del 50 %","Meta < 55: agregar ezetimiba","Meta < 70: mantener","Suspender la estatina"], a:1,
+     e:"Con ECVA la meta es LDL < 55 mg/dL, sin porcentaje de reducción. 62 está fuera de meta: agregar ezetimiba."}
+  ],
   v7: [
     {q:"PTOG con 75 g: ayunas 94, 1 h 172, 2 h 128 mg/dL. ¿Interpretación?",
      o:["Normal en todos los puntos","Riesgo aumentado por glucosa a la hora ≥ 155 (IDF 2024)","Diabetes","Intolerancia a la glucosa"], a:1,
@@ -1393,7 +1575,13 @@ const QUIZ = {
      e:"Los iSGLT2 producen CAD con glucosa casi normal. Se trata igual, pero la dextrosa acompaña a la insulina desde el comienzo."},
     {q:"¿Cuándo se apaga la bomba de insulina al pasar a SC?",
      o:["Al mismo tiempo que se aplica la basal","1–2 h después de aplicar la insulina basal SC","Cuando la glucosa baja de 250","6 h antes de la basal"], a:1,
-     e:"La insulina IV tiene vida media de minutos. La basal SC necesita 1–2 h para actuar; apagar antes deja un hueco y la CAD reaparece."}
+     e:"La insulina IV tiene vida media de minutos. La basal SC necesita 1–2 h para actuar; apagar antes deja un hueco y la CAD reaparece."},
+    {q:"¿Qué paso libera la entrada de ácidos grasos a la mitocondria hepática en la CAD?",
+     o:["Aumento del malonil-CoA","Caída del malonil-CoA, que deja libre a la CPT1","Activación de la HMG-CoA reductasa","Mayor captación de glucosa por GLUT4"], a:1,
+     e:"Con glucagón alto e insulina baja cae el malonil-CoA, que normalmente inhibe la CPT1; los ácidos grasos entran a la mitocondria y se oxidan hasta cetonas."},
+    {q:"Paciente en tratamiento de CAD que mejora clínicamente, pero la tira de orina muestra más cetonas que al ingreso. ¿Explicación?",
+     o:["Fracaso del tratamiento","El β-OHB se convierte en acetoacetato, que es lo que detecta el nitroprusiato","Contaminación de la muestra","Hipoglucemia de rebote"], a:1,
+     e:"El nitroprusiato no detecta β-OHB. Al tratar, el β-OHB pasa a acetoacetato y la tira parece empeorar. Seguir con β-OHB en sangre."}
   ],
   v41: [
     {q:"DM2 de 90 kg que inicia insulina basal. ¿Dosis inicial razonable?",
@@ -1703,6 +1891,33 @@ function h49Calc(){
 ['h49-edad','h49-peso','h49-tsh1','h49-tsh2','h49-t4','h49-tpo','h49-sx','h49-emb','h49-cv'].forEach(id=>{const e=document.getElementById(id);e.addEventListener('input',h49Calc);e.addEventListener('change',h49Calc);});
 h49Calc();
 
+function c24Calc(){
+  const g=id=>parseFloat(document.getElementById(id).value);
+  const na=g('c24-na'),cl=g('c24-cl'),hc=g('c24-hco3'),glu=g('c24-glu'),k=g('c24-k'),ph=g('c24-ph');
+  const dx=document.getElementById('c24-dx'),pe=document.getElementById('c24-pill'),out=document.getElementById('c24-out');
+  if([na,cl,hc,glu].some(isNaN)){dx.textContent='—';pe.innerHTML='';out.innerHTML='';return;}
+  const ag=na-(cl+hc), dag=ag-12, dhc=24-hc, ratio=dhc>0?dag/dhc:NaN;
+  const nac=na+1.6*(glu-100)/100, osm=2*na+glu/18;
+  const f=x=>x.toFixed(1).replace('.',',');
+  dx.textContent='Anión gap '+f(ag)+' mEq/L';
+  pe.innerHTML= ag>12 ? '<span class="pill crit">Gap alto</span>' : '<span class="pill ok">Gap normal</span>';
+  const r=[];
+  r.push(['Anión gap',f(ag)+' (normal 10–12). '+(ag>12?'Cetoaniones u otro anión no medido.':'Si hay acidosis con gap normal, pensar en fase de recuperación hiperclorémica.')]);
+  if(ag>12 && dhc>0){let t= ratio<1?'< 1: suma acidosis de gap normal (hiperclorémica)':(ratio>2?'> 2: suma alcalosis metabólica (vómitos)':'1–2: acidosis de gap alto pura; en la CAD suele estar cerca de 1');
+    r.push(['Delta-delta (pestaña 52)','ΔAG '+f(dag)+' / ΔHCO₃ '+f(dhc)+' = '+f(ratio)+' → '+t]);}
+  r.push(['Na⁺ corregido',f(nac)+' mEq/L'+(nac>145?': déficit de agua libre; tras la 1.ª hora, considerar NaCl 0,45 %':'')]);
+  r.push(['Osmolaridad efectiva',f(osm)+' mOsm/kg'+(osm>320?': componente hiperosmolar':'')]);
+  if(!isNaN(k)){let t;
+    if(k<3.5) t='Bajo con acidosis: déficit muy grande. No iniciar insulina hasta K⁺ > 3,5.';
+    else if(k<=5) t='Normal en apariencia: el déficit total está oculto. Reponer 20–30 mEq por litro desde que inicia la insulina.';
+    else t='Alto por salida celular, no por exceso. No reponer aún; control c/2 h: bajará con la insulina.';
+    r.push(['K⁺ '+String(k).replace('.',','),t]);}
+  if(!isNaN(ph)) r.push(['pH '+String(ph).replace('.',','), ph<7.0?'Única situación con bicarbonato (100 mEq en 2 h + 20 mEq de K⁺).':'Sin bicarbonato: la acidosis se corrige al frenar la cetogénesis.']);
+  out.innerHTML=r.map(x=>'<tr><td>'+x[0]+'</td><td>'+x[1]+'</td></tr>').join('');
+}
+['c24-na','c24-cl','c24-hco3','c24-glu','c24-k','c24-ph'].forEach(id=>{const e=document.getElementById(id);e.addEventListener('input',c24Calc);});
+c24Calc();
+
 function i20Calc(){
   const peso=+document.getElementById('i20-peso').value, glu=+document.getElementById('i20-glu').value, fr=document.getElementById('i20-fr').value, ing=document.getElementById('i20-ing').value;
   const dx=document.getElementById('i20-dx'), pe=document.getElementById('i20-pill'), out=document.getElementById('i20-out');
@@ -1738,6 +1953,62 @@ function i20Calc(){
 }
 ['i20-peso','i20-glu','i20-fr','i20-ing'].forEach(id=>{const e=document.getElementById(id);e.addEventListener('input',i20Calc);e.addEventListener('change',i20Calc);});
 i20Calc();
+
+function k56Calc(){
+  const v=id=>document.getElementById(id).value, g=id=>parseFloat(v(id));
+  const edad=g('k56-edad'), imc=g('k56-imc'), ldl=g('k56-ldl'), pas=g('k56-pas'), pad=g('k56-pad');
+  const ast=g('k56-ast'), alt=g('k56-alt'), plq=g('k56-plq'), hosp=g('k56-hosp');
+  const ecva=v('k56-ecva')==='1', fr=v('k56-fr')==='1', cir=v('k56-cir');
+  const dx=document.getElementById('k56-dx'), pillEl=document.getElementById('k56-pill'), out=document.getElementById('k56-out');
+  const pill=(t,k)=>'<span class="pill '+k+'">'+t+'</span>';
+  const f=(x,d)=>x.toFixed(d).replace('.',',');
+  const rows=[]; let pend=0;
+  if(isNaN(edad)){dx.textContent='—';pillEl.innerHTML='';out.innerHTML='';return;}
+  // Lípidos
+  if(!isNaN(ldl)){
+    let meta,grupo;
+    if(ecva){meta=55;grupo='ECVA';}
+    else if(fr||edad>75){meta=70;grupo='riesgo alto';}
+    else if(edad>=40){meta=100;grupo='40–75 años sin ECVA ni factores';}
+    else {meta=100;grupo='menor de 40 sin factores (individualizar)';}
+    if(cir==='desc'){rows.push(['LDL','Cirrosis descompensada: suspender la estatina (ADA 2027, B). La meta de LDL no aplica']);pend++;}
+    else if(ldl<meta) rows.push(['LDL',ldl+' mg/dL: en meta (&lt; '+meta+', '+grupo+'). Mantener tratamiento']);
+    else {
+      const red=Math.round((ldl-meta+1)/ldl*100);
+      let sug = red<30?'estatina de intensidad moderada': red<50?'estatina de intensidad moderada a alta': red<65?'estatina de alta intensidad': 'estatina de alta intensidad + ezetimiba'+(ecva?'; si no alcanza, iPCSK9':'');
+      rows.push(['LDL',ldl+' mg/dL, meta &lt; '+meta+' ('+grupo+'). Falta bajar ≈ '+red+' %: '+sug+(cir==='comp'?'. En cirrosis compensada la estatina se mantiene':'')]);pend++;
+    }
+  }
+  // Presión
+  if(!isNaN(pas)&&!isNaN(pad)){
+    if(pas>=140||pad>=90){rows.push(['Presión',pas+'/'+pad+' confirmada: iniciar dos fármacos, idealmente en una tableta (IECA o ARA-II + calcioantagonista o tiazida). Meta &lt; 130/80 (ADA 2027, A)']);pend++;}
+    else if(pas>=130||pad>=80){rows.push(['Presión',pas+'/'+pad+': fuera de meta. Un fármaco (IECA o ARA-II si hay albuminuria) y estilo de vida. Meta &lt; 130/80']);pend++;}
+    else rows.push(['Presión',pas+'/'+pad+': en meta (&lt; 130/80)'+(pas>=120?'; PAS &lt; 120 si se logra sin efectos adversos':'')]);
+  }
+  // Hígado
+  if(cir==='desc'){rows.push(['Hígado','Cirrosis descompensada: hepatología; glucemia con insulina; resmetirom contraindicado']);pend++;}
+  else if(cir==='comp'){rows.push(['Hígado','Cirrosis compensada: hepatología. Resmetirom está indicado solo sin cirrosis']);pend++;}
+  else if(!isNaN(ast)&&!isNaN(alt)&&!isNaN(plq)&&alt>0&&plq>0){
+    const fib=edad*ast/(plq*Math.sqrt(alt)), obes=!isNaN(imc)&&imc>=30, corte=obes?1.0:1.3;
+    let c;
+    if(fib>=2.67){c='riesgo alto de fibrosis avanzada: elastografía y derivación a hepatología';pend++;}
+    else if(fib>=corte){c='≥ '+f(corte,1)+(obes?' con obesidad (ADA 2027, B)':'')+': pedir elastografía (o ELF). Si sale F2–F3 sin cirrosis, valorar resmetirom o arGLP-1 con hepatología';pend++;}
+    else c='por debajo de '+f(corte,1)+': riesgo bajo. Repetir FIB-4 en 1–2 años';
+    rows.push(['FIB-4',f(fib,2)+': '+c+(edad>=65&&fib>=corte&&fib<2.67?'. En ≥ 65 años el FIB-4 da falsos positivos':'')]);
+  }
+  // Hospital
+  if(!isNaN(hosp)){
+    if(hosp<70){rows.push(['Hospital','Glucosa mínima '+hosp+' mg/dL: revisar el esquema de insulina ya (bajar 10–20 % y buscar la causa)']);pend++;}
+    else if(hosp<100){rows.push(['Hospital','Glucosa mínima '+hosp+' mg/dL: considerar ajustar el esquema (nuevo, ADA 2027, C). Revisar ingesta, esteroides y función renal']);pend++;}
+    else rows.push(['Hospital','Glucosa mínima '+hosp+' mg/dL: sin señal de hipoglucemia inminente']);
+  }
+  rows.push(['MCG','Considerar sensor aunque no use insulina (ADA 2027, A); si la HbA1c no es confiable, usar el GMI']);
+  dx.textContent = pend===0?'Sin cambios necesarios':pend+(pend===1?' ajuste pendiente':' ajustes pendientes');
+  pillEl.innerHTML = pend===0?pill('En meta','ok'):pend>=3?pill('Varias acciones','crit'):pill('Ajustar','add');
+  out.innerHTML=rows.map(r=>'<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>').join('');
+}
+['k56-edad','k56-imc','k56-ecva','k56-fr','k56-ldl','k56-pas','k56-pad','k56-ast','k56-alt','k56-plq','k56-cir','k56-hosp'].forEach(id=>{const e=document.getElementById(id);e.addEventListener('input',k56Calc);e.addEventListener('change',k56Calc);});
+k56Calc();
 
 function renderQuiz(el){
   const items = QUIZ[el.dataset.quiz]; let score=0, done=0;
