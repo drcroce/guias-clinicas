@@ -239,6 +239,21 @@ tbody tr:nth-child(even){background:#fcfaf7!important;}
 /* Evitar aspecto completamente blanco */
 main > section > .grid > div, main > section .rounded-xl{border-color:#d8d0c6!important;}
 
+
+/* Esquema empírico por foco */
+.ef{background:#fff;border:1px solid #d8d0c6;border-radius:12px;padding:18px;color:#344054;font-size:14px;line-height:1.5}
+.ef h3{font-size:18px;font-weight:700;margin:0 0 6px}.ef h4{font-size:15px;font-weight:700;margin:0 0 6px}
+.ef-in{margin:0 0 12px}
+.ef details{border:1px solid #e8b6ae;border-radius:10px;margin:0 0 8px;overflow:hidden}
+.ef summary{cursor:pointer;padding:11px 14px;font-weight:700;background:#fff0ed;color:#8b1e16}
+.ef-h,.ef-r{display:grid;grid-template-columns:1fr 1.2fr 1.4fr;gap:14px;padding:10px 14px}
+.ef-h{font-size:12px;font-weight:700;background:#efe7de}
+.ef-r{border-top:1px solid #ece5dc}.ef-a{font-weight:600}.ef-b{color:#174a7c;font-weight:700}
+.ef-n{margin:0;padding:11px 14px;background:#fff5df;color:#764b00;border-top:1px solid #f2d59a}
+.ef-d{background:#eaf3ff;border:1px solid #b9d7ff;border-radius:10px;padding:13px 14px;margin-top:12px}
+.ef-d ul{list-style:disc;margin:0;padding-left:20px}.ef-d li{margin:3px 0}
+.ef-f{font-size:12px;color:#667085;margin:10px 0 0}
+@media(max-width:700px){.ef{padding:13px}.ef-h{display:none}.ef-r{grid-template-columns:1fr;gap:3px}}
 </style>
 <link href="../assets/croce.css" rel="stylesheet"/>
 </head>
@@ -744,10 +759,66 @@ main > section > .grid > div, main > section .rounded-xl{border-color:#d8d0c6!im
 <li>Al menos <strong>dos sets de hemocultivos</strong> antes de iniciar antibióticos (la evidencia sobre la técnica exacta de espaciamiento entre tomas es limitada).</li>
 </ul>
 </div>
+<!-- ESQUEMA EMPÍRICO POR FOCO -->
+<div class="ef" id="esquema-foco">
+<h3>Esquema empírico inicial según el foco</h3>
+<p class="ef-in">Adulto, dosis con función renal normal. La primera dosis va completa aunque haya falla renal; el ajuste empieza en las siguientes. Pesan más que la tabla los cultivos previos del paciente, los antibióticos de los últimos 90 días y la resistencia local.</p>
+<details open><summary>Respiratorio</summary>
+<div class="ef-h"><span>Escenario</span><span>Esquema</span><span>Observaciones</span></div>
+<div class="ef-r"><div class="ef-a">NAC grave, sin riesgo de Pseudomonas ni SARM</div><div class="ef-b">Ceftriaxona 2 g IV c/24 h + azitromicina 500 mg IV c/24 h</div><div>Alternativa al macrólido: levofloxacino 750 mg IV c/24 h, siempre junto al betalactámico.</div></div>
+<div class="ef-r"><div class="ef-a">NAC grave con anafilaxia a betalactámicos</div><div class="ef-b">Levofloxacino 750 mg IV c/24 h + aztreonam 2 g IV c/8 h</div><div>En la NAC grave la quinolona sola no está recomendada. Sirve como monoterapia en el hospitalizado no grave. Con alergia leve a penicilina se puede usar ceftriaxona.</div></div>
+<div class="ef-r"><div class="ef-a">NAC con riesgo de Pseudomonas (aislamiento previo, bronquiectasias, hospitalización con ATB IV en 90 días)</div><div class="ef-b">Piperacilina-tazobactam 4,5 g IV c/6 h + azitromicina 500 mg IV c/24 h</div><div>Si hubo SARM previo, sumar vancomicina o linezolid 600 mg IV c/12 h.</div></div>
+<div class="ef-r"><div class="ef-a">Neumonía nosocomial sin choque, sin ventilación mecánica y sin ATB IV en 90 días</div><div class="ef-b">Cefepime 2 g IV c/8 h o piperacilina-tazobactam 4,5 g IV c/6 h</div><div>Cobertura de SARM si hay colonización previa o si la unidad supera 20 % de SARM o no conoce su cifra.</div></div>
+<div class="ef-r"><div class="ef-a">Neumonía nosocomial con choque, ventilación mecánica (incluida la asociada a ventilador) o ATB IV en 90 días</div><div class="ef-b">Cefepime 2 g IV c/8 h o meropenem 1 g IV c/8 h + amikacina 15-20 mg/kg/día + vancomicina o linezolid</div><div>Dos antipseudomónicos de clases distintas y cobertura de SARM desde la primera dosis. Retirar lo que sobre con los cultivos.</div></div>
+<p class="ef-n">Aspiración: no agregar anaerobios salvo absceso o empiema. Pedir cultivo de esputo o aspirado traqueal y antígenos urinarios de neumococo y Legionella en la NAC grave.</p></details>
+<details><summary>Urinario</summary>
+<div class="ef-h"><span>Escenario</span><span>Esquema</span><span>Observaciones</span></div>
+<div class="ef-r"><div class="ef-a">Sepsis sin choque, sin riesgo de BLEE</div><div class="ef-b">Ceftriaxona 2 g IV c/24 h</div><div>IDSA 2025: elegir un antibiótico con sensibilidad local ≥ 80 %.</div></div>
+<div class="ef-r"><div class="ef-a">Choque séptico, o riesgo de BLEE (urocultivo previo con BLEE, ATB u hospitalización en 90 días)</div><div class="ef-b">Meropenem 1 g IV c/8 h</div><div>En choque el umbral sube a ≥ 90 % de sensibilidad. Piperacilina-tazobactam no es confiable frente a BLEE.</div></div>
+<div class="ef-r"><div class="ef-a">Asociada a sonda o nosocomial, sin BLEE previa</div><div class="ef-b">Piperacilina-tazobactam 4,5 g IV c/6 h</div><div>Cubre Pseudomonas y Enterococcus faecalis. Cambiar la sonda y tomar el urocultivo de la nueva.</div></div>
+<p class="ef-n">Ecografía renal precoz, de inmediato si hay choque: la obstrucción infectada se descomprime de urgencia (doble J o nefrostomía). Evitar quinolonas si las recibió en los últimos 12 meses. En urocultivos de Quito de 2024, 20,1 % de las E. coli eran BLEE (USFQ); con una cifra así la ceftriaxona no llega al 90 % que se exige en choque.</p></details>
+<details><summary>Abdominal y biliar</summary>
+<div class="ef-h"><span>Escenario</span><span>Esquema</span><span>Observaciones</span></div>
+<div class="ef-r"><div class="ef-a">Comunitaria leve a moderada, sin choque</div><div class="ef-b">Ceftriaxona 2 g IV c/24 h + metronidazol 500 mg IV c/8 h</div><div>No requiere cobertura de enterococo ni de Pseudomonas.</div></div>
+<div class="ef-r"><div class="ef-a">Comunitaria grave o con choque</div><div class="ef-b">Piperacilina-tazobactam 4,5 g IV c/6 h</div><div>Ya cubre anaerobios: no sumar metronidazol. Si hay riesgo de BLEE, meropenem.</div></div>
+<div class="ef-r"><div class="ef-a">Posoperatoria, nosocomial o BLEE previa</div><div class="ef-b">Meropenem 1 g IV c/8 h ± vancomicina</div><div>La vancomicina cubre SARM y Enterococcus faecium, que el meropenem no cubre. Valorar equinocandina si hay perforación alta recurrente o Candida en el cultivo.</div></div>
+<p class="ef-n">Colangitis: drenaje biliar urgente si hay choque o disfunción orgánica; en el resto, en 24-48 h. Con foco controlado, 4 días de antibiótico bastan en la infección intraabdominal (STOP-IT).</p></details>
+<details><summary>Piel y partes blandas</summary>
+<div class="ef-h"><span>Escenario</span><span>Esquema</span><span>Observaciones</span></div>
+<div class="ef-r"><div class="ef-a">Celulitis no purulenta con signos sistémicos, sin sepsis</div><div class="ef-b">Cefazolina 2 g IV c/8 h</div><div>Cubre estreptococo y S. aureus sensible. No alcanza como esquema único si hay sepsis.</div></div>
+<div class="ef-r"><div class="ef-a">Celulitis con sepsis, hipotensión o inmunosupresión</div><div class="ef-b">Vancomicina + piperacilina-tazobactam 4,5 g IV c/6 h</div><div>IDSA 2014, forma grave. Descartar infección necrotizante antes de rotularla como celulitis.</div></div>
+<div class="ef-r"><div class="ef-a">Absceso o SARM previo</div><div class="ef-b">Vancomicina + drenaje</div><div>Cultivar el pus. Sin drenaje el antibiótico fracasa.</div></div>
+<div class="ef-r"><div class="ef-a">Fascitis necrotizante</div><div class="ef-b">Piperacilina-tazobactam 4,5 g IV c/6 h + vancomicina + clindamicina 900 mg IV c/8 h</div><div>Opción: piperacilina-tazobactam + linezolid 600 mg IV c/12 h. El linezolid cubre SARM y frena toxinas, y reemplaza a la vancomicina y a la clindamicina. Desbridamiento inmediato, sin esperar imagen.</div></div>
+<p class="ef-n">Dolor desproporcionado, bulas hemorrágicas, crepitación o anestesia cutánea obligan a llamar a cirugía. Marcar el borde del eritema. Herida con agua de mar o consumo de mariscos crudos en hepatópata: pensar en Vibrio vulnificus y agregar doxiciclina 100 mg IV c/12 h + ceftriaxona.</p></details>
+<details><summary>Sistema nervioso central</summary>
+<div class="ef-h"><span>Escenario</span><span>Esquema</span><span>Observaciones</span></div>
+<div class="ef-r"><div class="ef-a">Meningitis bacteriana, 18 a 50 años</div><div class="ef-b">Ceftriaxona 2 g IV c/12 h + vancomicina</div><div>La dosis de ceftriaxona es el doble de la habitual.</div></div>
+<div class="ef-r"><div class="ef-a">Mayor de 50 años, embarazo, alcoholismo o inmunosupresión</div><div class="ef-b">Lo anterior + ampicilina 2 g IV c/4 h</div><div>Cubre Listeria, resistente a todas las cefalosporinas.</div></div>
+<div class="ef-r"><div class="ef-a">Todo adulto con sospecha de meningitis bacteriana</div><div class="ef-b">Dexametasona 10 mg IV c/6 h</div><div>Primera dosis antes del antibiótico o junto con él. Completar 4 días si es neumococo; suspender si se identifica otro germen.</div></div>
+<div class="ef-r"><div class="ef-a">Posneuroquirúrgica o por derivación</div><div class="ef-b">Vancomicina + cefepime 2 g IV c/8 h o meropenem 2 g IV c/8 h</div><div>Cubre estafilococos y gramnegativos, incluida Pseudomonas.</div></div>
+<p class="ef-n">Orden: hemocultivos, dexametasona, antibiótico. La punción lumbar va primero solo si se hace sin demora. TC antes de la punción si hay focalidad, papiledema, convulsión reciente, deterioro de conciencia, inmunosupresión o lesión previa del SNC. Agregar aciclovir 10 mg/kg IV c/8 h si hay sospecha de encefalitis herpética.</p></details>
+<details><summary>Sin foco claro y neutropenia febril</summary>
+<div class="ef-h"><span>Escenario</span><span>Esquema</span><span>Observaciones</span></div>
+<div class="ef-r"><div class="ef-a">Choque séptico sin foco</div><div class="ef-b">Piperacilina-tazobactam 4,5 g IV c/6 h + vancomicina</div><div>Si no se sospecha abdomen ni tejido necrótico, cefepime 2 g IV c/8 h + vancomicina evita anaerobios innecesarios (SSC 2026).</div></div>
+<div class="ef-r"><div class="ef-a">Sin foco, con BLEE previa o ATB de amplio espectro reciente</div><div class="ef-b">Meropenem 1 g IV c/8 h + vancomicina</div><div>Retirar la vancomicina a las 48 h si no aparece SARM ni otro grampositivo resistente.</div></div>
+<div class="ef-r"><div class="ef-a">Neutropenia febril estable (neutrófilos &lt; 500/µL, o que se espera bajen de 500 en 48 h)</div><div class="ef-b">Cefepime 2 g IV c/8 h o piperacilina-tazobactam 4,5 g IV c/6 h</div><div>Monoterapia antipseudomónica. La vancomicina no va de rutina.</div></div>
+<div class="ef-r"><div class="ef-a">Neutropenia febril con choque</div><div class="ef-b">Meropenem 1 g IV c/8 h + vancomicina ± amikacina 15-20 mg/kg</div><div>La vancomicina también se agrega si hay infección del catéter, de piel o neumonía.</div></div>
+<p class="ef-n">Buscar en catéteres, piel, boca, senos paranasales y región perianal (inspección, sin tacto rectal en el neutropénico). Antifúngico empírico si la fiebre persiste 4-7 días con antibiótico adecuado en neutropenia de alto riesgo. En el invierno de la Costa, descartar leptospirosis, dengue grave y malaria.</p></details>
+<div class="ef-d"><h4>Dosis y administración</h4>
+<ul>
+<li>Vancomicina: carga de 25-30 mg/kg de peso real (máximo 3 g; en obesidad, 20-25 mg/kg). Después, 15-20 mg/kg c/8-12 h según función renal, con meta de AUC 400-600.</li>
+<li>Piperacilina-tazobactam, cefepime y meropenem: primera dosis en 30 min y las siguientes en infusión de 3-4 h.</li>
+<li>Vancomicina con piperacilina-tazobactam: controlar creatinina a diario.</li>
+<li>Cefepime en falla renal: vigilar encefalopatía y mioclonías.</li>
+</ul></div>
+<p class="ef-f">SSC 2026; ATS 2025 e IDSA/ATS 2019 (NAC); IDSA/ATS 2016 (neumonía nosocomial); IDSA 2025 (ITU complicada); IDSA 2014 (piel y partes blandas); IDSA 2004 (meningitis); IDSA 2010 (neutropenia febril); TG18 (colangitis); ASHP/IDSA 2020 (vancomicina).</p>
+</div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
 <div class="bg-slate-900 p-4 rounded-xl border border-slate-700">
 <h4 class="font-bold text-emerald-400 mb-2 flex items-center gap-1.5"><i class="w-4 h-4" data-lucide="trending-down"></i> Duración y Desescalonamiento</h4>
 <p class="text-xs text-slate-300 leading-relaxed">Se recomienda el curso más corto posible — <strong>7 días</strong> para la mayoría de bacteriemias por gramnegativos — con desescalonamiento temprano guiado por resultados de cultivos o procalcitonina.</p>
+<p class="text-xs text-slate-300 leading-relaxed mt-2">Revisar a las 48-72 h. Con germen identificado, pasar al antibiótico de menor espectro que lo cubra. Con cultivos negativos, replantear el diagnóstico y reducir o suspender. Pasar a vía oral si está estable, tolera y hay una opción oral eficaz.</p>
+<p class="text-xs text-slate-300 leading-relaxed mt-2">En BALANCE (NEJM 2024, 3608 pacientes con bacteriemia) 7 días no fueron inferiores a 14: mortalidad a 90 días de 14,5 % y 16,1 %. El ensayo excluyó S. aureus e inmunosupresión grave. Requieren curso largo la bacteriemia por S. aureus (mínimo 14 días), la endocarditis, la osteomielitis, la meningitis por Listeria (21 días) y el foco sin drenar.</p>
 </div>
 <div class="bg-slate-900 p-4 rounded-xl border border-slate-700">
 <h4 class="font-bold text-amber-400 mb-2 flex items-center gap-1.5"><i class="w-4 h-4" data-lucide="scissors"></i> Control del Foco</h4>
@@ -852,6 +923,7 @@ main > section > .grid > div, main > section .rounded-xl{border-color:#d8d0c6!im
 <option value="3">Quiz 3: Choque Séptico y Casos Clínicos Complejos</option>
 <option value="4">Quiz 4: Metas de Cuidado y Transición al Alta (SSC 2026)</option>
 <option value="5">Quiz 5: Fenotipos Avanzados y Actualización 2021→2026</option>
+<option value="6">Quiz 6: Antibiótico Empírico según el Foco</option>
 </select>
 </div>
 </div>
@@ -1233,9 +1305,9 @@ main > section > .grid > div, main > section .rounded-xl{border-color:#d8d0c6!im
                 },
                 {
                     q: "¿Cuál es la ventana de tiempo óptima recomendada para lograr el control físico o quirúrgico del foco infeccioso (ej. drenaje de absceso, retiro de catéter infectado)?",
-                    a: ["En las primeras 6 a 12 horas desde el diagnóstico.", "Dentro de las primeras 48 horas tras ingresar a sala general.", "Únicamente cuando el paciente no tenga requerimiento de vasopresores.", "Se prefiere el manejo puramente médico sin intervención física."],
+                    a: ["Lo antes posible, idealmente en las primeras 6 horas desde el diagnóstico.", "Dentro de las primeras 48 horas tras ingresar a sala general.", "Únicamente cuando el paciente no tenga requerimiento de vasopresores.", "Se prefiere el manejo puramente médico sin intervención física."],
                     c: 0,
-                    f: "El control de la fuente de infección (Source Control) debe realizarse lo más pronto posible, idealmente dentro de las primeras 6-12 horas, ya que ninguna terapia médica sustituye la erradicación física del foco."
+                    f: "El control de la fuente de infección (Source Control) debe realizarse lo más pronto posible, idealmente dentro de las primeras 6 horas (SSC 2026), ya que ninguna terapia médica sustituye la erradicación física del foco."
                 },
                 {
                     q: "Paciente de 65 años con neumonía severa, PAM 58 mmHg tras 3 litros de Ringer Lactato. Lactato sérico de 4.5 mmol/L. ¿Cuál es la conducta inmediata óptima?",
@@ -1342,6 +1414,44 @@ main > section > .grid > div, main > section .rounded-xl{border-color:#d8d0c6!im
                     a: ["Cristaloides balanceados, norepinefrina y control de foco.", "Antipiréticos de rutina para mejorar desenlaces clínicos, probióticos y betabloqueantes para el tratamiento de la sepsis.", "Hemocultivos, lactato sérico y PAM ≥65 mmHg.", "Hidrocortisona, dobutamina y vasopresina."],
                     c: 1,
                     f: "La SSC 2026 incorporó recomendaciones nuevas en contra del uso rutinario de antipiréticos para mejorar desenlaces (sí permitidos para confort sintomático), probióticos, y betabloqueantes para el tratamiento de la sepsis o choque séptico — ninguna de estas figuraba como recomendación formal en 2021."
+                }
+            ],
+            6: [
+                {
+                    q: "Paciente con neumonía comunitaria grave que ingresa a UCI y refiere anafilaxia a la penicilina. ¿Qué esquema empírico corresponde?",
+                    a: ["Levofloxacino 750 mg IV c/24 h como monoterapia.", "Levofloxacino 750 mg IV c/24 h + aztreonam 2 g IV c/8 h.", "Azitromicina 500 mg IV c/24 h como monoterapia.", "Vancomicina + metronidazol."],
+                    c: 1,
+                    f: "En la NAC grave la quinolona no se usa sola. Con anafilaxia a betalactámicos se combina con aztreonam, que no tiene reactividad cruzada relevante con la penicilina (sí con ceftazidima)."
+                },
+                {
+                    q: "Mujer de 68 años con choque séptico urinario. Hace 2 meses recibió ceftriaxona y en el hospital 20 % de las E. coli son BLEE. ¿Qué inicia?",
+                    a: ["Ceftriaxona 2 g IV c/24 h.", "Ciprofloxacino 400 mg IV c/12 h.", "Meropenem 1 g IV c/8 h.", "Fosfomicina 3 g VO."],
+                    c: 2,
+                    f: "IDSA 2025 pide sensibilidad local ≥ 90 % en choque séptico y ≥ 80 % en sepsis sin choque. Con 20 % de BLEE la ceftriaxona no cumple, y el antibiótico reciente suma riesgo."
+                },
+                {
+                    q: "Hombre de 62 años con fiebre, rigidez de nuca y somnolencia. ¿Cuál es el tratamiento inicial?",
+                    a: ["Ceftriaxona 2 g c/24 h y esperar la TC.", "Dexametasona + ceftriaxona 2 g c/12 h + vancomicina + ampicilina 2 g c/4 h, tras hemocultivos y sin esperar la TC.", "Ceftriaxona + vancomicina, y dexametasona al día siguiente.", "Punción lumbar y antibiótico cuando salga el Gram."],
+                    c: 1,
+                    f: "Por encima de 50 años se agrega ampicilina para Listeria. La dexametasona va antes del antibiótico o con la primera dosis. La TC está indicada por el deterioro de conciencia y no retrasa el tratamiento."
+                },
+                {
+                    q: "En la fascitis necrotizante, ¿qué fármaco puede reemplazar a la vez a la vancomicina y a la clindamicina?",
+                    a: ["Daptomicina.", "Metronidazol.", "Cefazolina.", "Linezolid."],
+                    c: 3,
+                    f: "El linezolid cubre SARM e inhibe la síntesis de toxinas. Se combina con piperacilina-tazobactam. El desbridamiento quirúrgico no espera."
+                },
+                {
+                    q: "Neumonía asociada a ventilador con choque séptico. ¿Qué cobertura empírica corresponde?",
+                    a: ["Ceftriaxona + azitromicina.", "Cefepime en monoterapia.", "Dos antipseudomónicos de clases distintas + vancomicina o linezolid.", "Piperacilina-tazobactam + metronidazol."],
+                    c: 2,
+                    f: "IDSA/ATS 2016: choque, ventilación mecánica o antibiótico IV en los últimos 90 días indican doble cobertura antipseudomónica y cobertura de SARM hasta tener cultivos."
+                },
+                {
+                    q: "Paciente en choque séptico con creatinina de 3,2 mg/dL. ¿Cómo se maneja la primera dosis del antibiótico?",
+                    a: ["Media dosis desde el inicio.", "Dosis completa, con ajuste renal en las siguientes.", "Diferirla hasta calcular el aclaramiento.", "Dosis completa solo si está en diálisis."],
+                    c: 1,
+                    f: "El volumen de distribución está aumentado en el choque y la carga no depende de la función renal. Reducir la primera dosis deja al paciente subtratado en las horas críticas."
                 }
             ]
         };
