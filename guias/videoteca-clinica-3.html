@@ -192,7 +192,7 @@ footer a{color:var(--accent)}
       <p><b>Mujer de 78 años con neumonía.</b> Ya recibió 30 mL/kg de cristaloide. PA 78/40, lactato 4,8 mmol/L. ¿Siguiente paso?</p>
       <ul><li>A. Otros 2 L y reevaluar</li><li>B. Esperar el catéter central</li><li>C. Hidrocortisona primero</li><li>D. Norepinefrina periférica, ya</li></ul>
     </div>
-    <div class="callout"><strong>Respuesta: D.</strong> Persiste la hipotensión tras 30 mL/kg: es choque séptico. Norepinefrina por vía periférica de inmediato, con meta de PAM 60–65 por la edad. Más volumen solo si hay respuesta a fluidos demostrada. La hidrocortisona se agrega si persiste la necesidad de norepinefrina, no antes.</div>
+    <div class="callout"><strong>Respuesta: D.</strong> Persiste la hipotensión tras 30 mL/kg: es choque séptico. Norepinefrina por vía periférica de inmediato, con meta de PAM 60–65 por la edad. Más volumen solo si hay respuesta a fluidos demostrada. La hidrocortisona 200 mg/día se suma por tratarse de choque séptico (SSC 2026), pero no reemplaza ni retrasa la norepinefrina.</div>
   </section>
 
   <section id="v11-calc">
@@ -205,7 +205,7 @@ footer a{color:var(--accent)}
         <label for="n-kg">Peso (kg)<input id="n-kg" type="number" min="20" max="250" value="60"></label>
       </div>
       <div class="result" aria-live="polite"><span class="big" id="n-out">0,27</span><span>µg/kg/min</span><span class="pill" id="n-pill"></span></div>
-      <p class="note" style="margin-top:8px" id="n-conc">Valores de ejemplo cargados. Con ≥ 0,25 µg/kg/min durante ≥ 4 h: considerar hidrocortisona. Con 0,25–0,5 µg/kg/min: agregar vasopresina 0,03 U/min.</p>
+      <p class="note" style="margin-top:8px" id="n-conc">Valores de ejemplo cargados. Hidrocortisona: sugerida en todo choque séptico (SSC 2026), sin dosis mínima de norepinefrina. Con 0,25–0,5 µg/kg/min: agregar vasopresina 0,03 U/min.</p>
     </div>
   </section>
 
@@ -218,7 +218,7 @@ footer a{color:var(--accent)}
       <div class="vd"><span class="tag ok">Clave</span><p><b>No vitamina C ni betabloqueadores:</b> LOVIT (NEJM 2022) mostró daño con vitamina C; STRESS-L (landiolol, JAMA 2023) no mostró beneficio. Los almidones aumentan la lesión renal y la necesidad de diálisis.</p></div>
       <div class="vd"><span class="tag ok">Clave</span><p><b>Sepsis posible sin choque:</b> la SSC 2021 da una ventana de evaluación rápida y antibiótico dentro de <b>3 horas</b> si persiste la sospecha, mientras se descartan causas no infecciosas.</p></div>
       <div class="vd"><span class="tag ok">Clave</span><p><b>30 mL/kg no es dogma:</b> en la SSC 2021 era una recomendación débil con evidencia de baja calidad. Más allá del bolo inicial, reevaluar la respuesta a fluidos (elevación pasiva de piernas, VPP, VTI) y usar el <b>llenado capilar</b> como guía (ANDROMEDA-SHOCK). Cristaloides balanceados mejor que salino.</p></div>
-      <div class="vd"><span class="tag ok">Clave</span><p><b>Corticoide:</b> hidrocortisona 200 mg/día (50 mg IV c/6 h o infusión) cuando la norepinefrina es ≥ 0,25 µg/kg/min durante ≥ 4 h. Reduce el tiempo en choque; el efecto sobre la mortalidad es modesto y depende del ensayo (ADRENAL vs APROCCHSS).</p></div>
+      <div class="vd"><span class="tag ok">Clave</span><p><b>Corticoide:</b> hidrocortisona 200 mg/día (50 mg IV c/6 h o infusión) en todo choque séptico (SSC 2026, condicional). El umbral de norepinefrina ≥ 0,25 µg/kg/min por ≥ 4 h era de la edición 2021. Reduce el tiempo en choque; el efecto sobre la mortalidad es modesto y depende del ensayo (ADRENAL vs APROCCHSS).</p></div>
       <div class="vd"><span class="tag ok">Clave</span><p><b>Lactato:</b> repetir a las 2–4 h si está elevado. El objetivo es la tendencia a la baja, no un número aislado. Un lactato ≥ 4 mmol/L obliga a reanimación aunque la PA sea normal (choque críptico).</p></div>
       <div class="vd"><span class="tag crit">Precaución</span><p><b>Control del foco</b> (drenaje, desbridamiento, retiro de catéteres) también es de la hora cero. Sin él, el antibiótico perfecto fracasa.</p></div>
     </div>
@@ -1591,7 +1591,7 @@ const QUIZ = {
      o:["0,027 µg/kg/min","0,27 µg/kg/min","2,7 µg/kg/min","0,5 µg/kg/min"], a:1,
      e:"32 µg/mL × 30 mL/h = 960 µg/h = 16 µg/min; ÷ 60 kg ≈ 0,27 µg/kg/min. Considerar vasopresina e hidrocortisona."},
     {q:"¿Qué intervención NO se recomienda en el choque séptico?",
-     o:["Cristaloides balanceados","Vitamina C IV","Hidrocortisona con norepinefrina ≥ 0,25","Vasopresina como segundo vasopresor"], a:1,
+     o:["Cristaloides balanceados","Vitamina C IV","Hidrocortisona en choque séptico","Vasopresina como segundo vasopresor"], a:1,
      e:"LOVIT mostró más muerte o disfunción orgánica persistente con vitamina C."}
   ],
   v34: [
@@ -1825,10 +1825,10 @@ function noreCalc(){
   if([mg,ml,r,kg].some(isNaN)||ml<=0||kg<=0) return;
   const conc=mg*1000/ml, d=conc*r/60/kg;
   document.getElementById('n-out').textContent=d.toFixed(2).replace('.',',');
-  document.getElementById('n-conc').textContent='Concentración: '+conc.toFixed(0)+' µg/mL. Con ≥ 0,25 µg/kg/min durante ≥ 4 h: considerar hidrocortisona. Con 0,25–0,5 µg/kg/min: agregar vasopresina 0,03 U/min.';
+  document.getElementById('n-conc').textContent='Concentración: '+conc.toFixed(0)+' µg/mL. Hidrocortisona: sugerida en todo choque séptico (SSC 2026), sin dosis mínima de norepinefrina. Con 0,25–0,5 µg/kg/min: agregar vasopresina 0,03 U/min.';
   const p=document.getElementById('n-pill');
   if(d<0.25){p.textContent='Dosis baja-moderada';p.className='pill ok';}
-  else if(d<=0.5){p.textContent='Agregar vasopresina; considerar hidrocortisona';p.className='pill add';}
+  else if(d<=0.5){p.textContent='Agregar vasopresina';p.className='pill add';}
   else{p.textContent='Dosis alta: reevaluar, epinefrina/inotrópico';p.className='pill crit';}
 }
 ['n-mg','n-ml','n-rate','n-kg'].forEach(id=>document.getElementById(id).addEventListener('input',noreCalc));
