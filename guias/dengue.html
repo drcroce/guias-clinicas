@@ -325,6 +325,7 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 .quiz-opt[disabled]{opacity:1;cursor:default}
 @media(max-width:520px){body{font-size:15px}.section{padding:16px 12px}.warn-grid,.sero-grid{grid-template-columns:1fr}}
 
+.fluid-row{gap:14px}.fluid-label{flex:0 0 32%}
 </style>
 <link href="../assets/croce.css" rel="stylesheet"/>
 </head>
@@ -339,7 +340,7 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <div style="font-size:13px;opacity:.9;margin-bottom:14px;font-style:italic">Dr. Luis E. Croce A. · Médico Internista · Ecuador</div>
 <div class="hero-badges">
 <span class="hbadge">OMS 2025 · OPS 2024</span>
-<span class="hbadge">CDC 2023</span>
+<span class="hbadge">CDC 2024</span>
 <span class="hbadge warn">⚠️ Enfermedad de notificación obligatoria</span>
 </div>
 <div aria-label="Herramientas de la guía" class="app-tools">
@@ -381,6 +382,7 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <div class="alert alert-amber">
 <div class="alert-title">🌍 Contexto epidemiológico Ecuador</div>
 <p>Ecuador es país hiperendémico. Costa, Amazonia y valles interandinos bajo 1500 msnm concentran la transmisión. Los cuatro serotipos circulan simultáneamente. La presencia de DENV-2 durante reinfección por serotipo diferente es el escenario de mayor riesgo de dengue grave.</p>
+<p><strong>Año 2026 (MSP, corte al 12 de diciembre):</strong> 56.629 casos y 63 muertes, 53 % más casos que en el mismo período de 2025.</p>
 </div>
 </div>
 </div>
@@ -493,7 +495,7 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 </div>
 <p><strong>Fiebre:</strong> de inicio súbito, 39–40 °C, puede llegar a 40.5 °C. Puede ser bifásica ("silla de montar" clásica, aunque no siempre presente).</p>
 <ul>
-<li>Cefalea frontal intensa, retroocular (patognomónica del dengue)</li>
+<li>Cefalea frontal intensa, retroocular (característica, no exclusiva del dengue)</li>
 <li>Mialgias y artralgias ("fiebre quebrantahuesos")</li>
 <li>Eritema facial con palidez perioral</li>
 <li>Rubor, flushing, hiperemia conjuntival</li>
@@ -543,8 +545,8 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <div class="warn-item"><span class="wi">🩸</span>Sangrado de mucosas</div>
 <div class="warn-item"><span class="wi">😵</span>Letargo, irritabilidad o agitación</div>
 <div class="warn-item"><span class="wi">🫀</span>Hepatomegalia &gt;2 cm</div>
-<div class="warn-item"><span class="wi">📊</span>↑ rápido hematocrito + caída plaquetas</div>
-<div class="warn-item"><span class="wi">⚡</span>Lipotimia / síncope</div>
+<div class="warn-item"><span class="wi">📊</span>Aumento progresivo del hematocrito</div>
+<div class="warn-item"><span class="wi">⚡</span>Hipotensión postural / lipotimia</div>
 </div>
 <p style="font-size:13px;color:var(--red);font-weight:600">La presencia de UNA sola señal de alarma obliga al ingreso hospitalario para monitoreo y fluidos IV.</p>
 </div>
@@ -561,7 +563,7 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 </div>
 <p>Los fluidos extravasados regresan al espacio intravascular. El paciente mejora clínicamente: reaparece el apetito, diuresis se normaliza, bradicardia relativa.</p>
 <ul>
-<li>Exantema característico de recuperación: eritema con "islas blancas" (petequias sobre fondo eritematoso)</li>
+<li>Exantema característico de recuperación: eritema confluente con "islas blancas" (zonas de piel respetada)</li>
 <li>Prurito generalizado</li>
 <li>Hematocrito disminuye (dilución por reabsorción)</li>
 <li>Leucocitos y plaquetas comienzan a recuperarse</li>
@@ -588,7 +590,7 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <tr>
 <td><strong>Dengue sin señales de alarma</strong></td>
 <td>Fiebre + ≥2 síntomas clásicos, sin hemorragia significativa ni fuga</td>
-<td>Ambulatorio con educación al paciente</td>
+<td>Ambulatorio (grupo A) u observación si hay condición asociada o riesgo social (grupo B1)</td>
 </tr>
 <tr>
 <td><strong>Dengue con señales de alarma</strong></td>
@@ -597,21 +599,25 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 </tr>
 <tr>
 <td><strong>Dengue grave</strong></td>
-<td>Shock por dengue, sangrado grave, disfunción orgánica grave</td>
+<td>Shock o dificultad respiratoria por fuga plasmática, sangrado grave, daño grave de órgano (AST o ALT ≥1000 UI/L, encefalitis, miocarditis)</td>
 <td>UCI / cuidado intensivo inmediato</td>
 </tr>
 </table>
 <h3>Grupos especiales de riesgo</h3>
 <div class="pills">
-<span class="pill pill-red">Lactantes y menores de 5 años</span>
+<span class="pill pill-red">Lactantes (≤1 año)</span>
 <span class="pill pill-red">Embarazadas (cualquier trimestre)</span>
-<span class="pill pill-red">Mayores de 65 años</span>
+<span class="pill pill-red">65 años o más</span>
 <span class="pill pill-red">Obesos (IMC &gt;30)</span>
-<span class="pill pill-amber">DM, ERC, ICC</span>
+<span class="pill pill-amber">HTA, DM, asma</span>
+<span class="pill pill-amber">ERC, ICC, hepatopatía crónica</span>
+<span class="pill pill-amber">Úlcera péptica o gastritis</span>
+<span class="pill pill-amber">Anticoagulación</span>
+<span class="pill pill-amber">Riesgo social</span>
 <span class="pill pill-amber">Hemoglobinopatías</span>
 <span class="pill pill-amber">Inmunosuprimidos</span>
 </div>
-<p>Estos grupos deben hospitalizarse incluso sin señales de alarma cuando la trombocitopenia es significativa (&lt;100,000/µL) o hay condición basal que aumente el riesgo de hemorragia.</p>
+<p>Sin señales de alarma, estos pacientes corresponden al <strong>grupo B1</strong>: observación y decisión individual sobre el ingreso. El embarazo sí es criterio de hospitalización. Riesgo social: vive solo o lejos de la atención, no tiene transporte o está en pobreza extrema.</p>
 </div>
 </div>
 </div><!-- /clinica -->
@@ -697,9 +703,9 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <table class="tbl">
 <tr><th>Recuento</th><th>Interpretación</th><th>Acción</th></tr>
 <tr><td>&gt;100,000</td><td>Trombocitopenia leve</td><td>Monitoreo diario</td></tr>
-<tr><td>50,000–100,000</td><td>Moderada — riesgo hemorrágico</td><td>Hospitalizar, vigilancia estrecha</td></tr>
-<tr><td>20,000–50,000</td><td>Severa — alto riesgo sangrado espontáneo</td><td>UCI, evaluar transfusión</td></tr>
-<tr><td>&lt;20,000</td><td>Crítica — sangrado mayor inminente</td><td>Transfusión plaquetaria según clínica</td></tr>
+<tr><td>50,000–100,000</td><td>Moderada — riesgo hemorrágico</td><td>Hemograma diario; el ingreso depende de señales de alarma, hematocrito y condición asociada</td></tr>
+<tr><td>20,000–50,000</td><td>Severa</td><td>Vigilar sangrado y hematocrito; sin sangrado activo no transfundir</td></tr>
+<tr><td>&lt;20,000</td><td>Muy severa</td><td>Vigilancia hospitalaria estrecha; sin sangrado activo no transfundir</td></tr>
 </table>
 <div class="alert alert-amber">
 <div class="alert-title">⚠️ Recuento de plaquetas NO es indicación única de transfusión</div>
@@ -712,7 +718,7 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <div class="lab-item"><span class="lab-name">Hct en recuperación</span><span class="lab-val"><span class="lab-flag flag-g">↓ = reabsorción</span> Reducir fluidos IV</span></div>
 <div class="alert alert-red" style="margin-top:12px">
 <div class="alert-title">⚡ Hematocrito + plaquetas: dupla de alarma</div>
-<p>El patrón de <strong>↑ rápido del Hct con ↓ simultánea de plaquetas</strong> en los días 4–6 es el marcador más sensible de transición a fase crítica. Solicitar hemograma cada 6–12 h en pacientes hospitalizados con dengue con señales de alarma.</p>
+<p>El patrón de <strong>↑ rápido del Hct con ↓ simultánea de plaquetas</strong> en los días 4–6 es el marcador más sensible de transición a fase crítica. En hospitalizados con señales de alarma, pedir hematocrito basal, tras cada carga y cada 4–6 h.</p>
 </div>
 </div>
 </div>
@@ -771,18 +777,23 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <tr><th>Categoría</th><th>Criterios</th><th>Decisión</th></tr>
 <tr>
 <td style="color:#15803d;font-weight:700">Grupo A</td>
-<td>Sin señales alarma, tolera vía oral, orina normal</td>
-<td>Alta con educación + control en 24–48 h</td>
+<td>Sin señales de alarma, tolera vía oral, orina al menos cada 6 h, sin condición asociada ni riesgo social</td>
+<td>Casa, con educación y control cada 24–48 h hasta 48 h después de caer la fiebre</td>
 </tr>
 <tr>
-<td style="color:#ea580c;font-weight:700">Grupo B</td>
-<td>Señales alarma o grupo de riesgo o no tolera VO</td>
-<td>Hospitalización, fluidos IV, hemograma c/12 h</td>
+<td style="color:#ea580c;font-weight:700">Grupo B1</td>
+<td>Sin señales de alarma, con condición asociada, edad extrema, embarazo o riesgo social</td>
+<td>Observación; vía oral si tolera. Embarazo: hospitalizar</td>
+</tr>
+<tr>
+<td style="color:#ea580c;font-weight:700">Grupo B2</td>
+<td>Una o más señales de alarma</td>
+<td>Hospitalización, fluidos IV, Hct basal, tras cada carga y c/4–6 h</td>
 </tr>
 <tr>
 <td style="color:#dc2626;font-weight:700">Grupo C</td>
 <td>Dengue grave: shock, sangrado mayor, daño orgánico</td>
-<td>UCI inmediata, fluidoterapia agresiva controlada</td>
+<td>Emergencia y UCI; estabilizar antes de trasladar</td>
 </tr>
 </table>
 </div>
@@ -799,7 +810,9 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <div class="alert-title">💉 Solución de elección</div>
 <p>Solución isotónica: <strong>SSN 0.9%</strong> o <strong>Lactato de Ringer</strong>. El LR es levemente preferido por su composición más fisiológica. NO usar soluciones hipotónicas (riesgo de hiponatremia). La OMS 2025 recomienda cristaloides en lugar de coloides, también en el shock por dengue. Guiar cada bolo por llenado capilar, lactato, diuresis y hematocrito, y en el shock por la elevación pasiva de piernas.</p>
 </div>
-<h3>Dengue con señales de alarma — Grupo B (sin shock)</h3>
+<h3>Grupo B1 — condición asociada, sin señales de alarma</h3>
+<p>Si tolera la vía oral, hidratar por boca y tratar la enfermedad de base. Si no bebe o está deshidratado: cristaloide 2–4 ml/kg/h en adultos; en niños, Holliday-Segar + 5 %. Volver a la vía oral lo antes posible.</p>
+<h3>Dengue con señales de alarma — Grupo B2 (sin shock)</h3>
 <div class="step">
 <div class="step-num">1</div>
 <div class="step-body">
@@ -811,7 +824,7 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <div class="step-num">2</div>
 <div class="step-body">
 <strong>Si mejora clínica</strong>
-<p>Continuar a 5–7 ml/kg/h por 1–2 h, luego 3–5 ml/kg/h por 2–4 h y después 2–4 ml/kg/h según evolución. Si no mejora o el Hct sube, repetir 10 ml/kg en 1 h y reevaluar.</p>
+<p>5–7 ml/kg/h por 2–4 h, luego 3–5 ml/kg/h por 2–4 h y después 2 ml/kg/h mientras dure la fuga (24–48 h). Si persisten las señales de alarma y está estable, repetir 10 ml/kg en 1 h; máximo 3 cargas en total. Si tras la tercera sigue con señales de alarma e inestable, tratar como grupo C.</p>
 </div>
 </div>
 <div class="step">
@@ -828,20 +841,28 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <p>Cuando paciente toleró líquidos orales, diuresis normal, Hct en tendencia a bajar.</p>
 </div>
 </div>
+<div class="alert alert-amber">
+<div class="alert-title">Carga reducida en B2: mayores de 65 años, insuficiencia renal o cardíaca</div>
+<p>Cristaloide <strong>5 ml/kg en 1 h</strong>. Si mejora: 4 ml/kg/h por 2–4 h, luego 3 ml/kg/h por 2–4 h y después 2 ml/kg/h mientras dure la fuga. Si persisten las señales de alarma y está estable, repetir 5 ml/kg en 1 h; máximo 3 cargas.</p>
+</div>
 <h3 style="margin-top:16px">Shock por dengue — Grupo C (compensado)</h3>
 <div class="fluid-box">
 <h3>⚡ Reanimación con volumen — Shock compensado</h3>
-<div class="fluid-row"><span class="fluid-label">Bolo 1 (rápido)</span><span class="fluid-val">Cristaloide 20 ml/kg en 15–30 min</span></div>
-<div class="fluid-row"><span class="fluid-label">Reevaluar</span><span class="fluid-val">PA, FC, diuresis, Hct</span></div>
+<div class="fluid-row"><span class="fluid-label">Bolo 1 (rápido)</span><span class="fluid-val">Cristaloide 20 ml/kg en 15–30 min, sin esperar el Hct</span></div>
+<div class="fluid-row"><span class="fluid-label">Embarazo o &gt;65 años</span><span class="fluid-val">10 ml/kg en 15–30 min (CDC 2024); individualizar también en falla renal o cardíaca</span></div>
+<div class="fluid-row"><span class="fluid-label">Reevaluar</span><span class="fluid-val">PA, FC, llenado capilar, diuresis, lactato, Hct; signos vitales c/5–30 min</span></div>
 <div class="fluid-row"><span class="fluid-label">Si mejora → continuar</span><span class="fluid-val">10 ml/kg/h por 1–2 h</span></div>
-<div class="fluid-row"><span class="fluid-label">Reducción gradual</span><span class="fluid-val">5–7 → 3–5 → 2–4 ml/kg/h</span></div>
-<div class="fluid-row"><span class="fluid-label">Volumen máximo fase crítica</span><span class="fluid-val">~48–72 ml/kg en 24 h</span></div>
+<div class="fluid-row"><span class="fluid-label">Reducción gradual</span><span class="fluid-val">5–7 ml/kg/h por 4–6 h → 3–5 ml/kg/h por 2–4 h → 2–4 ml/kg/h mientras dure la fuga (24–48 h)</span></div>
+<div class="fluid-row"><span class="fluid-label">Si sigue en shock</span><span class="fluid-val">Repetir el mismo bolo, hasta 3 en total, buscando sobrecarga antes de cada uno</span></div>
 </div>
 <h3>Shock por dengue — Grupo C (descompensado / refractario)</h3>
 <div class="fluid-box" style="background:linear-gradient(135deg,#7f1d1d,#991b1b)">
 <h3>🆘 Shock refractario — Medidas de rescate</h3>
-<div class="fluid-row"><span class="fluid-label">Bolo inicial</span><span class="fluid-val">Cristaloide 20 ml/kg en 15 min (hasta 3 bolos)</span></div>
-<div class="fluid-row"><span class="fluid-label">Si no responde × 2–3 bolos</span><span class="fluid-val">Medir Hct: si sube → seguir cristaloide; si baja → buscar sangrado y transfundir. Coloides no recomendados (OMS 2025)</span></div>
+<div class="fluid-row"><span class="fluid-label">Definición práctica</span><span class="fluid-val">Persiste el shock después de 3 bolos</span></div>
+<div class="fluid-row"><span class="fluid-label">Hct alto</span><span class="fluid-val">La fuga continúa: más cristaloide según respuesta. La OMS 2025 prefiere cristaloides; la CDC 2024 admite coloide como rescate (hasta 2 dosis)</span></div>
+<div class="fluid-row"><span class="fluid-label">Hct cae y sigue inestable</span><span class="fluid-val">Sangrado aunque no se vea: glóbulos rojos 5–10 ml/kg o sangre total 10–20 ml/kg</span></div>
+<div class="fluid-row"><span class="fluid-label">Mala función de bomba</span><span class="fluid-val">Ecocardiograma y aminas; evitar más bolos a ciegas</span></div>
+<div class="fluid-row"><span class="fluid-label">¿Más volumen?</span><span class="fluid-val">Elevación pasiva de piernas: responde si el gasto cardíaco sube &gt;10 %</span></div>
 <div class="fluid-row"><span class="fluid-label">Vasopresores</span><span class="fluid-val">Norepinefrina si shock vasopléjico</span></div>
 <div class="fluid-row"><span class="fluid-label">Monitoreo invasivo</span><span class="fluid-val">PVC, gasto cardíaco (UCI)</span></div>
 <div class="fluid-row"><span class="fluid-label">Buscar y tratar</span><span class="fluid-val">Causas de refractariedad (ver abajo)</span></div>
@@ -862,7 +883,7 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <tr><td>Diuresis</td><td>0.5–1 ml/kg/h</td><td>Horaria</td></tr>
 <tr><td>FC</td><td>Reducción y regularidad</td><td>c/30–60 min</td></tr>
 <tr><td>PA</td><td>PAM ≥65 mmHg</td><td>c/30–60 min</td></tr>
-<tr><td>Hematocrito</td><td>Tendencia a bajar o estabilizar</td><td>c/6–12 h</td></tr>
+<tr><td>Hematocrito</td><td>Tendencia a bajar o estabilizar</td><td>Tras cada carga y c/4–6 h</td></tr>
 <tr><td>Plaquetas</td><td>Tendencia ascendente en recuperación</td><td>c/12–24 h</td></tr>
 <tr><td>Estado mental</td><td>Alerta, orientado</td><td>c/1–2 h</td></tr>
 </table>
@@ -880,9 +901,10 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <div class="alert-title">🚫 CONTRAINDICADO en dengue</div>
 <ul>
 <li><strong>Ibuprofeno, aspirina, naproxeno y TODOS los AINE</strong> → inhiben tromboxano → agravan sangrado</li>
-<li><strong>Ácido acetilsalicílico</strong> → antiagregante plaquetario + riesgo Síndrome de Reye</li>
+<li><strong>Ácido acetilsalicílico</strong> → antiagregante plaquetario + riesgo Síndrome de Reye. Si ya lo toma por enfermedad coronaria, valorar riesgo y beneficio antes de suspenderlo o mantenerlo</li>
 <li><strong>Dipirona / metamizol</strong>: la OMS 2025 lo acepta como alternativa al paracetamol; evitarlo si hay antecedente de agranulocitosis o donde el sistema local lo restrinja</li>
-<li><strong>Corticosteroides</strong> → no tienen beneficio demostrado en dengue grave</li>
+<li><strong>Corticosteroides</strong> → sin beneficio demostrado y probable aumento del sangrado digestivo (OMS 2025)</li>
+<li><strong>Inmunoglobulina</strong> → beneficio incierto; la OMS 2025 sugiere no usarla</li>
 <li><strong>Antibióticos profilácticos</strong> → no indicados</li>
 <li><strong>Antieméticos tipo metoclopramida en embarazadas</strong> → precaución</li>
 </ul>
@@ -890,7 +912,8 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <h3>Analgesia/antipiresis: paracetamol (o metamizol, OMS 2025)</h3>
 <ul>
 <li><strong>Adultos:</strong> Paracetamol 500–1000 mg c/6–8 h, máximo 4 g/día (2 g/día si hepatitis dengue)</li>
-<li><strong>Niños:</strong> 10–15 mg/kg/dosis c/6–8 h</li>
+<li><strong>Niños:</strong> 10–15 mg/kg/dosis c/6–8 h, máximo 60 mg/kg/día</li>
+<li><strong>Metamizol VO (alternativa):</strong> adultos 500 mg c/6 h; niños 10 mg/kg c/6 h (OPS 2024)</li>
 <li>Para la fiebre &gt;39 °C: medios físicos adicionales (compresas tibias, baño de esponja)</li>
 <li>NO forzar reducción a temperatura normal con antipirético si está tolerable</li>
 </ul>
@@ -916,27 +939,30 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <span class="card-arrow">›</span>
 </div>
 <div class="card-body">
-<h3>Concentrado de glóbulos rojos (CGR)</h3>
+<h3>Glóbulos rojos: primera medida en el sangrado grave</h3>
 <ul>
-<li><strong>Indicación:</strong> Hb &lt;7 g/dL con inestabilidad hemodinámica O sangrado activo masivo con Hb &lt;10 g/dL</li>
-<li>Meta transfusional: Hb 7–9 g/dL (no transfundir hasta 10 g/dL)</li>
-<li>En shock con hemorragia documentada: transfusión de rescate sin esperar Hb basal</li>
+<li><strong>Cuándo:</strong> sangrado grave evidente o sospechado, o Hct que cae con paciente inestable. Transfundir sin esperar un valor fijo de Hb ni un Hct &lt;30 %: la hemoconcentración puede ocultar la pérdida</li>
+<li><strong>Dosis:</strong> glóbulos rojos 5–10 ml/kg o sangre total 10–20 ml/kg; reevaluar y repetir según pérdida, hemodinamia, acidosis y Hct</li>
+<li><strong>Sin sangrado y estable:</strong> considerar solo con Hb &lt;7 g/dL (&lt;8 g/dL si hay riesgo de infarto)</li>
+<li>Controlar el sitio de sangrado (endoscopia, taponamiento, cirugía o manejo obstétrico)</li>
 </ul>
 <h3>Plaquetas</h3>
 <ul>
-<li><strong>No transfundir de forma profiláctica</strong> por recuento bajo solo</li>
-<li><strong>Indicación relativa:</strong> plaquetas &lt;10,000/µL en paciente estable sin sangrado</li>
-<li><strong>Indicación absoluta:</strong> sangrado activo clínicamente significativo (digestivo, SNC, etc.) con plaquetas &lt;20,000–50,000/µL</li>
-<li>La transfusión profiláctica puede disparar respuesta inmune y empeorar la trombocitopenia</li>
+<li><strong>Sin sangrado ni procedimiento:</strong> no transfundir, sea cual sea el recuento</li>
+<li><strong>Cirugía, parto, procedimiento invasivo o anticoagulación:</strong> valorar caso por caso</li>
+<li><strong>Sangrado grave que persiste pese a glóbulos rojos:</strong> considerar para mantener &gt;50.000/µL (&gt;100.000/µL si es cerebral u ocular)</li>
 </ul>
-<h3>Plasma fresco congelado (PFC)</h3>
+<h3>Plasma fresco congelado y crioprecipitado</h3>
 <ul>
-<li><strong>Indicación:</strong> coagulopatía documentada (TP &gt;1.5 ×) con sangrado activo</li>
-<li>No usar de rutina solo por alargamiento de TP sin sangrado</li>
+<li>No usar solo por TP o TTP prolongados, sin sangrado ni procedimiento</li>
+<li><strong>Con sangrado grave, pedir TP, TTP y fibrinógeno:</strong></li>
+<li>Fibrinógeno &lt;100 mg/dL (&lt;150 mg/dL si la hemorragia es masiva): crioprecipitado, 1 U por cada 10 kg</li>
+<li>Fibrinógeno suficiente y TP/TTP &gt;1,5 veces el control: considerar plasma 10–15 ml/kg</li>
 </ul>
 <div class="alert alert-amber">
-<div class="alert-title">⚠️ Hemorragia masiva y protocolo 1:1:1</div>
-<p>En dengue grave con hemorragia masiva exsanguinante: activar protocolo de transfusión masiva → CGR: PFC: plaquetas en proporción 1:1:1. Considerar ácido tranexámico 1g IV en 10 min si sangrado no controlado quirúrgicamente.</p>
+<div class="alert-title">⚠️ Hemorragia masiva: el 1:1:1 no es rutina en dengue</div>
+<p>La proporción fija 1:1:1 procede del trauma y no está validada en dengue; plasma y plaquetas aportan volumen y pueden agravar la sobrecarga. Empezar con glóbulos rojos y guiar lo demás por laboratorio. Si la hemorragia es exsanguinante y no se dispone de resultados a tiempo, activar el protocolo de transfusión masiva del hospital con UCI y hematología, y pasar a manejo guiado en cuanto lleguen. Ácido tranexámico: opción individual, sin eficacia demostrada en dengue.</p>
+<p><strong>Las guías difieren:</strong> la CDC 2024 no recomienda plaquetas ni plasma en el shock hemorrágico por dengue. La OPS 2022 pide considerar la transfusión cuando hay hemorragia, y Singapur 2026 la guía por laboratorio.</p>
 </div>
 </div>
 </div>
@@ -1193,7 +1219,7 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <div class="quiz-q">
 <p>1. Paciente de 34 años, 5º día de fiebre, llega a urgencias refiriendo que "hoy se siente mejor porque la fiebre cedió". PA: 95/75 mmHg. FC: 108 lpm. Hct: 52% (basal 42%). Plaquetas: 68,000/µL. ¿Cuál es su conducta inmediata más apropiada?</p>
 <button class="quiz-opt" onclick="responder(this,'wrong',1)">A. Alta con hidratación oral, control en 48 h — el paciente mejora</button>
-<button class="quiz-opt" onclick="responder(this,'correct',1)">B. Hospitalización urgente, iniciar LR o SSN 0.9% 10 ml/kg en la primera hora, monitoreo estricto</button>
+<button class="quiz-opt" onclick="responder(this,'correct',1)">B. Manejar como shock compensado (grupo C): LR o SSN 0.9% 20 ml/kg en 15–30 min, reevaluar y monitoreo estricto</button>
 <button class="quiz-opt" onclick="responder(this,'wrong',1)">C. Transfusión de plaquetas inmediata por recuento de 68,000/µL</button>
 <button class="quiz-opt" onclick="responder(this,'wrong',1)">D. Solicitar solo NS1 y esperar resultado antes de decidir</button>
 <div class="quiz-feedback" id="fb1"></div>
@@ -1259,7 +1285,7 @@ body{background:var(--bg);color:var(--slate);font-size:16px;line-height:1.65}
 <span>Biblioteca Médica Personal Croce · Junio 2026</span>
 <span>Guía HTML independiente · diseño unificado · buscador global compatible</span>
 </section><div class="footer">
-  Guía Clínica Interactiva · Dengue · Basada en OMS 2025 (Guidelines for clinical management of arboviral diseases) · OPS 2024 · CDC 2024 · Actualizada noviembre 2026<br/>
+  Guía Clínica Interactiva · Dengue · Basada en OMS 2025 (Guidelines for clinical management of arboviral diseases) · OPS 2024 · CDC 2024 · Actualizada enero 2027<br/>
   Dr. Luis E. Croce A. · Médico Internista · Ecuador<br/>
   Uso educativo y de referencia clínica personal
 </div>
@@ -1272,11 +1298,11 @@ const APP_KEY = 'dengue_guia_v2_estado';
 const QUIZ_TOTAL = 7;
 
 const feedbacks = {
-  1:{ok:"✅ Correcto. La fiebre cedió en el día 5 = inicio de la fase crítica. El Hct subió ~24% sobre basal (42→52%) indicando fuga plasmática. La PP es 95-75=20 mmHg, límite de shock compensado. La mejoría subjetiva del paciente es engañosa y característica del dengue. La hospitalización con fluidoterapia IV es mandatoria.",no:"❌ Incorrecto. La defervescencia en el día 5 marca el inicio de la fase crítica, no la mejoría. El Hct subió 24% (fuga plasmática) y la PP es de 20 mmHg (shock incipiente). Este paciente necesita hospitalización urgente, no alta."},
+  1:{ok:"✅ Correcto. La fiebre cedió en el día 5 = inicio de la fase crítica. El Hct subió ~24% sobre basal (42→52%) indicando fuga plasmática. La PP es 95-75=20 mmHg con taquicardia: shock compensado, grupo C. La mejoría subjetiva del paciente es engañosa y característica del dengue. Corresponde un bolo de 20 ml/kg en 15–30 min y reevaluación inmediata.",no:"❌ Incorrecto. La defervescencia en el día 5 marca el inicio de la fase crítica, no la mejoría. El Hct subió 24% (fuga plasmática) y la PP es de 20 mmHg (shock incipiente). Este paciente necesita hospitalización urgente, no alta."},
   2:{ok:"✅ Correcto. La fuga plasmática al tercer espacio (pleura, peritoneo) por aumento de permeabilidad vascular mediado por citoquinas es el mecanismo central del shock en dengue. Produce hemoconcentración y reducción del volumen intravascular efectivo.",no:"❌ Incorrecto. La fuga plasmática es el mecanismo principal. El sangrado puede contribuir pero no es la causa primaria. La miocarditis ocurre en casos específicos. La sepsis bacteriana es una complicación, no el mecanismo central."},
   3:{ok:"✅ Correcto. Las guías OMS 2025, OPS y CDC no recomiendan transfusión plaquetaria profiláctica en dengue. La indicación es sangrado activo clínicamente significativo. Transfundir solo por recuento bajo puede activar respuesta inmune y empeorar la trombocitopenia.",no:"❌ Incorrecto. La transfusión profiláctica de plaquetas no está indicada en dengue, incluso con recuentos muy bajos sin sangrado. El recuento aislado no es indicación; se requiere sangrado activo significativo."},
   4:{ok:"✅ Correcto. En la fase de recuperación los fluidos extravasados regresan al espacio intravascular. Si se administraron fluidos en exceso, se produce sobrecarga hídrica → edema pulmonar agudo. El Hct bajando rápido confirma reabsorción plasmática. La conducta es suspender fluidos IV y administrar furosemida con cautela.",no:"❌ Incorrecto. El cuadro descrito (día 8, Hct bajando rápido, disnea, crepitantes) es sobrecarga hídrica por reabsorción del plasma extravasado, no un nuevo shock. Aumentar fluidos agravaría el cuadro."},
-  5:{ok:"✅ Correcto. El patrón de ↑ rápido del hematocrito (≥20% sobre basal) combinado con descenso simultáneo de plaquetas en los días 4–6 es el marcador más sensible de transición a fase crítica y fuga plasmática activa. Requiere hemograma cada 6–12 h.",no:"❌ Incorrecto. La leucocitosis no es característica del dengue (que produce leucopenia). Plaquetas de 180,000 son normales. El patrón más específico es Hct ↑ ≥20% + plaquetas bajando en días 4–6."},
+  5:{ok:"✅ Correcto. El patrón de ↑ rápido del hematocrito (≥20% sobre basal) combinado con descenso simultáneo de plaquetas en los días 4–6 es el marcador más sensible de transición a fase crítica y fuga plasmática activa. Requiere hematocrito cada 4–6 h.",no:"❌ Incorrecto. La leucocitosis no es característica del dengue (que produce leucopenia). Plaquetas de 180,000 son normales. El patrón más específico es Hct ↑ ≥20% + plaquetas bajando en días 4–6."},
   6:{ok:"✅ Correcto. Las embarazadas son grupo de alto riesgo en dengue y deben hospitalizarse SIEMPRE independientemente de las señales de alarma, incluso si la presentación parece leve. El riesgo materno-fetal requiere monitoreo hospitalario continuo durante la fase crítica.",no:"❌ Incorrecto. El embarazo es criterio de hospitalización en dengue independientemente de las señales de alarma. El ibuprofeno está contraindicado en el embarazo Y en el dengue. Esta paciente debe ingresar para monitoreo materno-fetal."},
   7:{ok:"✅ Correcto. La ADE explica que anticuerpos heterotípicos (de una infección previa por serotipo diferente) se unen al nuevo serotipo pero no lo neutralizan, facilitando su entrada a macrófagos vía FcγR, lo que aumenta la carga viral y la respuesta inflamatoria → mayor riesgo de dengue grave.",no:"❌ Incorrecto. La ADE describe cómo anticuerpos heterotípicos de una infección previa facilitan —en vez de neutralizar— la entrada del nuevo serotipo viral a macrófagos, resultando en mayor viremia y riesgo de enfermedad grave en la segunda infección."}
 };
