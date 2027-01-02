@@ -369,7 +369,7 @@ strong{color:var(--brand-dark)}
 <h4>💊 Pacientes Anticoagulados</h4>
 <ul>
 <li>Warfarina: trombólisis si INR ≤1.7; contraindicada si INR &gt;1.7</li>
-<li>NACO: contraindicada si última dosis &lt;48 h</li>
+<li>NACO en las últimas 48 h: no trombolizar de rutina; la AHA/ASA 2026 lo deja como pregunta abierta, los datos observacionales no muestran un exceso claro de hemorragia</li>
 <li>Dabigatrán: idarucizumab (Praxbind®) revierte y puede permitir trombólisis</li>
 <li>Trombectomía: sin contraindicación por anticoagulación</li>
 </ul>
@@ -404,7 +404,7 @@ strong{color:var(--brand-dark)}
 <div class="step"><div class="step-num">2</div><div class="step-body"><strong>Angio-TC (CTA) — Identificar Oclusión de Gran Vaso (OGV)</strong><br/>En todos los candidatos a trombectomía (NIHSS ≥6 o clínica sugestiva de OGV). Evalúa carótidas, polígono de Willis, arteria basilar. OGV: oclusión en ACI, ACM-M1, ACA-A1, ACP-P1, basilar o vertebral.</div></div>
 <div class="step"><div class="step-num">3</div><div class="step-body"><strong>TC Perfusión (CTP) — Selección en ventana extendida (6–24 h)</strong><br/>Diferencia infarto establecido (CBF &lt;30%, Tmax &gt;10 s) de penumbra rescatable (CBF 30–70%, Tmax 6–10 s). Software RAPID o equivalente. Ratio Penumbra:Core ≥1.8 con penumbra &gt;15 mL → beneficio de reperfusión tardía (DAWN/DEFUSE-3).</div></div>
 <div class="step"><div class="step-num">4</div><div class="step-body"><strong>RM cerebral (DWI/FLAIR/GRE) — Segunda línea o si disponible sin demora</strong><br/>DWI: gold standard para infarto precoz (sensibilidad 80–95% en 1ª hora). Discordancia DWI+/FLAIR- sugiere inicio &lt;4.5 h → elegible para trombólisis en "wake-up stroke". GRE/SWI descarta microbleeds.</div></div>
-<div class="alert alert-blue"><strong>ASPECTS Score:</strong> Evalúa extensión de cambios isquémicos en TC en territorio ACM (10 regiones, 10 puntos = normal). ASPECTS ≤5 indica infarto extenso — mayor riesgo sICH con trombólisis y beneficio relativo reducido de trombectomía.</div>
+<div class="alert alert-blue"><strong>ASPECTS Score:</strong> Evalúa extensión de cambios isquémicos en TC en territorio ACM (10 regiones, 10 puntos = normal). ASPECTS ≤5 indica infarto extenso — mayor riesgo sICH con trombólisis ; no excluye trombectomía: con ASPECTS 3–5 es Clase I en pacientes seleccionados (AHA/ASA 2026).</div>
 </div>
 </div>
 <div class="card">
@@ -421,7 +421,7 @@ strong{color:var(--brand-dark)}
 <tr><td><strong>Troponina / ECG / BNP</strong></td><td>—</td><td>Descartar etiología cardioembólica, FA, SCASEST concomitante</td></tr>
 <tr><td><strong>HbA1c</strong></td><td>—</td><td>Identifica DM desconocida, factor pronóstico</td></tr>
 <tr><td><strong>Lipidograma</strong></td><td>LDL &gt;70 mg/dL</td><td>Decisión de estatina de alta intensidad precoz</td></tr>
-<tr><td><strong>Nivel de NACO</strong> (anti-Xa, TT)</td><td>—</td><td>Si último NACO &lt;48 h → contraindicación de trombólisis</td></tr>
+<tr><td><strong>Nivel de NACO</strong> (anti-Xa, TT)</td><td>—</td><td>Si último NACO &lt;48 h → individualizar; no trombolizar de rutina</td></tr>
 </table>
 <div class="alert alert-amber"><strong>NO retrasar trombólisis esperando laboratorio</strong> en paciente sin factores de riesgo conocidos para alteración hemostática. Glucemia capilar, INR (si anticoagulado) y plaquetas son los únicos críticos antes de trombolizar.</div>
 </div>
@@ -478,8 +478,8 @@ strong{color:var(--brand-dark)}
 <tr><th>Escenario</th><th>Meta de PA</th><th>Cuándo tratar</th></tr>
 <tr><td>Sin reperfusión programada</td><td>Permisiva — no tratar &lt;220/120</td><td>Solo si PA ≥220/120 mmHg o comorbilidad urgente</td></tr>
 <tr><td>Previo a trombólisis IV</td><td>&lt;185/110 mmHg ANTES de infundir tPA</td><td>Si PA ≥185/110; mantener &lt;180/105 por 24 h post-tPA</td></tr>
-<tr><td>Post-trombólisis</td><td>&lt;180/105 mmHg por 24 h</td><td>Control c/15 min × 2 h → c/30 min × 6 h → c/1 h × 16 h</td></tr>
-<tr><td>Post-trombectomía exitosa</td><td>&lt;140/90 mmHg</td><td>Reducción activa — reperfusión exitosa no precisa hipertensión permisiva</td></tr>
+<tr><td>Post-trombólisis</td><td>&lt;180/105 mmHg por 24 h (bajar la PAS a &lt;140 no aporta beneficio)</td><td>Control c/15 min × 2 h → c/30 min × 6 h → c/1 h × 16 h</td></tr>
+<tr><td>Post-trombectomía exitosa</td><td>&lt;180/105 mmHg por 24 h, con PAS ≥140</td><td>NO buscar PAS &lt;140 en las primeras 72 h: es dañino aunque la recanalización sea completa (AHA/ASA 2026, Clase 3: daño)</td></tr>
 </table>
 <div class="proto-box">
 <h4>💊 Fármacos para Reducción de PA en ACV Agudo</h4>
@@ -511,7 +511,7 @@ strong{color:var(--brand-dark)}
 <li>Traumatismo craneal grave en las últimas 3 semanas</li>
 <li>ACV isquémico extenso en los últimos 3 meses</li>
 <li>Plaquetas &lt;100.000/mm³ · INR &gt;1.7 · TTPA &gt;40 s (en anticoagulado activo)</li>
-<li>NACO activo: última dosis &lt;48 h (salvo reversión documentada)</li>
+<li>NACO en las últimas 48 h: contraindicación relativa, individualizar con neurología (o revertir dabigatrán)</li>
 <li>Hemorragia grave activa · Disección aórtica</li>
 </ul>
 <div class="proto-box">
@@ -533,7 +533,7 @@ strong{color:var(--brand-dark)}
 <li>Si deterioro neurológico ≥4 puntos NIHSS: <strong>suspender infusión (si alteplase), TC urgente, sospechar sICH</strong></li>
 <li>TC o RM de control a las 24 h antes de iniciar anticoagulación/antiagregación</li>
 </ul>
-<div class="alert alert-amber"><strong>Trombólisis en ventana extendida 4.5–24 h:</strong> En OGV sin acceso a trombectomía, evidencia emergente (TRACE-III, HOPE) sugiere beneficio de tNK con penumbra rescatable identificada por perfusión. AHA/ASA 2026: Clase IIb. Decisión individualizada con neurología.</div>
+<div class="alert alert-amber"><strong>Trombólisis en ventana extendida:</strong> entre 4.5 y 9 h, o al despertar (≤9 h desde la mitad del sueño), con penumbra rescatable por perfusión: Clase 2a. <strong>Entre 4.5 y 24 h:</strong> En OGV sin acceso a trombectomía, evidencia emergente (TRACE-III, HOPE) sugiere beneficio de tNK con penumbra rescatable identificada por perfusión. AHA/ASA 2026: Clase IIb. Decisión individualizada con neurología.</div>
 </div>
 </div>
 <div class="card">
@@ -541,10 +541,10 @@ strong{color:var(--brand-dark)}
 <div class="card-body">
 <table class="tbl">
 <tr><th>Criterio</th><th>Indicación Clase I</th><th>Comentario</th></tr>
-<tr><td>Territorio vascular</td><td>ACI, ACM-M1, ACA-A1, ACP-P1</td><td>Stent retrievers y aspiración directa equivalentes</td></tr>
+<tr><td>Territorio vascular</td><td>ACI y ACM-M1</td><td>M2 proximal dominante: Clase 2a (≤6 h, NIHSS ≥6, ASPECTS ≥6). M2 no dominante, ACM distal, ACA y ACP: Clase 3, sin beneficio</td></tr>
 <tr><td>Ventana de tiempo</td><td>0–24 horas desde LKW</td><td>6–24 h requiere selección por perfusión (DAWN/DEFUSE-3)</td></tr>
-<tr><td>Arteria basilar</td><td>NIHSS ≥10 + daño isquémico leve + ≤24 h</td><td>Clase I AHA/ASA 2026 — antes era Clase IIb</td></tr>
-<tr><td>Infarto extenso (ASPECTS ≤5)</td><td>Seleccionados por neuroimagen</td><td>Beneficio en RESCUE-Japan LIMIT, ANGEL-ASPECT</td></tr>
+<tr><td>Arteria basilar</td><td>NIHSS ≥10 + PC-ASPECTS ≥6 + mRS previo 0–1 + ≤24 h</td><td>Clase I AHA/ASA 2026 — antes era Clase IIb</td></tr>
+<tr><td>Infarto extenso (ASPECTS 3–5)</td><td>Clase I hasta 24 h: NIHSS ≥6, mRS previo 0–1; entre 6 y 24 h, además &lt;80 años y sin efecto de masa</td><td>ASPECTS 0–2 en ≤6 h: Clase 2a en seleccionados (&lt;80 años, sin efecto de masa)</td></tr>
 <tr><td>Paciente anticoagulado</td><td>Sin restricción por ACO</td><td>La anticoagulación sistémica NO contraindica trombectomía</td></tr>
 <tr><td>Combinación con tPA</td><td>tPA + trombectomía secuencial</td><td>NO retrasar trombectomía esperando efecto de tPA</td></tr>
 </table>
@@ -557,17 +557,18 @@ strong{color:var(--brand-dark)}
 <h3>Antiagregación — ACV no cardioembólico</h3>
 <div class="proto-box">
 <div class="proto-row"><span class="proto-label">Inicio</span><span class="proto-val">Aspirina 300 mg VO en primeras 24–48 h (si NO se administró tPA) o a las 24 h post-tPA</span></div>
-<div class="proto-row"><span class="proto-label">ACV leve / TIA alto riesgo</span><span class="proto-val"><strong>Doble antiagregación (POINT/CHANCE):</strong> ASA 100 mg + Clopidogrel 600 mg día 1; luego ASA 100 mg + Clopidogrel 75 mg/día × 21 días; después ASA 100 mg solo</span></div>
+<div class="proto-row"><span class="proto-label">ACV leve / TIA alto riesgo</span><span class="proto-val"><strong>Doble antiagregación (POINT/CHANCE):</strong> NIHSS ≤3 o AIT con ABCD2 ≥4, sin trombólisis, iniciar en &lt;24 h. Carga: ASA 160–325 mg + Clopidogrel 300–600 mg; luego ASA 100 mg + Clopidogrel 75 mg/día × 21 días; después ASA 100 mg solo</span></div>
 <div class="proto-row"><span class="proto-label">Mantenimiento</span><span class="proto-val">ASA 100 mg/día indefinido (1ª línea) o Clopidogrel 75 mg/día (si intolerancia/alergia a ASA)</span></div>
 <div class="proto-highlight">⚠️ Doble antiagregación &gt;21 días aumenta riesgo hemorrágico sin beneficio adicional en ACV establecido.</div>
 </div>
-<h3>Anticoagulación — ACV cardioembólico (FA) — Regla 1-3-6-12</h3>
+<h3>Anticoagulación — ACV cardioembólico (FA) — inicio temprano</h3>
+<p>La regla 1-3-6-12 quedó atrás. La AHA/ASA 2026 considera razonable iniciar temprano en pacientes seleccionados (Clase 2a), con ensayos como ELAN, TIMING y OPTIMAS. Siempre con TC o RM sin hemorragia significativa.</p>
 <table class="tbl">
 <tr><th>ACV tipo</th><th>Inicio NACO</th><th>Fármaco preferido</th></tr>
 <tr><td>AIT</td><td>Día 1</td><td>Apixabán 5 mg c/12h, rivaroxabán 20 mg/día o dabigatrán 150 mg c/12h</td></tr>
-<tr><td>ACV leve (NIHSS ≤7)</td><td>Día 3</td><td>Confirmar TC sin TH antes de iniciar</td></tr>
-<tr><td>ACV moderado (NIHSS 8–15)</td><td>Día 6</td><td>TC control 48–72 h, sin TH significativa</td></tr>
-<tr><td>ACV severo (NIHSS &gt;15)</td><td>Día 12</td><td>TC control, valorar extensión de infarto</td></tr>
+<tr><td>ACV leve</td><td>Primeras 48 h</td><td>Confirmar TC sin TH antes de iniciar</td></tr>
+<tr><td>ACV moderado</td><td>Primeras 48 h (esquema ELAN); individualizar según tamaño del infarto</td><td>TC de control sin TH significativa</td></tr>
+<tr><td>ACV extenso</td><td>Día 6–7</td><td>TC control, valorar extensión de infarto</td></tr>
 <tr><td>TH-PH1/PH2</td><td>Diferir 2–4 semanas</td><td>Discutir con neurología y hematología</td></tr>
 </table>
 </div>
@@ -579,7 +580,7 @@ strong{color:var(--brand-dark)}
 <div class="mini-card">
 <h4>🛏️ Posicionamiento</h4>
 <ul>
-<li>Cabeza a 0° (plano) en primeras 24 h si no hay datos de PIC elevada → maximiza perfusión</li>
+<li>Cabeza a 0° (plano) en primeras 24 h si no hay datos de PIC elevada ; no se ha demostrado que mejore el pronóstico de rutina (HeadPoST)</li>
 <li>Elevación &gt;30° si riesgo de aspiración, edema cerebral o PIC elevada</li>
 <li>Movilización temprana (24–48 h si estable) — reduce TEV y neumonía</li>
 </ul>
@@ -595,7 +596,7 @@ strong{color:var(--brand-dark)}
 <div class="mini-card">
 <h4>🩺 Profilaxis TEV</h4>
 <ul>
-<li>Medias de compresión graduada desde el ingreso</li>
+<li>Compresión neumática intermitente si hay movilidad reducida (Clase 1). NO usar medias elásticas: causan lesiones de piel (AHA/ASA 2026, Clase 3: daño)</li>
 <li>HBPM profiláctica: enoxaparina 40 mg SC/día desde 24–48 h (excepto post-tPA: esperar 24 h)</li>
 </ul>
 </div>
@@ -655,7 +656,7 @@ strong{color:var(--brand-dark)}
 <div class="card-body">
 <ul>
 <li>TVP sintomática en 2–10%; TEP en 1–2% de ACV hospitalizados</li>
-<li><strong>Prevención:</strong> Medias de compresión neumática intermitente + HBPM profiláctica desde 24–48 h</li>
+<li><strong>Prevención:</strong> Compresión neumática intermitente + HBPM profiláctica desde 24–48 h</li>
 <li><strong>TVP establecida:</strong> Anticoagulación terapéutica con HBPM o NACO según riesgo hemorrágico cerebral</li>
 <li><strong>TEP masivo:</strong> Trombólisis sistémica — alto riesgo de sICH; decisión multidisciplinaria en UCI</li>
 </ul>
@@ -733,7 +734,7 @@ strong{color:var(--brand-dark)}
 <tr><td>Hipertensión arterial</td><td>&lt;130/80 mmHg</td><td>IECA/ARA-II + tiazida (1ª línea post-ACV); iniciar 24–72 h post-ACV estabilizado</td></tr>
 <tr><td>Diabetes mellitus</td><td>HbA1c &lt;7% (individualizar)</td><td>Metformina + GLP-1RA o SGLT-2i en DM con ECV establecida</td></tr>
 <tr><td>Dislipidemia (aterotrombótico)</td><td>LDL &lt;70 mg/dL (&lt;55 si aterosclerosis sistémica)</td><td>Atorvastatina 40–80 mg o rosuvastatina 20–40 mg; añadir ezetimiba si no alcanza meta</td></tr>
-<tr><td>FA sin anticoagular</td><td>CHA₂DS₂-VASc ≥2♂ / ≥3♀</td><td>NACO: apixabán 5 mg c/12h, rivaroxabán 20 mg/día, dabigatrán 150 mg c/12h</td></tr>
+<tr><td>FA sin anticoagular</td><td>Todo ACV isquémico con FA tiene indicación de anticoagular; no sumar antiagregante sin enfermedad coronaria activa o stent reciente</td><td>NACO: apixabán 5 mg c/12h, rivaroxabán 20 mg/día, dabigatrán 150 mg c/12h</td></tr>
 <tr><td>Estenosis carotídea &gt;70% sintomática</td><td>Revascularización</td><td>Endarterectomía carotídea dentro de 14 días del ACV</td></tr>
 <tr><td>FOP con ESUS en &lt;60 años</td><td>Cierre del FOP</td><td>Cierre percutáneo (CLOSE, RESPECT, REDUCE) + ASA post-cierre</td></tr>
 <tr><td>Tabaquismo</td><td>Cesación total</td><td>Vareniclina (1ª línea), bupropión, parche de nicotina + consejería</td></tr>
@@ -834,13 +835,13 @@ strong{color:var(--brand-dark)}
 <div class="feedback no" id="fb-8-no">❌ <strong>Incorrecto.</strong> Los corticoides (A) están contraindicados en ACV isquémico — no reducen edema citotóxico. Hiperventilación (B) es solo temporal. Manitol continuo (D) genera rebote. Solo la hemicraniectomía tiene evidencia Clase I.</div>
 </div>
 <div class="quiz-card">
-<div class="quiz-q">9. ACV isquémico cardioembólico por FA, NIHSS 6. ¿Cuándo iniciar NACO según la regla 1-3-6-12?</div>
-<button class="opt-btn" onclick="responder(this,'no',9)">A) Inmediatamente — el riesgo embólico supera el hemorrágico</button>
+<div class="quiz-q">9. ACV isquémico cardioembólico por FA, NIHSS 6. ¿Cuándo iniciar el NACO según la evidencia actual?</div>
+<button class="opt-btn" onclick="responder(this,'no',9)">A) Al llegar, antes de la neuroimagen</button>
 <button class="opt-btn" onclick="responder(this,'no',9)">B) Día 14 — esperar resolución completa del edema isquémico</button>
-<button class="opt-btn" onclick="responder(this,'ok',9)">C) Día 3 (ACV leve NIHSS ≤7) — regla 1-3-6-12</button>
+<button class="opt-btn" onclick="responder(this,'ok',9)">C) En las primeras 48 h, si la imagen descarta hemorragia</button>
 <button class="opt-btn" onclick="responder(this,'no',9)">D) Solo iniciar si hay FA permanente, no en FA paroxística</button>
-<div class="feedback ok" id="fb-9-ok">✅ <strong>Correcto.</strong> Regla 1-3-6-12: AIT→día 1, ACV leve (NIHSS≤7)→día 3, ACV moderado (8-15)→día 6, ACV severo (&gt;15)→día 12. Siempre verificar TC sin TH antes. La FA paroxística tiene el mismo riesgo embólico que la permanente.</div>
-<div class="feedback no" id="fb-9-no">❌ <strong>Incorrecto.</strong> Anticoagulación inmediata (A) aumenta riesgo de TH. Esperar 14 días (B) prolonga riesgo de recurrencia embólica. FA paroxística (D) tiene mismo riesgo que la permanente. La respuesta correcta es día 3 para ACV leve.</div>
+<div class="feedback ok" id="fb-9-ok">✅ <strong>Correcto.</strong> En ACV leve o moderado por FA, iniciar el NACO en las primeras 48 h fue seguro en ELAN y OPTIMAS, y la AHA/ASA 2026 lo considera razonable en pacientes seleccionados (Clase 2a). En infartos extensos se espera al día 6–7. Siempre verificar imagen sin hemorragia. La FA paroxística tiene un riesgo embólico relevante y también se anticoagula.</div>
+<div class="feedback no" id="fb-9-no">❌ <strong>Incorrecto.</strong> No se anticoagula antes de tener una imagen que descarte hemorragia (A). Esperar 14 días (B) prolonga el riesgo de recurrencia sin beneficio. La FA paroxística (D) también se anticoagula. En un ACV leve se inicia en las primeras 48 h.</div>
 </div>
 <div class="quiz-card">
 <div class="quiz-q">10. ¿Cuál de las siguientes NO es contraindicación absoluta de trombólisis IV según AHA/ASA 2026?</div>
@@ -897,17 +898,17 @@ strong{color:var(--brand-dark)}
 <div class="quiz-card">
 <div class="quiz-q">15. ¿Cuál enunciado sobre trombectomía mecánica es INCORRECTO según AHA/ASA 2026?</div>
 <button class="opt-btn" onclick="responder(this,'no',15)">A) Está indicada en oclusión basilar con NIHSS ≥10 dentro de 24 horas (Clase I)</button>
-<button class="opt-btn" onclick="responder(this,'no',15)">B) Puede realizarse en infartos extensos (ASPECTS ≤5) seleccionados por neuroimagen</button>
+<button class="opt-btn" onclick="responder(this,'no',15)">B) Puede realizarse en infartos extensos (ASPECTS 3–5) seleccionados por neuroimagen</button>
 <button class="opt-btn" onclick="responder(this,'no',15)">C) La anticoagulación sistémica no contraindica la trombectomía</button>
 <button class="opt-btn" onclick="responder(this,'ok',15)">D) Debe esperarse el efecto del tPA antes de proceder a trombectomía en pacientes elegibles para ambos</button>
 <div class="feedback ok" id="fb-15-ok">✅ <strong>Correcto — esta es la afirmación INCORRECTA.</strong> AHA/ASA 2026 establece explícitamente que tPA y trombectomía se administran en forma secuencial SIN retrasar la trombectomía esperando el efecto del tPA. El tPA actúa como "bridging" pero NO se espera su respuesta antes de ir a sala de angiografía.</div>
-<div class="feedback no" id="fb-15-no">❌ <strong>Este enunciado SÍ es correcto.</strong> Las opciones A (basilar con NIHSS≥10), B (ASPECTS≤5 seleccionados) y C (anticoagulación no contraindica) son todas afirmaciones correctas según AHA/ASA 2026. El incorrecto es D — no se debe esperar efecto del tPA antes de trombectomía.</div>
+<div class="feedback no" id="fb-15-no">❌ <strong>Este enunciado SÍ es correcto.</strong> Las opciones A (basilar con NIHSS≥10), B (ASPECTS 3–5 seleccionados) y C (anticoagulación no contraindica) son todas afirmaciones correctas según AHA/ASA 2026. El incorrecto es D — no se debe esperar efecto del tPA antes de trombectomía.</div>
 </div>
 </div>
 </div>
 <section aria-label="Versión de la guía" class="croce-version-box">
 <strong>Versión 1.0 Premium</strong>
-<span>Biblioteca Médica Personal Croce · Junio 2026</span>
+<span>Biblioteca Médica Personal Croce · Actualizada enero 2027</span>
 <span>Guía HTML independiente · diseño unificado · buscador global compatible</span>
 </section><div class="footer">
   Guía Clínica Interactiva · ACV Isquémico Agudo · Basada en AHA/ASA 2026 · AHA Primary Prevention 2024<br/>

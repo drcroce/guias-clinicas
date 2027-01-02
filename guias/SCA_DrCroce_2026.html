@@ -1068,7 +1068,7 @@ strong.hl, .flow-box strong, .result-msg span { color:#111827 !important; }
 <ul class="content-list">
 <li><strong class="hl">Angina Inestable (AI):</strong> Isquemia sin elevación de troponina de alta sensibilidad (hs-cTn). Sin daño miocárdico detectable.</li>
 <li><strong class="hl">IAMSEST / NSTEMI:</strong> Isquemia + hs-cTn elevada + sin elevación persistente del ST. Oclusión parcial o distal.</li>
-<li><strong class="hl">IAMCEST / STEMI:</strong> Isquemia + hs-cTn elevada + elevación ST o bloqueo de rama izquierda nuevo. Generalmente oclusión total aguda.</li>
+<li><strong class="hl">IAMCEST / STEMI:</strong> Isquemia + hs-cTn elevada + elevación ST. Un bloqueo de rama (izquierda o derecha, nuevo o no) con alta sospecha clínica de isquemia en curso se maneja como STEMI. Generalmente oclusión total aguda.</li>
 </ul>
 <p class="body-text">El ACC/AHA 2025 añade enfoque especial en <strong class="hl">Tipo 1 de IAM</strong> (rotura de placa aterosclerótica) como foco principal de la guía.</p>
 </div>
@@ -1134,6 +1134,7 @@ strong.hl, .flow-box strong, .result-msg span { color:#111827 !important; }
 <span class="card-arrow">▶</span>
 </div>
 <div class="card-body">
+<div class="alert alert-emerald" style="display:block"><strong>5.ª definición universal (ESC/ACC/AHA/WHF 2026):</strong> reemplaza los 5 tipos por 3 categorías. <strong>Primario:</strong> aterotrombosis, vasoespasmo, embolia o disección coronaria. <strong>Secundario:</strong> desequilibrio de aporte y demanda por otra condición aguda. <strong>Relacionado con procedimientos:</strong> hasta 30 días después. La tabla conserva los tipos de 2018 porque los ensayos y guías de SCA los usan. Detalle en la Videoteca 1.</div>
 <div class="table-wrap">
 <table>
 <tr>
@@ -1274,7 +1275,7 @@ strong.hl, .flow-box strong, .result-msg span { color:#111827 !important; }
 <td>Según distribución</td>
 </tr>
 <tr>
-<td><strong style="color:var(--orange3)">BRIHH nuevo</strong></td>
+<td><strong style="color:var(--orange3)">BRIHH con clínica de isquemia en curso</strong></td>
 <td>QRS ancho &gt;120ms con morfología BRIHH no previo</td>
 <td>Generalmente DA proximal</td>
 </tr>
@@ -1319,8 +1320,8 @@ strong.hl, .flow-box strong, .result-msg span { color:#111827 !important; }
 <div class="card-body">
 <p class="body-text">La <strong class="hl">troponina de alta sensibilidad (hs-cTn)</strong> detecta concentraciones 10× menores que los ensayos convencionales, permitiendo diagnóstico más rápido y preciso.</p>
 <ul class="content-list">
-<li><strong class="hl">hs-cTnT (Roche Elecsys):</strong> Percentil 99 = 14 ng/L para hombres; 9 ng/L para mujeres</li>
-<li><strong class="hl">hs-cTnI (Abbott Architect):</strong> Percentil 99 = 16 ng/L (hombres), 11 ng/L (mujeres)</li>
+<li><strong class="hl">hs-cTnT (Roche Elecsys):</strong> Percentil 99 = 14 ng/L (único); por sexo: 16,8 ng/L en hombres y 9 ng/L en mujeres</li>
+<li><strong class="hl">hs-cTnI (Abbott Architect):</strong> Percentil 99 = 26 ng/L (único); por sexo: 34 ng/L en hombres y 16 ng/L en mujeres</li>
 <li><strong class="hl">Cinética:</strong> Elevación detectable a las 1-3 h del inicio del dolor; pico 12-24 h; normalización 5-14 días (TnI) o 7-21 días (TnT)</li>
 <li><strong class="hl">Causas de elevación NO-SCA:</strong> Miocarditis, embolia pulmonar, insuficiencia cardíaca, sepsis, ERC, cardioversión, taquicardia sostenida, trauma cardíaco</li>
 </ul>
@@ -1389,13 +1390,13 @@ strong.hl, .flow-box strong, .result-msg span { color:#111827 !important; }
 <td><span class="badge" style="background:rgba(234,179,8,0.15);color:var(--yellow3)">INTERMEDIO</span></td>
 <td>109 – 140</td>
 <td>1-3%</td>
-<td>Invasiva dentro de 24 horas</td>
+<td>Invasiva durante la hospitalización (Clase I)</td>
 </tr>
 <tr>
 <td><span class="badge" style="background:rgba(239,68,68,0.15);color:var(--red3)">ALTO</span></td>
 <td>&gt;140</td>
 <td>&gt;3%</td>
-<td>Invasiva dentro de 24 horas (muy alto riesgo: inmediata)</td>
+<td>Considerar invasiva en &lt;24 h (Clase IIa, ESC 2023); muy alto riesgo: inmediata</td>
 </tr>
 </table>
 </div>
@@ -1429,7 +1430,7 @@ strong.hl, .flow-box strong, .result-msg span { color:#111827 !important; }
 </div>
 <div class="card-body">
 <div class="alert alert-orange">
-        Uno o más de estos criterios = angiografía dentro de las <strong>24 horas</strong> (Clase I, LoE A — ESC 2023). <span class="updated-badge">ACTUALIZADO 2023</span>
+        Uno o más de estos criterios = considerar angiografía en <strong>&lt;24 horas</strong> (Clase IIa, LoE A — ESC 2023); la angiografía durante la hospitalización es Clase I. <span class="updated-badge">ACTUALIZADO 2023</span>
 </div>
 <ul class="content-list">
 <li>Diagnóstico confirmado de NSTEMI (hs-cTn elevada)</li>
@@ -1438,7 +1439,7 @@ strong.hl, .flow-box strong, .result-msg span { color:#111827 !important; }
 <li>Angina inestable de alto riesgo según criterios de Braunwald (clase III)</li>
 </ul>
 <div class="alert alert-yellow" style="margin-top:10px;">
-<strong>Cambio ESC 2023 vs 2020:</strong> La guía previa ESC-NSTE-ACS 2020 recomendaba &lt;24h para criterios de alto riesgo. En ESC 2023, se mantiene esta recomendación pero se unifica el lenguaje para STEMI y NSTEMI en un solo documento.
+<strong>Cambio ESC 2023 vs 2020:</strong> La guía previa ESC-NSTE-ACS 2020 recomendaba &lt;24h para criterios de alto riesgo. En ESC 2023 bajó de Clase I a IIa: lo obligatorio es la estrategia invasiva durante la hospitalización, y hacerla en &lt;24 h debería considerarse.
       </div>
 </div>
 </div>
@@ -1543,7 +1544,7 @@ strong.hl, .flow-box strong, .result-msg span { color:#111827 !important; }
 <tr>
 <td>Prasugrel vs Ticagrelor en PCI</td>
 <td>Similar recomendación</td>
-<td><strong style="color:var(--emerald3)">Prasugrel preferido sobre ticagrelor</strong> en PCI (ACC/AHA 2025) <span class="new-badge">NUEVO 2025</span></td>
+<td><strong style="color:var(--emerald3)">Prasugrel preferible a ticagrelor en PCI</strong> (ESC 2023, IIa). La ACC/AHA 2025 recomienda cualquiera de los dos antes que clopidogrel</td>
 </tr>
 <tr>
 <td>Revascularización completa STEMI</td>
@@ -1594,10 +1595,10 @@ strong.hl, .flow-box strong, .result-msg span { color:#111827 !important; }
 <div class="drug-notes">Inicio más rápido que clopidogrel. No requiere activación metabólica. Efectos adversos: disnea (sin broncoespasmo), pausas ventriculares. <strong>CONTRAINDICADO</strong> en ACV hemorrágico previo, sangrado activo, insuficiencia hepática severa.</div>
 </div>
 <div class="drug-card">
-<div class="drug-name">Prasugrel <span class="rec-badge rec-1">Clase I</span> <span class="new-badge">PREFERIDO EN PCI 2025</span></div>
-<div class="drug-class">Inhibidor P2Y12 irreversible · Preferido post-PCI según ACC/AHA 2025</div>
+<div class="drug-name">Prasugrel <span class="rec-badge rec-1">Clase I</span> <span class="new-badge">PREFERIBLE EN PCI (ESC 2023)</span></div>
+<div class="drug-class">Inhibidor P2Y12 irreversible · Preferible a ticagrelor en PCI según ESC 2023 (IIa)</div>
 <div class="drug-dose">Carga: 60 mg VO (SOLO en pacientes que proceden a PCI)<br/>Mantenimiento: 10 mg/día (o 5 mg/día si peso &lt;60 kg o edad ≥75 años)</div>
-<div class="drug-notes"><strong>CONTRAINDICACIONES:</strong> ACV/TIA previo (Clase III), edad ≥75 años (cautela), peso &lt;60 kg (reducir dosis). No usar si coronariografía no se ha realizado. ACC/AHA 2025 lo prefiere sobre ticagrelor en pacientes que van a PCI.</div>
+<div class="drug-notes"><strong>CONTRAINDICACIONES:</strong> ACV/TIA previo (Clase III), edad ≥75 años (cautela), peso &lt;60 kg (reducir dosis). No usar si coronariografía no se ha realizado. ESC 2023 sugiere preferirlo a ticagrelor en quienes van a PCI (IIa); ACC/AHA 2025 los considera equivalentes.</div>
 </div>
 <div class="drug-card">
 <div class="drug-name">Clopidogrel <span class="rec-badge rec-1">Clase I (si prasugrel/ticagrelor no disponibles, no tolerados o contraindicados)</span></div>
@@ -1795,7 +1796,7 @@ strong.hl, .flow-box strong, .result-msg span { color:#111827 !important; }
 <div>
 <p class="body-text"><strong class="hl">Agentes fibrinolíticos disponibles:</strong></p>
 <div class="drug-dose" style="margin:8px 0">Tenecteplasa (TNK-tPA): 30-50 mg IV bolo (ajustado por peso) — PREFERIDO. En ≥75 años usar la mitad de la dosis (ESC 2023, IIa; STREAM-2)<br/>Alteplasa (rt-PA): 15 mg IV bolo → 0.75 mg/kg en 30 min → 0.5 mg/kg en 60 min<br/>Estreptoquinasa: 1.5 MU en 30-60 min (menos específica, mayor antigenicidad)</div>
-<p class="body-text"><strong class="hl">Post-fibrinólisis:</strong> Angiografía entre 3-24 h (farmaco-invasive strategy) — Clase I, LoE A.</p>
+<p class="body-text"><strong class="hl">Post-fibrinólisis:</strong> Angiografía entre 2-24 h (farmaco-invasive strategy) — Clase I, LoE A.</p>
 </div>
 <div>
 <p class="body-text"><strong class="hl" style="color:var(--red3)">Contraindicaciones ABSOLUTAS:</strong></p>
@@ -1825,7 +1826,7 @@ strong.hl, .flow-box strong, .result-msg span { color:#111827 !important; }
 <tr><td><strong style="color:var(--red3)">Shock cardiogénico</strong></td><td>PA &lt;90 mmHg, oliguria, frialdad, lactato ↑</td><td>Norepinefrina + reperfusión urgente ± soporte mecánico</td></tr>
 <tr><td><strong style="color:var(--red3)">FV/TV sin pulso</strong></td><td>Pérdida súbita de conciencia + paro</td><td>RCP + desfibrilación inmediata (DFB asincrónico)</td></tr>
 <tr><td><strong style="color:var(--orange3)">Rotura de pared libre</strong></td><td>Dolor agudo + tamponamiento súbito</td><td>Pericardiocentesis emergencia + cirugía urgente</td></tr>
-<tr><td><strong style="color:var(--orange3)">CIV post-IAM</strong></td><td>Soplo sistólico nuevo + deterioro hemodinámico</td><td>Ecocardiograma urgente + cirugía/TAVI percutáneo</td></tr>
+<tr><td><strong style="color:var(--orange3)">CIV post-IAM</strong></td><td>Soplo sistólico nuevo + deterioro hemodinámico</td><td>Ecocardiograma urgente + cirugía o cierre percutáneo</td></tr>
 <tr><td><strong style="color:var(--orange3)">IMi aguda isquémica</strong></td><td>Soplo sistólico nuevo + EAP</td><td>Ecocardiograma + soporte → cirugía</td></tr>
 <tr><td><strong style="color:var(--yellow3)">BAV completo (IAMCEST inf)</strong></td><td>Bradicardia &lt;40 bpm, hipotensión</td><td>Atropina 0.5-1 mg IV + marcapasos transitorio si refractario</td></tr>
 <tr><td><strong style="color:var(--yellow3)">Pericarditis post-IAM</strong></td><td>Dolor pleurítico, frote, ECG cóncavo difuso</td><td>AAS 600 mg c/8h. EVITAR anticoagulación ↑ dosis</td></tr>
@@ -1920,15 +1921,15 @@ strong.hl, .flow-box strong, .result-msg span { color:#111827 !important; }
 </tr>
 <tr>
 <td><strong>Fibrinólisis: estrategia fármaco-invasiva</strong></td>
-<td>Angiografía 3-24 h post-lisis</td>
+<td>Angiografía 2-24 h post-lisis</td>
 <td>Clase I (mantenida)</td>
 <td>Clase I (mantenida)</td>
 </tr>
 <tr>
 <td><strong>Prasugrel vs Ticagrelor en PCI</strong></td>
 <td>Similares en estatus de recomendación</td>
-<td>Ambos Clase I; ticagrelor más mencionado sin PCI</td>
-<td style="color:var(--emerald3)"><strong>Prasugrel preferido en pacientes que van a PCI</strong></td>
+<td>Ambos Clase I; prasugrel preferible en PCI (IIa)</td>
+<td style="color:var(--emerald3)"><strong>Ticagrelor o prasugrel, ambos antes que clopidogrel</strong></td>
 </tr>
 <tr>
 <td><strong>Manejo mujer vs hombre en ACS</strong></td>
@@ -1977,26 +1978,33 @@ strong.hl, .flow-box strong, .result-msg span { color:#111827 !important; }
 </tr>
 <tr>
 <td>Abreviado (corto)</td>
-<td>1-3 meses → mono</td>
-<td>Alto riesgo hemorrágico (HBR: PRECISE-DAPT ≥25)</td>
-<td>Clase IIb</td>
+<td>≥1 mes de TAPD con ticagrelor → ticagrelor solo</td>
+<td>Tras PCI, si toleró la TAPD, para reducir sangrado</td>
+<td>Recomendado (ACC/AHA 2025)</td>
+</tr>
+<tr>
+<td>Abreviado ESC</td>
+<td>3-6 meses → un solo antiagregante; 1 mes si hay alto riesgo hemorrágico</td>
+<td>Sin alto riesgo isquémico; HBR: PRECISE-DAPT ≥25 o ARC-HBR</td>
+<td>IIa (3-6 meses) · IIb (1 mes)</td>
 </tr>
 <tr>
 <td>Prolongado</td>
 <td>&gt;12 meses</td>
-<td>Alto riesgo isquémico, DM + multivaso, poca tolerancia al sangrado</td>
+<td>Alto riesgo isquémico, DM + multivaso, bajo riesgo hemorrágico</td>
 <td>Clase IIb</td>
 </tr>
 <tr>
 <td>Con OAC (triple)</td>
 <td>≤1 semana triple → luego doble (NOAC + P2Y12) hasta 6-12 meses</td>
 <td>FA + SCA + PCI</td>
-<td>Clase I (ESC 2023)</td>
+<td>Clase I (ESC 2023). ACC/AHA 2025: suspender el AAS a las 1-4 semanas</td>
 </tr>
 </table>
+<p class="body-text">Con riesgo de sangrado digestivo, agregar inhibidor de la bomba de protones durante la TAPD (ACC/AHA 2025).</p>
 </div>
 <div class="alert alert-red" style="margin-top:10px;">
-<strong>Regla clave ESC 2023 / ACC/AHA 2025:</strong> La de-escalación de TAPD en los primeros <strong>30 días</strong> post-SCA NO es recomendada (Clase III, LoE B). No se debe reducir de prasugrel/ticagrelor a clopidogrel en el primer mes.
+<strong>Regla clave ESC 2023:</strong> La de-escalación de TAPD en los primeros <strong>30 días</strong> post-SCA NO es recomendada (Clase III, LoE B). No se debe reducir de prasugrel/ticagrelor a clopidogrel en el primer mes.
       </div>
 </div>
 </div>
@@ -2268,7 +2276,7 @@ strong.hl, .flow-box strong, .result-msg span { color:#111827 !important; }
 <li>Tenecteplasa dosis por peso (ej: 75 kg → 40 mg IV bolo).</li>
 <li>AAS 300 mg + Enoxaparina: 30 mg IV bolo + 1 mg/kg SC (a las 15 min del bolo IV).</li>
 <li>NO ticagrelor/prasugrel con fibrinólisis — solo clopidogrel 300 mg VO como P2Y12.</li>
-<li>Estrategia fármaco-invasiva: angiografía entre 3-24 horas en centro de referencia.</li>
+<li>Estrategia fármaco-invasiva: angiografía entre 2-24 horas en centro de referencia.</li>
 <li>Criterios de reperfusión exitosa a los 60-90 min: resolución ST &gt;50%, alivio del dolor, arritmia de reperfusión (RIVA).</li>
 </ul>
 <div class="alert alert-emerald" style="margin-top:10px;">
@@ -2314,7 +2322,7 @@ strong.hl, .flow-box strong, .result-msg span { color:#111827 !important; }
 <div class="ref-item">3. Thygesen K, Alpert JS, Jaffe AS, et al. Fourth universal definition of myocardial infarction (2018). Circulation. 2018;138(20):e618-e651.</div>
 <div class="ref-item">4. Nidorf SM, et al. Colchicine in Patients with Chronic Coronary Disease (LoDoCo2). NEJM. 2020;383(19):1838-1847.</div>
 <div class="ref-item">5. Tardif JC, et al. Efficacy and Safety of Low-Dose Colchicine after Myocardial Infarction (COLCOT). NEJM. 2019;381(26):2497-2505.</div>
-<div class="ref-item">6. Mehta SR, et al. Routine vs Selective Invasive Strategies in Patients With Acute Coronary Syndromes (RITA-3). NEJM. 2002.</div>
+<div class="ref-item">6. Fox KAA, et al. Interventional versus conservative treatment for patients with unstable angina or non-ST-elevation myocardial infarction (RITA 3). Lancet. 2002;360:743-751.</div>
 <div class="ref-item">7. Thiele H, et al. PCI Strategies in Patients with Acute Myocardial Infarction and Cardiogenic Shock (CULPRIT-SHOCK). NEJM. 2017;377(25):2419-2432.</div>
 <div class="ref-item">8. Mehta SR, et al. Complete Revascularization with Multivessel PCI for Myocardial Infarction (COMPLETE). NEJM. 2019;381:1411-1421.</div>
 <div class="ref-item">9. Møller JE, et al. Microaxial Flow Pump or Standard Care in Infarct-Related Cardiogenic Shock (DanGer Shock). NEJM. 2024;390:1382-1393.</div>
@@ -2387,7 +2395,7 @@ const QUIZZES = {
       q: "Según el score GRACE, ¿qué puntaje corresponde a la categoría de ALTO RIESGO y requiere estrategia invasiva en menos de 24 horas?",
       opts: ["GRACE > 109","GRACE > 140","GRACE > 120","GRACE > 160"],
       ans: 1,
-      fb: "Un GRACE Score > 140 corresponde a alto riesgo con mortalidad intrahospitalaria >3% y requiere angiografía coronaria dentro de las 24 horas (ESC 2023, Clase I, LoE A)."
+      fb: "Un GRACE Score > 140 corresponde a alto riesgo con mortalidad intrahospitalaria >3% y debería considerarse angiografía coronaria dentro de las 24 horas (ESC 2023, Clase IIa, LoE A)."
     },
     {
       q: "¿Cuál de las siguientes NO es una contraindicación absoluta para la fibrinólisis en STEMI?",
@@ -2439,9 +2447,9 @@ const QUIZZES = {
     },
     {
       q: "¿Cuál es la estrategia correcta post-fibrinólisis exitosa en STEMI según ESC 2023?",
-      opts: ["Alta hospitalaria al día siguiente si evolución favorable","Angiografía inmediata (< 3 horas) en todos los casos","Angiografía en ventana de 3-24 horas (estrategia fármaco-invasiva)","Solo angiografía si hay re-elevación del ST o dolor recurrente"],
+      opts: ["Alta hospitalaria al día siguiente si evolución favorable","Angiografía inmediata (< 2 horas) en todos los casos","Angiografía en ventana de 2-24 horas (estrategia fármaco-invasiva)","Solo angiografía si hay re-elevación del ST o dolor recurrente"],
       ans: 2,
-      fb: "La estrategia fármaco-invasiva recomienda angiografía coronaria entre 3-24 horas post-fibrinólisis exitosa (Clase I, LoE A — ESC 2023). La angiografía inmediata (< 3h) solo se indica si hay fibrinólisis fallida (signos de no reperfusión) para PCI de rescate."
+      fb: "La estrategia fármaco-invasiva recomienda angiografía coronaria entre 2-24 horas post-fibrinólisis exitosa (Clase I, LoE A — ESC 2023). La angiografía inmediata solo se indica si hay fibrinólisis fallida (signos de no reperfusión) para PCI de rescate."
     },
     {
       q: "La guía ESC 2023 recomienda explícitamente que el manejo del SCA debe ser igual en hombres y mujeres. Esta afirmación es:",
@@ -2458,10 +2466,10 @@ const QUIZZES = {
       fb: "CAMBIO CRÍTICO ESC 2023: El pre-tratamiento rutinario con P2Y12 en NSTEMI con anatomía coronaria desconocida y estrategia invasiva < 24h planeada es ahora Clase III (NO recomendado). Antes de ESC 2023, el ticagrelor tenía Clase IIa para pretratamiento."
     },
     {
-      q: "Según ACC/AHA 2025, ¿cuál es la jerarquía de P2Y12 en pacientes que proceden a PCI por SCA?",
-      opts: ["Clopidogrel > Ticagrelor > Prasugrel","Prasugrel preferido sobre ticagrelor; clopidogrel solo si no disponibles","Todos equivalentes en PCI: elegir según precio","Ticagrelor de primera línea siempre; prasugrel contraindicado > 70 años"],
+      q: "¿Cuál es la elección de P2Y12 en pacientes que proceden a PCI por SCA?",
+      opts: ["Clopidogrel > Ticagrelor > Prasugrel","Prasugrel o ticagrelor antes que clopidogrel; ESC 2023 sugiere preferir prasugrel","Los tres equivalentes en PCI: elegir según precio","Ticagrelor de primera línea siempre; prasugrel contraindicado > 70 años"],
       ans: 1,
-      fb: "ACC/AHA 2025 establece que en pacientes con SCA que van a PCI, prasugrel es preferido sobre ticagrelor (Clase I). Clopidogrel es alternativa solo cuando prasugrel y ticagrelor no están disponibles o hay contraindicaciones."
+      fb: "ACC/AHA 2025 recomienda ticagrelor o prasugrel antes que clopidogrel, sin preferir uno. ESC 2023 agrega que el prasugrel debería preferirse al ticagrelor en quienes van a PCI (IIa, ISAR-REACT 5). Prasugrel está contraindicado con ACV o AIT previo. Clopidogrel queda para cuando los otros no están disponibles, están contraindicados, tras fibrinólisis o con anticoagulación oral."
     },
     {
       q: "El estudio COLCOT demostró reducción de MACE con colchicina 0.5 mg/día post-IAM. ¿En qué clase de recomendación se ubica según ESC 2023?",
@@ -2507,9 +2515,9 @@ const QUIZZES = {
     },
     {
       q: "La de-escalación del TAPD (cambiar de prasugrel/ticagrelor a clopidogrel) dentro de los primeros 30 días post-SCA está:",
-      opts: ["Recomendada en pacientes de alto riesgo hemorrágico (Clase I)","Permitida si aparece sangrado menor","No recomendada (Clase III, LoE B) — ESC 2023 y ACC/AHA 2025","Permitida en pacientes > 70 años de forma rutinaria"],
+      opts: ["Recomendada en pacientes de alto riesgo hemorrágico (Clase I)","Permitida si aparece sangrado menor","No recomendada (Clase III, LoE B) — ESC 2023","Permitida en pacientes > 70 años de forma rutinaria"],
       ans: 2,
-      fb: "La de-escalación del TAPD (reducir de prasugrel/ticagrelor a clopidogrel) en los primeros 30 días post-SCA es Clase III (NO recomendada) según ESC 2023 y ACC/AHA 2025. El riesgo trombótico es máximo en el primer mes. Después de los 30 días, la de-escalación guiada por test plaquetario puede considerarse (Clase IIb)."
+      fb: "La de-escalación del TAPD (reducir de prasugrel/ticagrelor a clopidogrel) en los primeros 30 días post-SCA es Clase III (NO recomendada) según ESC 2023. El riesgo trombótico es máximo en el primer mes. Después de los 30 días, la de-escalación guiada por test plaquetario puede considerarse (Clase IIb)."
     },
     {
       q: "Un paciente con STEMI recibe PCI exitosa con stent farmacoactivo. Al mes de seguimiento está asintomático, con FEVI 55%. ¿Cuánto tiempo debe mantener el TAPD?",
@@ -2531,9 +2539,9 @@ const QUIZZES = {
     },
     {
       q: "En el contexto del SCA, ¿qué es la estrategia 'fármaco-invasiva' post-fibrinólisis?",
-      opts: ["Administrar trombolítico Y anticoagulante simultáneamente","Realizar angiografía entre 3-24 horas post-fibrinólisis exitosa","PCI inmediata < 2h post-fibrinólisis en todos los casos","Fibrinólisis + GP IIb/IIIa antes de trasladar"],
+      opts: ["Administrar trombolítico Y anticoagulante simultáneamente","Realizar angiografía entre 2-24 horas post-fibrinólisis exitosa","PCI inmediata < 2h post-fibrinólisis en todos los casos","Fibrinólisis + GP IIb/IIIa antes de trasladar"],
       ans: 1,
-      fb: "La estrategia fármaco-invasiva consiste en realizar angiografía coronaria entre 3-24 horas después de una fibrinólisis exitosa (Clase I, LoE A). Permite completar la revascularización con PCI según la anatomía. La PCI inmediata (< 3h) solo es para fibrinólisis fallida (PCI de rescate)."
+      fb: "La estrategia fármaco-invasiva consiste en realizar angiografía coronaria entre 2-24 horas después de una fibrinólisis exitosa (Clase I, LoE A). Permite completar la revascularización con PCI según la anatomía. La PCI inmediata solo es para fibrinólisis fallida (PCI de rescate)."
     },
     {
       q: "¿Qué prueba de imagen se considera el gold standard para el diagnóstico de miocarditis, uno de los principales diagnósticos diferenciales del SCA?",
@@ -2902,9 +2910,9 @@ function calcGrace() {
   if (score < 109) {
     cat = 'BAJO RIESGO'; color = 'var(--green3)'; mort = '< 1%'; estrategia = 'Manejo conservador inicial; invasiva diferida si isquemia espontánea o prueba positiva.';
   } else if (score <= 140) {
-    cat = 'RIESGO INTERMEDIO'; color = 'var(--yellow3)'; mort = '1-3%'; estrategia = 'Estrategia invasiva dentro de las 24 horas (Clase I, LoE A — ESC 2023).';
+    cat = 'RIESGO INTERMEDIO'; color = 'var(--yellow3)'; mort = '1-3%'; estrategia = 'Estrategia invasiva durante la hospitalización (Clase I — ESC 2023).';
   } else {
-    cat = 'ALTO RIESGO'; color = 'var(--red3)'; mort = '> 3%'; estrategia = 'Estrategia invasiva dentro de las 24 horas. Si inestabilidad: invasiva < 2h (Clase I, LoE A — ESC 2023).';
+    cat = 'ALTO RIESGO'; color = 'var(--red3)'; mort = '> 3%'; estrategia = 'Considerar estrategia invasiva en <24 horas (Clase IIa, LoE A — ESC 2023). Si hay inestabilidad: invasiva <2 h (Clase I).';
   }
 
   document.getElementById('grace_result').innerHTML =
@@ -3324,7 +3332,7 @@ function initAccessibilityFramework() {
 <script src="../assets/croce.js"></script>
 <section aria-label="Versión de la guía" class="croce-version-box">
 <strong>Versión 1.0 Premium</strong>
-<span>Biblioteca Médica Personal Croce · Junio 2026</span>
+<span>Biblioteca Médica Personal Croce · Actualizada enero 2027</span>
 <span>Guía HTML independiente · diseño unificado · buscador global compatible</span>
 </section></body>
 </html>
