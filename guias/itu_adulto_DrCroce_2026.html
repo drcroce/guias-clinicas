@@ -398,8 +398,8 @@ html{scroll-behavior:smooth}
 <div class="card">
 <div class="card-header open" onclick="toggleCard(this)">🔴 Señales de Alarma — Reconocimiento de Urosepsis <span class="arrow">▼</span></div>
 <div class="card-body">
-<div class="alert-red"><strong>🔴 Criterios qSOFA — Evaluación Obligatoria en Todo Paciente con Sospecha de ITU</strong>
-        Un puntaje qSOFA ≥ 2 indica manejo urgente en área crítica. El qSOFA tiene <em>baja sensibilidad</em> para detección precoz; complementar con NEWS o escala SOFA completa (SSC 2026).
+<div class="alert-red"><strong>🔴 Signos de gravedad en la ITU: usar NEWS2, no qSOFA solo</strong>
+        La SSC 2026 recomienda NEWS, NEWS2, MEWS o SIRS por encima de qSOFA como tamizaje único, por la <em>baja sensibilidad</em> de este. Un qSOFA ≥ 2 sigue señalando mal pronóstico y obliga a manejo urgente.
       </div>
 <div class="warn-grid">
 <div class="warn-item"><strong>FR ≥ 22 rpm</strong> Taquipnea como marcador de afectación sistémica</div>
@@ -594,10 +594,10 @@ html{scroll-behavior:smooth}
 <table class="compact">
 <thead><tr><th>Fármaco</th><th>Mecanismo</th><th>Dosis Estándar</th><th>Vía / Intervalo</th><th>Indicación Principal</th><th>Ajuste TFGe &lt;30</th><th>Contraindicación Clave</th></tr></thead>
 <tbody>
-<tr><td><strong>Fosfomicina trometamol</strong></td><td>Inhibe MurA (1.er paso síntesis pared celular)</td><td>3 g</td><td>VO / Dosis única</td><td>Cistitis no complicada</td><td style="color:#dc2626"><strong>CONTRAINDICADA</strong></td><td>Pielonefritis · TFGe &lt;30</td></tr>
+<tr><td><strong>Fosfomicina trometamol</strong></td><td>Inhibe MurA (1.er paso síntesis pared celular)</td><td>3 g</td><td>VO / Dosis única</td><td>Cistitis no complicada</td><td>Dosis única posible entre 10 y 29; evitar &lt;10</td><td>Pielonefritis · TFGe &lt;10 o hemodiálisis</td></tr>
 <tr><td><strong>Nitrofurantoína</strong> (macrocristales)</td><td>Daño a ADN, ARN y proteínas bacterianas</td><td>100 mg</td><td>VO / c/12 h × 5 días</td><td>Cistitis · Profilaxis recurrente</td><td style="color:#dc2626"><strong>CONTRAINDICADA</strong></td><td>TFGe &lt;30 · Déficit G6PD · Embarazo sem. 38–42</td></tr>
 <tr><td><strong>Ceftriaxona</strong></td><td>Cefalosporina 3.ª gen. Inhibe síntesis de pared (PBPs)</td><td>1–2 g</td><td>IV/IM / c/24 h</td><td>Pielonefritis / ITU sistémica comunitaria</td><td>Sin ajuste renal aislado (excreción dual)</td><td>Falla hepato-renal: máx. 2 g/día</td></tr>
-<tr><td><strong>Cefepime</strong></td><td>Cefalosporina 4.ª gen. Estable frente a BLEE inducible</td><td>1–2 g</td><td>IV / c/8–12 h</td><td>ITU sistémica nosocomial · neutropenia febril</td><td>Reducir dosis/intervalo</td><td>Hipersensibilidad a cefalosporinas</td></tr>
+<tr><td><strong>Cefepime</strong></td><td>Cefalosporina 4.ª gen. Estable frente a AmpC, pero NO confiable frente a BLEE</td><td>1–2 g</td><td>IV / c/8–12 h</td><td>ITU sistémica nosocomial · neutropenia febril</td><td>Reducir dosis/intervalo</td><td>Hipersensibilidad a cefalosporinas</td></tr>
 <tr><td><strong>Ertapenem</strong></td><td>Carbapenémico. Inactiva PBPs; resistente a BLEE</td><td>1 g</td><td>IV/IM / c/24 h</td><td>ITU sistémica con riesgo BLEE</td><td>500 mg/24 h</td><td>Hipersensibilidad a carbapenémicos</td></tr>
 <tr><td><strong>Meropenem</strong></td><td>Carbapenémico amplio espectro. Cubre BLEE y Pseudomonas</td><td>1 g (infusión ext. 3 h)</td><td>IV / c/8 h</td><td>Urosepsis / Choque séptico de origen urinario</td><td>500 mg/12 h (TFGe 10–25)</td><td>Solo en casos graves; desescalar con antibiograma</td></tr>
 <tr><td><strong>Piperacilina/Tazobactam</strong></td><td>Penicilina antipseudomónica + inhibidor betalactamasa</td><td>4.5 g</td><td>IV / c/6 h</td><td>ITU sistémica hospitalaria sin BLEE</td><td>Reducir dosis si TFGe &lt;40</td><td>No usar si sospecha BLEE</td></tr>
@@ -634,10 +634,10 @@ html{scroll-behavior:smooth}
 <table>
 <thead><tr><th>Esquema</th><th>Fármaco</th><th>Dosis / Duración</th><th>Condición</th></tr></thead>
 <tbody>
-<tr><td>1.ª Elección (resist. quinolona &lt;10 %)</td><td><strong>Ciprofloxacino</strong></td><td>500 mg VO c/12 h × 7 días</td><td>Verificar sensibilidad local; tasas &gt;20 % en Ecuador</td></tr>
+<tr><td>Solo si resistencia a quinolonas &lt;10 %</td><td><strong>Ciprofloxacino</strong></td><td>500 mg VO c/12 h × 7 días</td><td>Verificar sensibilidad local; tasas &gt;20 % en Ecuador. No usar si recibió quinolona en los últimos 12 meses</td></tr>
 <tr><td>Alternativa</td><td>Levofloxacino</td><td>750 mg VO c/24 h × 5 días</td><td>Igual condición anterior</td></tr>
-<tr><td>Alternativa sin quinolonas</td><td>Cefixima</td><td>400 mg VO c/24 h × 10 días</td><td>Cuando no se pueden usar quinolonas</td></tr>
-<tr><td>Inicio parenteral + transición oral</td><td>Ceftriaxona 1 g IV/IM → cefalosporina oral</td><td>1 g IV + transición a cefixima × 10 días</td><td>Si resistencia local desconocida o &gt;10 % a quinolonas</td></tr>
+<tr><td>Alternativa sin quinolonas</td><td>Cefixima</td><td>400 mg VO c/24 h × 7 días (con una dosis inicial de ceftriaxona)</td><td>Cuando no se pueden usar quinolonas</td></tr>
+<tr><td>Inicio parenteral + transición oral</td><td>Ceftriaxona 1 g IV/IM → cefalosporina oral</td><td>1 g IV + transición a cefixima, 7 días en total</td><td>Si resistencia local desconocida o &gt;10 % a quinolonas</td></tr>
 </tbody>
 </table>
 </div>
@@ -646,9 +646,9 @@ html{scroll-behavior:smooth}
 <table>
 <thead><tr><th>Perfil del Paciente</th><th>Esquema Recomendado</th><th>Duración</th></tr></thead>
 <tbody>
-<tr><td>Sin factores de riesgo para BLEE</td><td>Ceftriaxona 1–2 g IV c/24 h<br/><em>O bien:</em> Piperacilina/Tazobactam 4.5 g IV c/6 h</td><td>7–10 días (con desescalada a VO cuando tolere)</td></tr>
-<tr style="background:#fff5f5"><td>Con factores de riesgo para BLEE<br/><small>(ATB últimos 90 días, hospitalización reciente, cultivo BLEE previo)</small></td><td><strong>Ertapenem 1 g IV/IM c/24 h</strong></td><td>7–10 días. Desescalada obligatoria con antibiograma.</td></tr>
-<tr><td>Sospecha de Pseudomonas<br/><small>(neutropénico, UCI, bronquiectasias)</small></td><td>Cefepime 2 g IV c/8 h<br/><em>O bien:</em> Pip/Tazo 4.5 g IV c/6 h<br/><em>O bien (muy grave):</em> Meropenem 1 g IV c/8 h</td><td>10–14 días</td></tr>
+<tr><td>Sin factores de riesgo para BLEE</td><td>Ceftriaxona 1–2 g IV c/24 h<br/><em>O bien:</em> Piperacilina/Tazobactam 4.5 g IV c/6 h</td><td>7 días si mejora (IDSA 2025), con paso a VO cuando tolere</td></tr>
+<tr style="background:#fff5f5"><td>Con factores de riesgo para BLEE<br/><small>(ATB últimos 90 días, hospitalización reciente, cultivo BLEE previo)</small></td><td><strong>Ertapenem 1 g IV/IM c/24 h</strong></td><td>7 días si mejora. Desescalada obligatoria con antibiograma.</td></tr>
+<tr><td>Sospecha de Pseudomonas<br/><small>(neutropénico, UCI, bronquiectasias)</small></td><td>Cefepime 2 g IV c/8 h<br/><em>O bien:</em> Pip/Tazo 4.5 g IV c/6 h<br/><em>O bien (muy grave):</em> Meropenem 1 g IV c/8 h</td><td>7 días si mejora y el foco está controlado</td></tr>
 </tbody>
 </table>
 </div>
@@ -737,8 +737,8 @@ html{scroll-behavior:smooth}
 <thead><tr><th>TFGe (mL/min)</th><th>Fosfomicina VO</th><th>Nitrofurantoína</th><th>Ceftriaxona</th><th>Ertapenem</th><th>Meropenem</th><th>Ciprofloxacino VO</th></tr></thead>
 <tbody>
 <tr><td>≥ 60</td><td>Dosis estándar</td><td>Dosis estándar</td><td>Sin ajuste</td><td>Sin ajuste</td><td>Sin ajuste</td><td>Sin ajuste</td></tr>
-<tr><td>30–59</td><td>Con precaución</td><td>Dosis estándar</td><td>Sin ajuste</td><td>Sin ajuste</td><td>Sin ajuste</td><td>Sin ajuste</td></tr>
-<tr style="background:#fff5f5"><td>10–29</td><td style="color:#dc2626"><strong>CONTRAINDICADA</strong></td><td style="color:#dc2626"><strong>CONTRAINDICADA</strong></td><td>Sin ajuste renal aislado</td><td>500 mg/24 h</td><td>500 mg/12 h</td><td>250–500 mg/24 h</td></tr>
+<tr><td>30–59</td><td>Dosis única estándar</td><td>Curso corto (≤ 7 días); evitar uso prolongado</td><td>Sin ajuste</td><td>Sin ajuste</td><td>Sin ajuste</td><td>Sin ajuste</td></tr>
+<tr style="background:#fff5f5"><td>10–29</td><td>Dosis única con precaución</td><td style="color:#dc2626"><strong>CONTRAINDICADA</strong></td><td>Sin ajuste renal aislado</td><td>500 mg/24 h</td><td>500 mg/12 h</td><td>250–500 mg/24 h</td></tr>
 <tr style="background:#fff5f5"><td>&lt; 10 (sin diálisis)</td><td style="color:#dc2626"><strong>CONTRAINDICADA</strong></td><td style="color:#dc2626"><strong>CONTRAINDICADA</strong></td><td>Sin ajuste</td><td>500 mg/24 h</td><td>500 mg/24 h</td><td>250 mg/12 h (monitorización)</td></tr>
 <tr><td>Hemodiálisis</td><td style="color:#dc2626">CONTRAINDICADA</td><td style="color:#dc2626">CONTRAINDICADA</td><td>Sin ajuste (no dializable)</td><td>Post-HD + suplementaria</td><td>Post-HD</td><td>Post-HD</td></tr>
 </tbody>
@@ -776,7 +776,7 @@ html{scroll-behavior:smooth}
 <thead><tr><th>Situación Clínica</th><th>Conducta Recomendada</th></tr></thead>
 <tbody>
 <tr><td>Candiduria asintomática sin inmunosupresión ni catéter</td><td>NO tratar. Investigar y corregir factores predisponentes. Retirar catéter si presente.</td></tr>
-<tr><td>Candiduria asintomática en inmunosuprimido / trasplantado / procedimiento urológico inminente</td><td>TRATAR: Fluconazol 200–400 mg/día VO × 14 días</td></tr>
+<tr><td>Candiduria asintomática en neutropénico o con procedimiento urológico inminente</td><td>TRATAR: fluconazol 400 mg (6 mg/kg)/día VO; en procedimientos, unos días antes y después. El trasplante renal por sí solo no es indicación (IDSA 2016)</td></tr>
 <tr><td>Candiduria sintomática (cistitis fúngica)</td><td>Fluconazol 200–400 mg/día × 14 días. Verificar especie: C. glabrata y C. krusei/auris son resistentes a fluconazol.</td></tr>
 <tr><td>Candiduria sistémica / Pielonefritis fúngica</td><td>Equinocandina IV inicial → transición a fluconazol oral según especie. Evaluación por Infectología.</td></tr>
 </tbody>
@@ -943,7 +943,8 @@ html{scroll-behavior:smooth}
 <tr><td><strong>Suspensión de espermicidas</strong> (Nonoxinol-9)</td><td>Revierte la disbiosis vaginal; recupera Lactobacillus spp.</td><td>FUERTE</td><td>Mujeres con ITU recurrente y uso de espermicidas</td></tr>
 <tr style="background:#f0fdf4"><td><strong>Terapia estrogénica tópica vaginal</strong> (estriol o estradiol crema)</td><td>Revierte atrofia epitelial → restaura pH ácido → recolonización por Lactobacillus → desplaza enterobacterias</td><td>FUERTE / Alto — EAU 2025, AUA 2025</td><td>Mujeres postmenopáusicas con ITU recurrente — <strong>PRIMERA LÍNEA</strong></td></tr>
 <tr><td><strong>Inmunoprofilaxis oral</strong> (OM-89 — extracto de E. coli)</td><td>Estimula inmunidad innata y adaptativa frente a antígenos uropatógenos</td><td>MODERADA (ECA positivos)</td><td>ITU recurrente sin respuesta suficiente a medidas previas</td></tr>
-<tr><td><strong>D-Manosa oral</strong></td><td>Compite con fimbrias Tipo 1 de UPEC por receptores de uroplaquinas</td><td>MODERADA</td><td>ITU recurrente por E. coli — complemento no farmacológico</td></tr>
+<tr><td><strong>Hipurato de metenamina</strong> 1 g VO c/12 h</td><td>Libera formaldehído en orina ácida: antiséptico, no antibiótico, sin selección de resistencia</td><td>FUERTE — EAU; no inferior a la profilaxis antibiótica (ALTAR, BMJ 2022)</td><td>Mujeres sin anomalías urinarias. Evitar en falla renal o hepática grave. Según disponibilidad local</td></tr>
+<tr><td><strong>D-Manosa oral</strong></td><td>Compite con fimbrias Tipo 1 de UPEC por receptores de uroplaquinas</td><td>DÉBIL: el ensayo más grande (Hayward, JAMA Intern Med 2024) no mostró beneficio</td><td>No sustituye a las medidas con eficacia demostrada</td></tr>
 <tr><td><strong>Arándano</strong> (Vaccinium macrocarpon — PAC)</td><td>Proantocianidinas inhiben la adhesión bacteriana (fimbrias Tipo 1)</td><td>DÉBIL / Controversia activa — EAU 2025</td><td>Puede ofrecerse como complemento; no reemplaza tratamiento</td></tr>
 </tbody>
 </table>
@@ -1000,7 +1001,7 @@ html{scroll-behavior:smooth}
 <tr><td>1</td><td>La EAU 2025 abandona "complicada / no complicada" en favor de <strong>ITU localizada vs. sistémica</strong> (con o sin síntomas sistémicos).</td></tr>
 <tr><td>2</td><td>La IDSA 2025 redefine ITU no complicada como "infección confinada a la vejiga en hombres o mujeres afebriles". El varón sin sistemia ya NO es automáticamente "complicado".</td></tr>
 <tr><td>3</td><td>Fosfomicina trometamol oral y nitrofurantoína están <strong>CONTRAINDICADAS</strong> en pielonefritis y urosepsis: no alcanzan niveles terapéuticos en parénquima renal ni sangre.</td></tr>
-<tr><td>4</td><td>Las fluoroquinolonas NO son primera línea en cistitis no complicada (restricción FDA/EMA) y no deben usarse empíricamente si la resistencia local supera el 10–20 %.</td></tr>
+<tr><td>4</td><td>Las fluoroquinolonas NO son primera línea en cistitis no complicada (restricción FDA/EMA) y no deben usarse empíricamente si la resistencia local supera el 10 % ni si el paciente las recibió en los últimos 12 meses (IDSA 2025).</td></tr>
 <tr><td>5</td><td>La bacteriuria asintomática solo requiere tratamiento en: (1) embarazadas y (2) antes de procedimientos urológicos con riesgo de mucosa.</td></tr>
 <tr><td>6</td><td>El qSOFA tiene baja sensibilidad para detección precoz de sepsis; complementar con NEWS o escala SOFA completa (SSC 2026).</td></tr>
 <tr><td>7</td><td>En ITU obstructiva (litiasis + infección, pionefrosis), el ATB solo es insuficiente. La desobstrucción urgente (nefrostomía o doble J) es la intervención que salva la vida.</td></tr>
@@ -1008,7 +1009,7 @@ html{scroll-behavior:smooth}
 <tr><td>9</td><td>Los cilindros leucocitarios en el sedimento son PATOGNOMÓNICOS de pielonefritis (se forman exclusivamente en los túbulos renales).</td></tr>
 <tr><td>10</td><td>La terapia estrogénica tópica vaginal es la estrategia no farmacológica con mayor evidencia para prevenir ITU recurrente en postmenopáusicas (FUERTE, EAU 2025 / AUA 2025).</td></tr>
 <tr><td>11</td><td>La pielonefritis enfisematosa (gas en el parénquima renal) es una emergencia con mortalidad &gt; 20 %; ocurre casi exclusivamente en diabéticos y requiere UCI + evaluación para nefrectomía.</td></tr>
-<tr><td>12</td><td>La EAU 2026 incorpora nueva sección sobre candiduria: solo tratar en inmunosuprimidos sintomáticos o antes de procedimientos urológicos. Fluconazol 200–400 mg/día × 14 días.</td></tr>
+<tr><td>12</td><td>La EAU 2026 incorpora nueva sección sobre candiduria: solo tratar si hay síntomas, neutropenia o un procedimiento urológico inminente. En la sintomática, fluconazol 200–400 mg/día × 14 días.</td></tr>
 </tbody>
 </table>
 </div>
@@ -1178,7 +1179,7 @@ html{scroll-behavior:smooth}
 <!-- FOOTER -->
 <section aria-label="Versión de la guía" class="croce-version-box">
 <strong>Versión 1.0 Premium</strong>
-<span>Biblioteca Médica Personal Croce · Junio 2026</span>
+<span>Biblioteca Médica Personal Croce · Actualizada enero 2027</span>
 <span>Guía HTML independiente · diseño unificado · buscador global compatible</span>
 </section><div class="footer">
   Guía Clínica Interactiva · Infección del Tracto Urinario en el Adulto · EAU 2025/2026 · IDSA 2025 · AUA 2025 · SSC 2026<br/>

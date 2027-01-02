@@ -619,7 +619,7 @@ tr:hover td{background:var(--surface2);}
 <span class="badge badge-gold">🌐 GOLD 2026</span>
 <span class="badge badge-gold" style="background:#b8860b;">GOLD 2027</span>
 <span class="badge badge-ats">ATS/ERS 2024</span>
-<span class="badge badge-roma">Propuesta Roma 2023</span>
+<span class="badge badge-roma">Propuesta Roma 2021</span>
 <span class="badge badge-new">🆕 ACTUALIZADO 2026</span>
 </div>
 <div class="header-title">🫁 Exacerbación Aguda de EPOC</div>
@@ -655,9 +655,9 @@ tr:hover td{background:var(--surface2);}
 <div class="card-body">
 <div class="alert alert-emerald">
 <strong>Definición operativa GOLD 2026 (Cap. 4 completamente revisado):</strong><br/>
-      Un evento agudo caracterizado por empeoramiento de los síntomas respiratorios (disnea, tos y/o producción de esputo) que va más allá de las variaciones normales diarias y que conduce a un cambio en la medicación habitual del paciente.
+      Evento caracterizado por disnea y/o tos y esputo que empeoran en 14 días o menos. Puede acompañarse de taquipnea o taquicardia y suele asociarse a mayor inflamación local y sistémica por infección, contaminación u otra agresión de la vía aérea.
     </div>
-<p>GOLD 2026 adopta la <strong>Propuesta Roma 2023</strong> para clasificar las exacerbaciones según criterios clínicos al momento de la presentación (no según el tratamiento recibido o la utilización de recursos de salud), integrando síntomas, signos vitales y nivel de atención requerido.</p>
+<p>GOLD 2026 adopta la <strong>Propuesta Roma 2021</strong> para clasificar las exacerbaciones según criterios clínicos al momento de la presentación (no según el tratamiento recibido o la utilización de recursos de salud), integrando síntomas, signos vitales y nivel de atención requerido.</p>
 <div class="alert alert-emerald">
 <strong>Cambio conceptual clave:</strong> La clasificación ya no se basa en qué tratamiento se indicó (antibiótico ± corticoide ± hospitalización), sino en la <em>presentación clínica</em>. Esto permite estratificar al ingreso.
     </div>
@@ -665,8 +665,7 @@ tr:hover td{background:var(--surface2);}
 <div class="table-wrap">
 <table>
 <tr><th>Parámetro</th><th>Criterio GOLD 2026</th></tr>
-<tr><td>Duración mínima para definir exacerbación</td><td><span class="value">≥ 2 días</span> de empeoramiento sostenido</td></tr>
-<tr><td>Ventana de re-exacerbación</td><td>Nuevos síntomas ≥ 14 días del episodio anterior</td></tr>
+<tr><td>Tiempo de instalación</td><td>Empeoramiento en <span class="value">≤ 14 días</span></td></tr>
 <tr><td>Resolución de síntomas (mediana)</td><td>7–10 días (algunos ≥ 6 semanas)</td></tr>
 <tr><td>Recuperación plena de función pulmonar</td><td>Hasta 3–6 meses en casos graves</td></tr>
 </table>
@@ -737,7 +736,7 @@ tr:hover td{background:var(--surface2);}
 <ul class="list">
 <li>Contaminación ambiental (PM2.5, ozono, NO₂)</li>
 <li>Falla cardíaca concomitante</li>
-<li>Embolia pulmonar (5–25% de "AECOPD" graves)</li>
+<li>Embolia pulmonar (cerca de 6% en la serie PEP, JAMA 2021; más alta en series previas)</li>
 <li>Neumotórax espontáneo</li>
 <li>Abandono de medicación o técnica inhalatoria inadecuada</li>
 <li>Aspiración</li>
@@ -915,28 +914,27 @@ tr:hover td{background:var(--surface2);}
 <div class="card card-emerald open">
 <div class="card-header" onclick="toggleCard(this)">
 <span class="card-icon">✦</span>
-<span class="card-title">Clasificación Roma 2023 / GOLD 2026 — Por Presentación Clínica <span class="tag-new">NUEVO 2026</span></span>
+<span class="card-title">Clasificación Roma 2021 / GOLD 2026 — Por Presentación Clínica <span class="tag-new">NUEVO 2026</span></span>
 <span class="card-arrow">▼</span>
 </div>
 <div class="card-body">
 <div class="alert alert-emerald">
-<strong>GOLD 2026 adopta formalmente la Propuesta Roma 2023:</strong> La severidad se clasifica por criterios clínicos al ingreso, no por el tratamiento administrado.
+<strong>GOLD 2026 adopta formalmente la Propuesta Roma 2021:</strong> La severidad se clasifica por criterios clínicos al ingreso, no por el tratamiento administrado.
     </div>
 <div class="table-wrap">
 <table>
 <tr><th>Criterio</th><th><span style="color:var(--green)">LEVE</span></th><th><span style="color:var(--orange)">MODERADA</span></th><th><span style="color:var(--red)">GRAVE</span></th></tr>
-<tr><td><strong>FR (rpm)</strong></td><td>≤ 24</td><td>25–29</td><td class="td-r">≥ 30</td></tr>
-<tr><td><strong>FC (lpm)</strong></td><td>≤ 100</td><td>101–109</td><td class="td-r">≥ 110</td></tr>
-<tr><td><strong>SpO₂ (aire ambiente)</strong></td><td>≥ 94%</td><td>88–93%</td><td class="td-r">&lt; 88%</td></tr>
-<tr><td><strong>pH arterial</strong></td><td>≥ 7.35</td><td>7.30–7.34</td><td class="td-r">&lt; 7.30</td></tr>
-<tr><td><strong>PaCO₂</strong></td><td>Normal o leve ↑</td><td>46–60 mmHg</td><td class="td-r">&gt; 60 mmHg</td></tr>
-<tr><td><strong>Estado mental</strong></td><td>Normal</td><td>Normal</td><td class="td-r">Alterado</td></tr>
-<tr><td><strong>Uso musculatura accesoria</strong></td><td>No</td><td>Moderado</td><td class="td-r">Marcado</td></tr>
-<tr><td><strong>Nivel de atención</strong></td><td>Ambulatorio</td><td>Hospitalización o urgencias</td><td class="td-r">UCI o VNI urgente</td></tr>
+<tr><td><strong>Disnea (escala visual 0–10)</strong></td><td>&lt; 5</td><td>≥ 5</td><td class="td-r">Cualquiera</td></tr>
+<tr><td><strong>FR (rpm)</strong></td><td>&lt; 24</td><td>≥ 24</td><td class="td-r">Cualquiera</td></tr>
+<tr><td><strong>FC (lpm)</strong></td><td>&lt; 95</td><td>≥ 95</td><td class="td-r">Cualquiera</td></tr>
+<tr><td><strong>SpO₂ en reposo, con su O₂ habitual</strong></td><td>≥ 92% y caída ≤ 3%</td><td>&lt; 92% y/o caída &gt; 3% del basal</td><td class="td-r">Cualquiera</td></tr>
+<tr><td><strong>PCR</strong></td><td>&lt; 10 mg/L</td><td>≥ 10 mg/L</td><td class="td-r">Cualquiera</td></tr>
+<tr><td><strong>Gasometría</strong></td><td>No necesaria</td><td>Puede haber hipoxemia o hipercapnia, sin acidosis</td><td class="td-r">PaCO₂ &gt; 45 mmHg y pH &lt; 7.35</td></tr>
+<tr><td><strong>Cómo se decide</strong></td><td>Menos de 3 criterios de la columna moderada</td><td>Al menos 3 de los 5</td><td class="td-r">Basta la acidosis hipercápnica</td></tr>
 </table>
 </div>
 <div class="alert alert-orange">
-<strong>Nota práctica:</strong> Un solo criterio grave puede justificar la admisión a UCI. La presencia de acidosis respiratoria aguda (pH &lt; 7.35 + PaCO₂ ↑) es el desencadenante más importante para iniciar VNI.
+<strong>Nota práctica:</strong> La clasificación de Roma no decide sola el lugar de atención: alteración del estado mental, uso marcado de músculos accesorios, hipoxemia que no corrige o inestabilidad hemodinámica obligan a manejo crítico. La presencia de acidosis respiratoria aguda (pH &lt; 7.35 + PaCO₂ ↑) es el desencadenante más importante para iniciar VNI.
     </div>
 </div>
 </div>
@@ -1022,7 +1020,7 @@ tr:hover td{background:var(--surface2);}
 </table>
 </div>
 <div class="alert alert-cyan" style="background:var(--cyan-bg);border-color:var(--cyan);color:var(--cyan);border-left:4px solid var(--cyan);padding:10px 12px;border-radius:6px;font-size:13px;margin-top:8px;">
-          0–1: mortalidad 1.4% · 2: 4.4% · 3: 9.4% · 4: 19.6% · 5–6: &gt;35%
+          0–1: riesgo bajo (cerca de 1–2%) · 2: intermedio (5–8%) · ≥3: alto (15% o más, creciente con el puntaje)
         </div>
 </div>
 <div>
@@ -1122,7 +1120,7 @@ tr:hover td{background:var(--surface2);}
 </table>
 </div>
 <div class="alert alert-orange">
-<strong>CORTICO-COP Trial (2019):</strong> Guiar corticoides con eosinófilos (&lt; 2% → no corticoide) fue seguro y redujo exposición esteroidal sin incrementar fallo de tratamiento.
+<strong>CORTICO-COP Trial (2019):</strong> Dar el corticoide solo los días con eosinófilos ≥ 300 cél/µL fue no inferior en días de vida fuera del hospital y redujo exposición esteroidal sin incrementar fallo de tratamiento.
     </div>
 <div class="alert alert-red">
 <strong>Efectos adversos relevantes:</strong> Hiperglucemia (monitorear c/6h en DM2), retención hídrica, riesgo de infección, osteoporosis con cursos repetidos. Considerar gastroprotección (IBP) en &gt; 5 días o combinado con AINEs.
@@ -1144,12 +1142,12 @@ tr:hover td{background:var(--surface2);}
 <table>
 <tr><th>Riesgo paciente</th><th>Criterios</th><th>Antibiótico preferido</th><th>Duración</th></tr>
 <tr><td><strong>Sin riesgo Pseudomonas</strong></td><td>FEV1 &gt; 50%, &lt; 4 exacerbaciones/año, no ATB previos</td><td>Amoxicilina-clavulanato 875/125 mg c/8h VO<br/>Azitromicina 500 mg/día<br/>Doxiciclina 100 mg c/12h</td><td class="td-g">5 días</td></tr>
-<tr><td><strong>Riesgo Pseudomonas</strong></td><td>FEV1 &lt; 30%, ≥ 4 exacerbaciones/año, bronquiectasias, hospitalizaciones frecuentes, ATB reciente (últimos 3 meses), corticoides crónicos</td><td>Ciprofloxacino 400 mg IV c/12h → 500 mg VO c/12h<br/>Piperacilina-tazobactam 4.5 g c/6h IV<br/>Ceftazidima 2 g c/8h IV</td><td class="td-r">7 días</td></tr>
+<tr><td><strong>Riesgo Pseudomonas</strong></td><td>FEV1 &lt; 30%, ≥ 4 exacerbaciones/año, bronquiectasias, hospitalizaciones frecuentes, ATB reciente (últimos 3 meses), corticoides crónicos</td><td>Ciprofloxacino 400 mg IV c/8h → 750 mg VO c/12h<br/>Piperacilina-tazobactam 4.5 g c/6h IV<br/>Ceftazidima 2 g c/8h IV</td><td class="td-r">7 días</td></tr>
 <tr><td><strong>Alérgico betalactámico</strong></td><td>Cualquier gravedad</td><td>Azitromicina 500 mg/día o Moxifloxacino 400 mg/día</td><td>5 días</td></tr>
 </table>
 </div>
 <div class="alert alert-emerald">
-<strong>Evidencia PCT:</strong> Iniciar ATB si PCT &gt; 0.1–0.25 ng/mL; suspender si desciende &gt; 80% o &lt; 0.1 ng/mL a las 48–72h. Estrategia validada en PROHOSP trial.
+<strong>Evidencia PCT:</strong> Iniciar ATB si PCT &gt; 0.1–0.25 ng/mL; suspender si desciende &gt; 80% o &lt; 0.1 ng/mL a las 48–72h. Estrategia estudiada en PROHOSP; en UCI, retener el antibiótico por PCT se asoció a peores resultados. Otra opción es la PCR (PACE, NEJM 2019): &lt; 20 mg/L sin antibiótico; 20–40, solo con esputo purulento; &gt; 40, antibiótico.
     </div>
 <div class="alert alert-red">
 <strong>Contraindicaciones antibiótico:</strong> Exacerbación no purulenta, sin datos de infección bacteriana, etiología viral clara, eosinófilos muy elevados (endotipo eosinofílico). El uso rutinario incrementa resistencia antimicrobiana.
@@ -1241,10 +1239,10 @@ tr:hover td{background:var(--surface2);}
 <div class="table-wrap">
 <table>
 <tr><th>Biológico</th><th>Mecanismo</th><th>Perfil paciente</th><th>Estudio clave</th><th>Resultado</th></tr>
-<tr><td><strong>Dupilumab</strong></td><td>Anti-IL-4Rα (bloquea IL-4 e IL-13)</td><td>EPOC + eosinófilos ≥ 300 + bronquitis crónica</td><td>BOREAS + NOTUS</td><td class="td-g">↓ 34% exacerbaciones moderadas-graves vs placebo</td></tr>
-<tr><td><strong>Mepolizumab</strong></td><td>Anti-IL-5</td><td>EPOC + eosinófilos ≥ 150 (con y sin bronquitis crónica)</td><td>METREX + METREO</td><td class="td-g">↓ exacerbaciones; ↑ calidad de vida</td></tr>
+<tr><td><strong>Dupilumab</strong></td><td>Anti-IL-4Rα (bloquea IL-4 e IL-13)</td><td>EPOC + eosinófilos ≥ 300 + bronquitis crónica</td><td>BOREAS + NOTUS</td><td class="td-g">↓ 30% (BOREAS) y ↓ 34% (NOTUS) de exacerbaciones moderadas-graves</td></tr>
+<tr><td><strong>Mepolizumab</strong></td><td>Anti-IL-5</td><td>EPOC con eosinófilos elevados pese a triple terapia (≥ 300 en MATINEE), con o sin bronquitis crónica</td><td>MATINEE (NEJM 2025)</td><td class="td-g">↓ 21% exacerbaciones moderadas-graves</td></tr>
 <tr><td><strong>Benralizumab</strong></td><td>Anti-IL-5Rα</td><td>EPOC eosinofílico</td><td>GALATHEA/TERRANOVA</td><td class="td-r">No demostró ↓ exacerbaciones (negativo)</td></tr>
-<tr><td><strong>Ensifentrina</strong></td><td>Inhibidor dual PDE3/PDE4</td><td>EPOC moderada-grave, BD insuficiente</td><td>ENHANCE-1, -2</td><td class="td-g">↓ 42% exacerbaciones; ↑ FEV1 y calidad de vida</td></tr>
+<tr><td><strong>Ensifentrina</strong></td><td>Inhibidor dual PDE3/PDE4</td><td>EPOC moderada-grave, BD insuficiente</td><td>ENHANCE-1, -2</td><td class="td-g">↓ 36–43% exacerbaciones; ↑ FEV1</td></tr>
 </table>
 </div>
 <div class="alert alert-blue">
@@ -1260,7 +1258,7 @@ tr:hover td{background:var(--surface2);}
 <div class="tab-panel" id="panel-4">
 <div class="section-title">🔄 Protocolo Paso a Paso — Manejo Urgencias/Hospitalización</div>
 <div class="alert alert-blue" style="margin-bottom:18px;">
-  Basado en GOLD 2026 · ATS/ERS 2024 · Propuesta Roma 2023. Flujo codificado por severidad clínica al ingreso.
+  Basado en GOLD 2026 · ATS/ERS 2024 · Propuesta Roma 2021. Flujo codificado por severidad clínica al ingreso.
 </div>
 <ul class="steps">
 <li class="step">
@@ -1360,10 +1358,10 @@ tr:hover td{background:var(--surface2);}
 <div class="step-title" style="color:var(--green);">Alta y Prevención de Recurrencia</div>
 <div class="step-desc">
         Revisar/ajustar terapia de mantenimiento (LABA+LAMA ± ICS según perfil).<br/>
-        Vacunación: influenza, neumococo, COVID-19, VRS (≥ 60 años).<br/>
+        Vacunación: influenza, neumococo, COVID-19, VRS (≥ 75 años, o desde 50 años con EPOC, según ACIP).<br/>
         Educación técnica inhalatoria y plan de acción escrito.<br/>
         Rehabilitación pulmonar: iniciar dentro de 4 semanas post-exacerbación.<br/>
-        Evaluar LTOT si PaO₂ &lt; 55 mmHg en reposo estable.
+        Evaluar oxígeno domiciliario si PaO₂ ≤ 55 mmHg o SaO₂ ≤ 88% en estado estable, o PaO₂ 55–60 con cor pulmonale o policitemia. Reconfirmar a los 60–90 días.
       </div>
 </div>
 </li>
@@ -1528,7 +1526,7 @@ tr:hover td{background:var(--surface2);}
 <td><strong>Definición AECOPD</strong></td>
 <td>Empeoramiento síntomas; basada en tratamiento</td>
 <td>Empeoramiento 14d; énfasis en impacto funcional</td>
-<td class="td-g">Propuesta Roma 2023: clasificación por <em>presentación clínica</em>, no tratamiento</td>
+<td class="td-g">Propuesta Roma 2021: clasificación por <em>presentación clínica</em>, no tratamiento</td>
 </tr>
 <tr>
 <td><strong>Clasificación severidad</strong></td>
@@ -1546,7 +1544,7 @@ tr:hover td{background:var(--surface2);}
 <td><strong>Corticosteroides</strong></td>
 <td>5–7 días; 40 mg prednisolona</td>
 <td>5 días confirmados</td>
-<td class="td-g">5 días. Guiar por eosinófilos (CORTICO-COP). Sin taper.</td>
+<td class="td-g">Hasta 5 días (GOLD 2027). Guiar por eosinófilos (CORTICO-COP). Sin taper.</td>
 </tr>
 <tr>
 <td><strong>Antibióticos</strong></td>
@@ -1603,11 +1601,11 @@ tr:hover td{background:var(--surface2);}
 <table>
 <tr><th>Estudio</th><th>Año</th><th>N</th><th>Pregunta</th><th>Resultado clave</th></tr>
 <tr><td><strong>REDUCE</strong></td><td>2013</td><td>314</td><td>Corticoides 5 vs 14 días</td><td class="td-g">5 días no inferior a 14 días en tasa re-exacerbación a 6 meses</td></tr>
-<tr><td><strong>CORTICO-COP</strong></td><td>2019</td><td>318</td><td>Eosinófilos &lt; 2% → evitar corticoide</td><td class="td-g">Seguro; redujo exposición a corticoides</td></tr>
-<tr><td><strong>BOREAS</strong></td><td>2023</td><td>939</td><td>Dupilumab vs placebo en AECOPD</td><td class="td-g">↓ 34% exacerbaciones; ↑ FEV1 160 mL; ↑ calidad de vida</td></tr>
+<tr><td><strong>CORTICO-COP</strong></td><td>2019</td><td>318</td><td>Corticoide solo si eosinófilos ≥ 300 cél/µL</td><td class="td-g">Seguro; redujo exposición a corticoides</td></tr>
+<tr><td><strong>BOREAS</strong></td><td>2023</td><td>939</td><td>Dupilumab vs placebo en AECOPD</td><td class="td-g">↓ 30% exacerbaciones; FEV1 +160 mL (+77 con placebo); ↑ calidad de vida</td></tr>
 <tr><td><strong>NOTUS</strong></td><td>2024</td><td>935</td><td>Dupilumab confirmación</td><td class="td-g">↓ 34% exacerbaciones; confirma BOREAS</td></tr>
-<tr><td><strong>ENHANCE-1/2</strong></td><td>2023</td><td>2693</td><td>Ensifentrina vs placebo</td><td class="td-g">↓ 42% exacerbaciones; ↑ FEV1 y calidad de vida</td></tr>
-<tr><td><strong>PROHOSP</strong></td><td>2010</td><td>1359</td><td>PCT-guiada vs estándar ATB</td><td class="td-g">↓ ATB sin incrementar mortalidad en AECOPD</td></tr>
+<tr><td><strong>ENHANCE-1/2</strong></td><td>2023</td><td>1553</td><td>Ensifentrina vs placebo</td><td class="td-g">↓ 36–43% exacerbaciones; ↑ FEV1</td></tr>
+<tr><td><strong>PROHOSP</strong></td><td>2009</td><td>1359</td><td>PCT-guiada vs estándar ATB</td><td class="td-g">↓ ATB sin más eventos adversos (infección respiratoria baja; 228 con AECOPD)</td></tr>
 <tr><td><strong>Anthonisen 1987</strong></td><td>1987</td><td>173</td><td>ATB vs placebo en AECOPD</td><td class="td-g">ATB beneficioso en tipos I y II; base de la clasificación clínica</td></tr>
 </table>
 </div>
@@ -1636,10 +1634,10 @@ tr:hover td{background:var(--surface2);}
 <strong>PCR:</strong> 68 mg/L | PCT: 0.32 ng/mL | Na 138, K 3.2, Creatinina 1.1<br/>
 <strong>NT-proBNP:</strong> 210 ng/L | Rx tórax: hiperinflación, sin consolidación
   </div>
-<div class="case-label">Clasificación Roma 2023 / GOLD 2026</div>
+<div class="case-label">Clasificación Roma 2021 / GOLD 2026</div>
 <div class="case-scenario">
-    FR 30 ✓ → moderada-grave | SpO₂ 84% AA → grave | pH 7.31 → moderada-grave | PaCO₂ 64 → moderada<br/>
-<strong>→ EXACERBACIÓN GRAVE (criterio pH + SpO₂)</strong> | Grupo E (1 exacerbación previa moderada, umbral GOLD 2026)
+    FR 30, FC 112, SpO₂ 84% y PCR 68 → cumple criterios de moderada | pH 7.31 con PaCO₂ 64 → acidosis hipercápnica<br/>
+<strong>→ EXACERBACIÓN GRAVE (acidosis hipercápnica)</strong> | Grupo E (1 exacerbación previa moderada, umbral GOLD 2026)
   </div>
 <div class="case-label">Manejo Aplicando GOLD 2026</div>
 <div class="case-scenario">
@@ -1687,7 +1685,7 @@ tr:hover td{background:var(--surface2);}
 <strong>Tratamiento:</strong> Anticoagulación sistémica → HBPM 1 mg/kg c/12h (estabilidad hemodinámica). Oxígeno controlado SpO₂ 88–92%. BD SABA de soporte. No antibiótico (PCT 0.08 + sin purulencia). No VNI (no hipercapnia). Evaluar criterios de trombólisis sistémica (TA 104/68 → borderline).
   </div>
 <div class="alert alert-red">
-<strong>Mensaje clave:</strong> TEP en EPOC es frecuente (5–25% de "AECOPD graves") y tiene un patrón gasométrico opuesto: PaCO₂ bajo (alcalosis respiratoria) en lugar de PaCO₂ elevado. Un EPOC con hipoxemia grave SIN hipercapnia debe alertar sobre diagnósticos alternativos.
+<strong>Mensaje clave:</strong> El TEP se encuentra en cerca del 6% de las hospitalizaciones por exacerbación (PEP, JAMA 2021) y tiene un patrón gasométrico opuesto: PaCO₂ bajo (alcalosis respiratoria) en lugar de PaCO₂ elevado. Un EPOC con hipoxemia grave SIN hipercapnia debe alertar sobre diagnósticos alternativos.
   </div>
 </div>
 <!-- CASO 3 -->
@@ -1710,9 +1708,9 @@ tr:hover td{background:var(--surface2);}
 <strong>PCT:</strong> 0.18 ng/mL | PCR: 44 mg/L | Eosinófilos: 380 cél/µL | Hemograma: Leucos 10,400 (N 72%).<br/>
 <strong>Rx tórax:</strong> Normal, sin consolidación.
   </div>
-<div class="case-label">Clasificación Roma 2023</div>
+<div class="case-label">Clasificación Roma 2021</div>
 <div class="case-scenario">
-    FR ≤ 24 ✓ | FC &lt; 100 ✓ | SpO₂ ≥ 94% ✓ | Sin acidosis ✓ → <strong>EXACERBACIÓN LEVE</strong><br/>
+    FR &lt; 24 ✓ | SpO₂ ≥ 92% ✓ | PCR 44 (un criterio positivo) | menos de 3 criterios → <strong>EXACERBACIÓN LEVE</strong><br/>
     GOLD 2026 Grupo: Sin exacerbaciones previas → Grupo A (FEV1 82%, síntomas leves)
   </div>
 <div class="case-label">Decisión Clínica — Alta con tratamiento ambulatorio</div>
@@ -1797,11 +1795,11 @@ function calcDECAF() {
   var fa    = parseInt(document.getElementById("d-fa").value);
   var score = emrcd + eosi + cons + acid + fa;
   var mort, risk, cls;
-  if (score <= 1)      { mort="~1.4%";  risk="Bajo riesgo"; cls="alert-green"; }
-  else if (score == 2) { mort="~4.4%";  risk="Riesgo moderado"; cls="alert-yellow"; }
-  else if (score == 3) { mort="~9.4%";  risk="Riesgo elevado"; cls="alert-orange"; }
-  else if (score == 4) { mort="~19.6%"; risk="Riesgo muy alto"; cls="alert-red"; }
-  else                 { mort=">35%";   risk="Riesgo crítico"; cls="alert-red"; }
+  if (score <= 1)      { mort="cerca de 1–2%";  risk="Bajo riesgo"; cls="alert-green"; }
+  else if (score == 2) { mort="5–8%";  risk="Riesgo moderado"; cls="alert-yellow"; }
+  else if (score == 3) { mort="15–25%";  risk="Riesgo elevado"; cls="alert-orange"; }
+  else if (score == 4) { mort="30–45%"; risk="Riesgo muy alto"; cls="alert-red"; }
+  else                 { mort="> 45%";   risk="Riesgo crítico"; cls="alert-red"; }
   var r = document.getElementById("decaf-result");
   r.className = "calc-result alert " + cls;
   r.style.display = "block";
@@ -1887,11 +1885,11 @@ function calcFEV1() {
 var QUIZZES = {
 1: [
   {q:"Según GOLD 2026, ¿cuál es la definición actual de exacerbación de EPOC?",
-   opts:["Cualquier visita a urgencias por síntomas respiratorios","Empeoramiento agudo de síntomas respiratorios más allá de la variación normal diaria, que lleva a cambio de medicación","Deterioro espirométrico documentado en más del 10% del FEV1","Necesidad de antibióticos o corticoides sistémicos"],
-   ans:1, fb:"GOLD 2026 (Cap. 4 completamente revisado) adopta la Propuesta Roma 2023: la definición es clínica y no depende del tratamiento administrado ni del sitio de atención. El umbral temporal es ≥ 2 días de empeoramiento sostenido."},
+   opts:["Cualquier visita a urgencias por síntomas respiratorios","Empeoramiento agudo de síntomas respiratorios (disnea y/o tos y esputo) en 14 días o menos","Deterioro espirométrico documentado en más del 10% del FEV1","Necesidad de antibióticos o corticoides sistémicos"],
+   ans:1, fb:"GOLD 2026 (Cap. 4 completamente revisado) adopta la Propuesta Roma 2021: la definición es clínica y no depende del tratamiento administrado ni del sitio de atención. El empeoramiento ocurre en 14 días o menos."},
   {q:"¿Qué cambio introdujo GOLD 2026 en la clasificación de severidad de las exacerbaciones?",
-   opts:["Se eliminó la categoría 'grave'","Se basa ahora en la presentación clínica (FR, FC, SpO₂, pH) al ingreso, no en el tratamiento recibido","Se requiere espirometría para clasificar la gravedad","Se unificaron exacerbaciones leves y moderadas en una sola categoría"],
-   ans:1, fb:"GOLD 2026 adopta formalmente la Propuesta Roma 2023: la severidad se clasifica por criterios objetivos al momento de la presentación (FR, FC, SpO₂, pH, PaCO₂, estado mental), no por el nivel de atención utilizado o tratamiento indicado."},
+   opts:["Se eliminó la categoría 'grave'","Se basa ahora en la presentación clínica (disnea, FR, FC, SpO₂, PCR y gasometría) al ingreso, no en el tratamiento recibido","Se requiere espirometría para clasificar la gravedad","Se unificaron exacerbaciones leves y moderadas en una sola categoría"],
+   ans:1, fb:"GOLD 2026 adopta formalmente la Propuesta Roma 2021: la severidad se clasifica por criterios objetivos al momento de la presentación (disnea, FR, FC, SpO₂, PCR y, si hace falta, gasometría), no por el nivel de atención utilizado o tratamiento indicado."},
   {q:"¿Cuál es el cambio en el umbral del Grupo E en GOLD 2026?",
    opts:["Requiere ≥ 3 exacerbaciones graves para clasificar como Grupo E","Requiere ≥ 2 exacerbaciones moderadas o ≥ 1 grave (sin cambio respecto a GOLD 2025)","El umbral se redujo: ahora basta ≥ 1 exacerbación moderada o ≥ 1 grave","El Grupo E fue eliminado en GOLD 2026"],
    ans:2, fb:"GOLD 2026 redujo el umbral del Grupo E a ≥ 1 exacerbación moderada o ≥ 1 grave en el último año (antes eran ≥ 2 moderadas). Esto se basó en evidencia de estudios observacionales que demuestran que incluso 1 exacerbación incrementa el riesgo de eventos subsecuentes."},
@@ -1914,7 +1912,7 @@ var QUIZZES = {
    opts:["Endotipo bacteriano (esputo purulento, PCT elevada)","Endotipo eosinofílico (eosinófilos ≥ 300, sin purulencia)","Endotipo pauciinflamatorio (sin marcadores específicos)","Endotipo viral (rhinovirus, sin purulencia)"],
    ans:1, fb:"El endotipo eosinofílico (eosinófilos ≥ 300 cél/µL o ≥ 2% en sangre) predice la mejor respuesta a corticoides. En ausencia de esputo purulento y con PCT < 0.1, no están indicados antibióticos. Es también el perfil para biológicos como dupilumab y mepolizumab."},
   {q:"Según GOLD 2026, ¿cuál biológico demostró nivel de evidencia A para reducir exacerbaciones en EPOC, pero resultó negativo en sus ensayos?",
-   opts:["Dupilumab (BOREAS + NOTUS)","Mepolizumab (METREX + METREO)","Benralizumab (GALATHEA + TERRANOVA)","Ensifentrina (ENHANCE-1/2)"],
+   opts:["Dupilumab (BOREAS + NOTUS)","Mepolizumab (MATINEE)","Benralizumab (GALATHEA + TERRANOVA)","Ensifentrina (ENHANCE-1/2)"],
    ans:2, fb:"Benralizumab (anti-IL-5Rα) fue evaluado en los estudios GALATHEA y TERRANOVA y no demostró reducción significativa de exacerbaciones en EPOC, a diferencia de dupilumab y mepolizumab que sí tienen nivel de evidencia A. Ensifentrina es un inhibidor PDE3/4, no un biológico propiamente."}
 ],
 2: [
@@ -1976,7 +1974,7 @@ var QUIZZES = {
    ans:1, fb:"GOLD 2026 establece que el alta incluye obligatoriamente: (1) revisión y optimización de la terapia de mantenimiento (LABA+LAMA ± ICS), (2) verificación de técnica inhalatoria, (3) vacunación (influenza, neumococo), (4) plan de acción escrito, (5) seguimiento ambulatorio < 7 días. El seguimiento precoz reduce la tasa de rehospitalización en 30 días."},
   {q:"Dupilumab está indicado en EPOC según GOLD 2026 para:",
    opts:["Todo paciente con EPOC GOLD 3–4 independientemente de eosinófilos","Pacientes con EPOC + eosinófilos ≥ 300 cél/µL + síntomas de bronquitis crónica, tras optimizar triple terapia inhalatoria","Pacientes con AECOPD aguda grave como tratamiento de rescate","Solo en pacientes con asma + EPOC (síndrome de superposición)"],
-   ans:1, fb:"GOLD 2026 (nivel de evidencia A): dupilumab (anti-IL-4Rα) es para pacientes con EPOC + eosinófilos ≥ 300 cél/µL + bronquitis crónica, como tratamiento de mantenimiento. Los estudios BOREAS y NOTUS demostraron ↓ 34% de exacerbaciones. Se indica tras optimizar la triple terapia inhalatoria, no como primer paso."},
+   ans:1, fb:"GOLD 2026 (nivel de evidencia A): dupilumab (anti-IL-4Rα) es para pacientes con EPOC + eosinófilos ≥ 300 cél/µL + bronquitis crónica, como tratamiento de mantenimiento. Los estudios BOREAS y NOTUS demostraron ↓ 30% y 34% de exacerbaciones. Se indica tras optimizar la triple terapia inhalatoria, no como primer paso."},
   {q:"Paciente AECOPD en VNI, sin mejoría de pH en 2 horas (pH 7.25 → 7.26), FR 36, SpO₂ 85% con FiO₂ 0.50, agitado, no tolera mascarilla. ¿Cuál es el paso siguiente?",
    opts:["Aumentar IPAP a 25 cmH₂O y esperar 2 horas más","Cambiar de BiPAP a CPAP","Intubación orotraqueal y ventilación mecánica invasiva","Suspender VNI y administrar morfina para controlar la disnea"],
    ans:2, fb:"Criterios de fallo de VNI cumplidos: (1) sin mejoría de pH en 2h, (2) FR > 35, (3) hipoxemia grave pese a FiO₂ alta, (4) agitación e intolerancia, (5) SpO₂ no controlada. El paso siguiente es intubación orotraqueal y VMI. La morfina puede usarse en cuidados paliativos, pero no como alternativa en fallo ventilatorio agudo con indicación de intubación."}
@@ -2117,7 +2115,7 @@ document.addEventListener("DOMContentLoaded", function(){
 <script src="../assets/croce.js"></script>
 <section aria-label="Versión de la guía" class="croce-version-box">
 <strong>Versión 1.0 Premium</strong>
-<span>Biblioteca Médica Personal Croce · Junio 2026</span>
+<span>Biblioteca Médica Personal Croce · Actualizada enero 2027</span>
 <span>Guía HTML independiente · diseño unificado · buscador global compatible</span>
 </section></body>
 </html>

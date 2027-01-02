@@ -335,7 +335,7 @@ html{scroll-behavior:smooth}body{background:linear-gradient(180deg,#f8f4ee 0%,#f
 <div class="card-body">
 <p>La estrategia de interpretación ATS/ERS 2022 recomienda las ecuaciones de la Global Lung Initiative, y la declaración oficial ATS 2023 (Bhakta NR et al., AJRCCM 2023) indica usar la versión <strong>GLI Global (Bowerman et al., 2023)</strong>, sin coeficientes por raza, en lugar de NHANES III y de las ecuaciones étnicas de GLI 2012.</p>
 <div class="alert alert-emerald"><strong>Cambio fundamental:</strong> Las ecuaciones GLI Global 2023 son <strong>race-neutral (sin ajuste por raza)</strong>. Solo utilizan <em>edad, talla y sexo</em>. El ajuste por raza/etnia se abandona porque refleja construcción social, no diferencias biológicas intrínsecas, y perpetúa disparidades en salud.</div>
-<p><strong>Rango de edad cubierto:</strong> 3 a 95 años.</p>
+<p><strong>Edad máxima cubierta:</strong> 95 años. Por encima, los valores son extrapolados.</p>
 <p><strong>Implicación práctica:</strong> Pacientes de grupos étnicos que antes tenían valores de referencia menores (ej. población negra) ahora pueden reclasificarse de «normal» a «alterado». Esto aumenta la sensibilidad diagnóstica y reduce el subdiagnóstico histórico en estas poblaciones.</p>
 <div class="alert alert-yellow"><strong>En contexto LATAM / Ecuador:</strong> Las ecuaciones GLI Global 2023 race-neutral son más apropiadas para nuestra población mestiza que las ecuaciones NHANES III (derivadas de población anglosajona). Aun así, algunos equipos locales siguen usando ecuaciones antiguas — siempre verificar qué referencia usa el equipo del laboratorio.</div>
 </div>
@@ -349,9 +349,9 @@ html{scroll-behavior:smooth}body{background:linear-gradient(180deg,#f8f4ee 0%,#f
 <p>Una espirometría solo es interpretable si cumple criterios de <strong>aceptabilidad y reproducibilidad</strong> según ATS/ERS 2019 (estándar técnico vigente para realización de la maniobra).</p>
 <p><strong>Criterios de aceptabilidad por maniobra:</strong></p>
 <ul>
-<li>Inicio explosivo (back-extrapolated volume &lt; 5% FVC o &lt; 150 mL)</li>
+<li>Inicio explosivo (volumen de extrapolación retrógrada &lt; 5% de la FVC o &lt; 100 mL, el que sea mayor)</li>
 <li>Sin artefactos (tos, cierre glótico, esfuerzo variable)</li>
-<li>Espiración ≥ 6 segundos <strong>o</strong> meseta en curva volumen-tiempo</li>
+<li>Final adecuado: meseta (≤ 25 mL en el último segundo), <strong>o</strong> espiración ≥ 15 segundos, <strong>o</strong> FVC dentro de la tolerancia de repetibilidad. El mínimo de 6 segundos se eliminó en 2019</li>
 <li>Fin de maniobra aceptable</li>
 </ul>
 <p><strong>Criterios de reproducibilidad (entre mejores maniobras aceptables):</strong></p>
@@ -364,10 +364,12 @@ html{scroll-behavior:smooth}body{background:linear-gradient(180deg,#f8f4ee 0%,#f
 <div class="table-wrap"><table>
 <tr><th>Grado</th><th>Criterio</th><th>Confiabilidad</th></tr>
 <tr><td class="td-green">A</td><td>≥ 3 maniobras aceptables; reproducibilidad &lt; 150 mL</td><td class="td-green">Alta</td></tr>
-<tr><td class="td-blue">B</td><td>≥ 2 maniobras aceptables; reproducibilidad &lt; 150 mL</td><td class="td-blue">Adecuada</td></tr>
-<tr><td class="td-orange">C</td><td>≥ 2 maniobras aceptables; reproducibilidad 150–200 mL</td><td class="td-orange">Marginal</td></tr>
-<tr><td class="td-orange">D</td><td>Solo 1 maniobra aceptable</td><td class="td-orange">Baja</td></tr>
-<tr><td class="td-red">E/F</td><td>Ninguna maniobra aceptable</td><td class="td-red">No interpretable</td></tr>
+<tr><td class="td-blue">B</td><td>2 maniobras aceptables; reproducibilidad &lt; 150 mL</td><td class="td-blue">Adecuada</td></tr>
+<tr><td class="td-orange">C</td><td>≥ 2 maniobras aceptables; reproducibilidad ≤ 200 mL</td><td class="td-orange">Marginal</td></tr>
+<tr><td class="td-orange">D</td><td>≥ 2 maniobras aceptables; reproducibilidad ≤ 250 mL</td><td class="td-orange">Baja</td></tr>
+<tr><td class="td-red">E</td><td>≥ 2 aceptables con diferencia &gt; 250 mL, o solo 1 aceptable</td><td class="td-red">Muy baja</td></tr>
+<tr><td class="td-red">U</td><td>Ninguna aceptable, pero al menos 1 utilizable</td><td class="td-red">Solo orientativa</td></tr>
+<tr><td class="td-red">F</td><td>Ninguna aceptable ni utilizable</td><td class="td-red">No interpretable</td></tr>
 </table></div>
 </div>
 </div>
@@ -377,14 +379,14 @@ html{scroll-behavior:smooth}body{background:linear-gradient(180deg,#f8f4ee 0%,#f
 <span class="card-arrow">›</span>
 </div>
 <div class="card-body">
-<p><strong>Contraindicaciones absolutas:</strong></p>
+<p><strong>Diferir la prueba</strong> (ATS/ERS 2019 las considera relativas: se sopesa riesgo y beneficio):</p>
 <ul>
 <li>Neumotórax activo o reciente (&lt; 4 semanas)</li>
 <li>Hemoptisis activa de causa desconocida</li>
 <li>IAM agudo o inestabilidad hemodinámica reciente (&lt; 1 semana)</li>
 <li>Disección o aneurisma aórtico conocido</li>
 </ul>
-<p><strong>Contraindicaciones relativas (diferir o precaución):</strong></p>
+<p><strong>Otras situaciones de precaución:</strong></p>
 <ul>
 <li>Cirugía abdominal o torácica reciente (&lt; 4 semanas)</li>
 <li>Cirugía ocular reciente (desprendimiento de retina)</li>
@@ -417,7 +419,7 @@ html{scroll-behavior:smooth}body{background:linear-gradient(180deg,#f8f4ee 0%,#f
 <div class="table-wrap"><table>
 <tr><th>Expresión del resultado</th><th>Método 2005 (obsoleto)</th><th>Método 2022 (actual)</th></tr>
 <tr><td>Límite de normalidad</td><td>% predicho &lt; 80%</td><td class="td-green">z-score &lt; −1.645 (LLN)</td></tr>
-<tr><td>Severidad leve</td><td>70–79% predicho</td><td class="td-green">z ≥ −2.5</td></tr>
+<tr><td>Severidad leve</td><td>≥ 70% predicho</td><td class="td-green">z ≥ −2.5</td></tr>
 <tr><td>Severidad moderada</td><td>50–69% predicho</td><td class="td-green">z entre −2.5 y −4</td></tr>
 <tr><td>Severidad grave</td><td>&lt; 50% predicho</td><td class="td-red">z &lt; −4</td></tr>
 </table></div>
@@ -514,9 +516,9 @@ html{scroll-behavior:smooth}body{background:linear-gradient(180deg,#f8f4ee 0%,#f
 <div class="card-body">
 <p>Antes de interpretar cualquier valor, confirme:</p>
 <ul>
-<li>Grado de calidad: A o B (aceptable); C o D (marginal, interpretar con cautela); E/F (no interpretable)</li>
+<li>Grado de calidad: A o B (aceptable); C o D (marginal, interpretar con cautela); E, U o F (no usar para un diagnóstico definitivo)</li>
 <li>Inicio explosivo de la maniobra</li>
-<li>Duración mínima de espiración ≥ 6 segundos o meseta en curva volumen-tiempo</li>
+<li>Final con meseta en la curva volumen-tiempo, o espiración ≥ 15 segundos</li>
 <li>Reproducibilidad: diferencia FEV₁ y FVC &lt; 150 mL entre las 2 mejores maniobras</li>
 </ul>
 <div class="alert alert-red"><strong>Si la calidad es inaceptable:</strong> Informe los valores solo con advertencia explícita de limitación técnica. No emita diagnóstico espirométrico definitivo con estudios grado E o F.</div>
@@ -535,7 +537,7 @@ html{scroll-behavior:smooth}body{background:linear-gradient(180deg,#f8f4ee 0%,#f
 <tr><td class="td-green">FEV₁/FVC ≥ LLN (z ≥ −1.645)</td><td class="td-green">→ No hay obstrucción — pasar al paso 3</td></tr>
 </table></div>
 <p>Si se usa el criterio fijo (GOLD): <span class="mono">FEV₁/FVC &lt; 0.70</span> post-broncodilatador indica obstrucción.</p>
-<div class="alert alert-orange"><strong>Importante:</strong> Evaluar siempre el cociente post-broncodilatador para diagnóstico definitivo de EPOC (GOLD 2027). La espirometría pre-BD puede mostrar obstrucción que revierte completamente en asmáticos.</div>
+<div class="alert alert-orange"><strong>Importante:</strong> El diagnóstico de EPOC se confirma con el cociente post-broncodilatador. Si el pre-broncodilatador es ≥ 0.70 basta para descartar obstrucción en la mayoría; repetir post-broncodilatador si la sospecha clínica es alta (GOLD 2027). La espirometría pre-BD puede mostrar obstrucción que revierte completamente en asmáticos.</div>
 </div>
 </div>
 <div class="card card-green">
@@ -799,8 +801,8 @@ html{scroll-behavior:smooth}body{background:linear-gradient(180deg,#f8f4ee 0%,#f
 <tr><th>Medicamento</th><th>Tiempo de suspensión</th></tr>
 <tr><td>SABA (salbutamol)</td><td>4–6 horas</td></tr>
 <tr><td>SAMA (ipratropio)</td><td>12 horas</td></tr>
-<tr><td>LABA (salmeterol, formoterol)</td><td>12–24 horas</td></tr>
-<tr><td>LAMA (tiotropio, umeclidinio)</td><td>24–48 horas</td></tr>
+<tr><td>LABA (salmeterol, formoterol)</td><td>24 horas (36 h: indacaterol, olodaterol, vilanterol)</td></tr>
+<tr><td>LAMA (tiotropio, umeclidinio)</td><td>36–48 horas</td></tr>
 <tr><td>Teofilina oral</td><td>24–48 horas</td></tr>
 </table></div>
 <div class="alert alert-orange"><strong>Trampa clínica:</strong> Si el paciente no suspendió sus broncodilatadores, la prueba post-BD puede arrojar una respuesta falsamente negativa (ya está en estado post-BD). Consignar siempre el uso de medicamentos previo a la espirometría.</div>
@@ -982,7 +984,7 @@ html{scroll-behavior:smooth}body{background:linear-gradient(180deg,#f8f4ee 0%,#f
 <div class="step-num">1</div>
 <div class="step-body">
 <div class="step-title">🔍 Verificar calidad técnica del estudio</div>
-<div class="step-text">Confirmar grado A o B (aceptable). Grados C-D: interpretar con advertencia. Grados E-F: no interpretable — solicitar repetición si es posible. Verificar inicio explosivo, duración ≥ 6s y reproducibilidad FEV₁/FVC &lt; 150 mL entre las 2 mejores maniobras.</div>
+<div class="step-text">Confirmar grado A o B (aceptable). Grados C-D: interpretar con advertencia. Grados E, U y F: no usar para diagnóstico definitivo — solicitar repetición si es posible. Verificar inicio explosivo, meseta al final y reproducibilidad FEV₁/FVC &lt; 150 mL entre las 2 mejores maniobras.</div>
 </div>
 </div>
 <div class="step">
@@ -1190,7 +1192,7 @@ html{scroll-behavior:smooth}body{background:linear-gradient(180deg,#f8f4ee 0%,#f
   Módulo educativo interactivo · Espirometría — Aspectos Prácticos para su Interpretación<br/>
 <strong>Dr. Luis E. Croce A.</strong> · Médico Internista · Ecuador<br/>
   Basado en: ATS/ERS Technical Standard 2022 · GOLD 2027 · GLI Global 2023 (race-neutral equations)<br/>
-  Generado con asistencia de Claude (Anthropic) · Junio 2026 · Solo uso educativo
+  Generado con asistencia de Claude (Anthropic) · Actualizada enero 2027 · Solo uso educativo
 </div>
 </div><!-- /content -->
 </div><!-- /main-app -->
@@ -1408,11 +1410,11 @@ var QUIZZES = {
   {q:'¿Qué calidad mínima de maniobra espirométrica (grados ATS/ERS) es necesaria para una interpretación confiable?',
    o:['Grado A únicamente','Grados A o B','Grados A, B o C','Cualquier grado es interpretable'],
    a:1,
-   f:'Los grados A y B garantizan al menos 2-3 maniobras aceptables con reproducibilidad < 150 mL entre las mejores, lo cual asegura confiabilidad. El grado C tiene reproducibilidad de 150-200 mL y puede interpretarse con cautela explícita. Los grados D (solo 1 maniobra aceptable) y E-F (ninguna maniobra aceptable) son de muy baja confiabilidad — los resultados no deben usarse para diagnóstico definitivo.'},
+   f:'Los grados A y B garantizan al menos 2-3 maniobras aceptables con reproducibilidad < 150 mL entre las mejores, lo cual asegura confiabilidad. El grado C (≤ 200 mL) puede interpretarse con cautela explícita. Los grados D (≤ 250 mL), E (> 250 mL o una sola aceptable), U y F son de muy baja confiabilidad — los resultados no deben usarse para diagnóstico definitivo.'},
   {q:'¿Cuál de los siguientes es un criterio de aceptabilidad de la maniobra espiratoria forzada?',
-   o:['FEV₁ > 80% predicho','Espiración forzada ≥ 6 segundos o presencia de meseta en curva volumen-tiempo','Dos maniobras con diferencia < 200 mL en FEV₁','Cociente FEV₁/FVC > 0.70'],
+   o:['FEV₁ > 80% predicho','Meseta al final de la curva volumen-tiempo (≤ 25 mL en el último segundo) o espiración ≥ 15 segundos','Dos maniobras con diferencia < 200 mL en FEV₁','Cociente FEV₁/FVC > 0.70'],
    a:1,
-   f:'La espiración forzada debe durar al menos 6 segundos, o hasta alcanzar una meseta en la curva volumen-tiempo (sin cambio > 25 mL en 1 segundo). Los otros criterios son de reproducibilidad (diferencia < 150 mL entre las 2 mejores maniobras) y de inicio (back-extrapolated volume < 5% FVC). El FEV₁ % predicho y el cociente son resultados, no criterios de calidad.'},
+   f:'ATS/ERS 2019 eliminó el mínimo de 6 segundos. El final es adecuado si hay meseta (≤ 25 mL en el último segundo), si la espiración dura ≥ 15 segundos o si la FVC cae dentro de la tolerancia de repetibilidad. Los otros criterios son de reproducibilidad (diferencia < 150 mL entre las 2 mejores maniobras) y de inicio (volumen de extrapolación < 5% de la FVC o < 100 mL). El FEV₁ % predicho y el cociente son resultados, no criterios de calidad.'},
   {q:'¿Cuál de estos hallazgos en la curva flujo-volumen es característico del patrón obstructivo?',
    o:['Reducción proporcional de la curva manteniendo su forma','Concavidad (excavación) de la rama espiratoria','Aplanamiento de ambas ramas (meseta inspiratoria y espiratoria)','Pico flujo elevado con descenso rápido'],
    a:1,
@@ -1468,7 +1470,7 @@ var QUIZZES = {
   {q:'CASO: Hombre, 58 años, fumador activo 40 paquetes-año, disnea CF II-III de 2 años de evolución. Espirometría: FEV₁/FVC 0.58 post-BD, FEV₁ 42% predicho post-BD, FVC 72% predicho. ¿Cuál es la clasificación correcta según GOLD 2027?',
    o:['GOLD 1 — Leve (FEV₁ ≥ 80%)','GOLD 2 — Moderado (FEV₁ 50-79%)','GOLD 3 — Grave (FEV₁ 30-49%)','NSP — solicitar TLC antes de clasificar'],
    a:2,
-   f:'FEV₁/FVC 0.58 < 0.70 post-BD → obstrucción confirmada (COPD). FEV₁ 42% predicho → entre 30-49% → GOLD 3 (Grave). La FVC también está reducida (72%), posiblemente por atrapamiento aéreo. Con este grado de obstrucción y síntomas CF II-III, el paciente probablemente sea GOLD ABE grupo E (si tiene ≥2 exacerbaciones/año o ≥1 hospitalización). El manejo incluiría triple terapia inhalatoria (LAMA + LABA + ICS) según GOLD 2027.'},
+   f:'FEV₁/FVC 0.58 < 0.70 post-BD → obstrucción confirmada (COPD). FEV₁ 42% predicho → entre 30-49% → GOLD 3 (Grave). La FVC también está reducida (72%), posiblemente por atrapamiento aéreo. Con este grado de obstrucción y síntomas CF II-III, el paciente probablemente sea GOLD ABE grupo E (si tuvo ≥1 exacerbación moderada o grave en el último año). El inicio es LABA + LAMA, y se agrega corticoide inhalado si los eosinófilos son ≥ 300 cél/µL.'},
   {q:'CASO: Mujer, 45 años, asma bronquial conocida, sin broncodilatador 8 horas. Espirometría: FEV₁/FVC 0.68 (LLN 0.72), FEV₁ 2.10 L (78% predicho, predicho: 2.69 L), FVC 3.09 L (91% predicho). Post-BD: FEV₁ 2.45 L. ¿Hay respuesta broncodilatadora significativa según ATS/ERS 2022?',
    o:['Sí: aumentó 16.7% del basal (> 12%) y 131 mL no alcanza los 200 mL — criterio 2005 negativo','Sí: aumentó (2.45-2.10)/2.69 × 100 = 13.0% del predicho — criterio 2022 positivo','No: el aumento es solo 131 mL, insuficiente','No: el cociente post-BD es normal, no aplica evaluar RBD'],
    a:1,
@@ -1489,18 +1491,18 @@ var QUIZZES = {
    o:['Restricción confirmada (FVC baja)','Patrón No Específico con TLC en límite — NSP sin restricción demostrada','Patrón mixto (obstructivo + restrictivo)','Patrón obstructivo leve'],
    a:1,
    f:'NSP con TLC normal: FEV₁/FVC ≥ LLN (sin obstrucción) + FVC < LLN = NSP. TLC 4.90 L está por encima del LLN 4.80 L → NO hay restricción. En un paciente obeso, la FVC puede estar reducida por el efecto mecánico de la obesidad sobre la respiración (reducción de volumen espiratorio de reserva, ERV), sin reducción de TLC. El NSP sin restricción es frecuente en obesidad mórbida. Manejo: optimizar peso; nueva espirometría tras reducción ponderal significativa.'},
-  {q:'CASO: Mujer, 32 años, médica residente, programada para espirometría de control anual. El laboratorio reporta calidad Grado D (solo 1 maniobra aceptable, reproducibilidad FEV₁ = 310 mL). FEV₁/FVC 0.74 (LLN 0.73), FEV₁ 3.10 L (98% predicho). ¿Cuál es la conducta correcta?',
+  {q:'CASO: Mujer, 32 años, médica residente, programada para espirometría de control anual. El laboratorio reporta calidad Grado E (diferencia entre los dos mejores FEV₁ = 310 mL). FEV₁/FVC 0.74 (LLN 0.73), FEV₁ 3.10 L (98% predicho). ¿Cuál es la conducta correcta?',
    o:['Interpretar como normal dado que los valores son normales','Solicitar repetición del estudio — baja calidad técnica invalida la interpretación','Clasificar como patrón obstructivo borderline','Solicitar TLC para confirmar el patrón'],
    a:1,
-   f:'Grado D (solo 1 maniobra aceptable) con reproducibilidad de 310 mL (muy por encima del límite de 150 mL) indica baja confiabilidad. ATS/ERS exige al menos 2 maniobras aceptables para reproducibilidad aceptable. Los valores numéricos «normales» no compensan la mala calidad técnica — una sola maniobra no garantiza que sea el esfuerzo máximo real. La conducta correcta es repetir el estudio en condiciones óptimas. En la práctica, muchos laboratorios de Ecuador no consignan el grado de calidad — siempre solicitarlo.'},
+   f:'Grado E, con una diferencia de 310 mL (muy por encima del límite de 150 mL) indica baja confiabilidad. ATS/ERS exige al menos 2 maniobras aceptables para reproducibilidad aceptable. Los valores numéricos «normales» no compensan la mala calidad técnica — una diferencia así no garantiza que alguna refleje el esfuerzo máximo real. La conducta correcta es repetir el estudio en condiciones óptimas. En la práctica, muchos laboratorios de Ecuador no consignan el grado de calidad — siempre solicitarlo.'},
   {q:'CASO: Hombre, 48 años, ex-fumador (15 paquetes-año, dejó hace 8 años). TC tórax: enfisema leve centrolobulillar. Espirometría post-BD: FEV₁/FVC 0.73 (fijo), LLN calculado por GLI Global 2023: 0.70. FEV₁ 88% predicho. GOLD diagnosticaría COPD GOLD 1. ¿Cuál es la posición de ATS/ERS 2022?',
    o:['Confirma EPOC GOLD 1 — el umbral fijo es más sensible','La espirometría es normal según LLN (cociente ≥ LLN 0.70) — no hay obstrucción','NSP — FVC debe evaluarse','Patrón mixto — requiere TLC'],
    a:1,
    f:'Según ATS/ERS 2022 con LLN, el cociente 0.73 ≥ LLN 0.70 → espirometría NORMAL (sin obstrucción). GOLD con umbral fijo 0.70 clasificaría COPD GOLD 1. Esta discordancia es real: en pacientes de mediana edad con exposición moderada al tabaco, el umbral fijo puede sobrediagnosticar EPOC. El concepto de «Pre-COPD» (GOLD 2027) es más apropiado aquí: lesiones estructurales presentes (enfisema en TC) sin criterio espirométrico formal de COPD. Seguimiento activo y cese definitivo del tabaco son prioritarios.'},
   {q:'CASO: Paciente programado para espirometría. Toma salmeterol/fluticasona 50/500 mcg cada 12 horas y tiotropio 18 mcg/día. ¿Cuánto tiempo antes de la prueba debe suspender el tiotropio?',
-   o:['No es necesario suspenderlo','4-6 horas (igual que salbutamol)','24-48 horas','12 horas (igual que LABA)'],
+   o:['No es necesario suspenderlo','4-6 horas (igual que salbutamol)','36-48 horas','24 horas (igual que LABA)'],
    a:2,
-   f:'El tiotropio es un LAMA (anticolinérgico de larga duración) con vida media de ~35 horas y efecto broncodilatador que persiste >24 horas. El estándar ATS/ERS recomienda suspender LAMA (tiotropio, umeclidinio, glicopirronio) 24-48 horas antes de la espirometría con prueba BD. Si no se suspende, la espirometría post-BD no evaluará respuesta adicional (ya el paciente está en efecto máximo del LAMA). El salmeterol (LABA) debe suspenderse 12-24 horas antes. Si los medicamentos no se pueden suspender, consignarlo explícitamente en el informe.'},
+   f:'El tiotropio es un LAMA (anticolinérgico de larga duración) con vida media de ~35 horas y efecto broncodilatador que persiste >24 horas. El estándar ATS/ERS recomienda suspender LAMA (tiotropio, umeclidinio, glicopirronio) 36-48 horas antes de la espirometría con prueba BD. Si no se suspende, la espirometría post-BD no evaluará respuesta adicional (ya el paciente está en efecto máximo del LAMA). El salmeterol (LABA) debe suspenderse 24 horas antes. Si los medicamentos no se pueden suspender, consignarlo explícitamente en el informe.'},
   {q:'CASO: Informe espirométrico de paciente con disnea. Dice: «Patrón restrictivo moderado — FVC 68% predicho con cociente FEV₁/FVC 0.82, sin TLC disponible». ¿Qué error contiene este informe?',
    o:['El cociente debería ser menor para hablar de restricción','El diagnóstico de restricción sin TLC es incorrecto según ATS/ERS 2022 — debe decir NSP','Debería solicitar espirometría post-BD antes de clasificar','El FVC de 68% es normal y no justifica ningún patrón'],
    a:1,
@@ -1632,7 +1634,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <script src="../assets/croce.js"></script>
 <section aria-label="Versión de la guía" class="croce-version-box">
 <strong>Versión 1.0 Premium</strong>
-<span>Biblioteca Médica Personal Croce · Junio 2026</span>
+<span>Biblioteca Médica Personal Croce · Actualizada enero 2027</span>
 <span>Guía HTML independiente · diseño unificado · buscador global compatible</span>
 </section></body>
 </html>
