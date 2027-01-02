@@ -200,30 +200,46 @@ b.hl{color:var(--text)}
 </div>
 </div>
 <div class="card card-purple" id="dx-comp-img">
-<div class="card-head" onclick="toggleCard('dx-comp-img')">🖼️ Comparación visual CAD vs. EHH <span class="chevron">▼</span></div>
+<div class="card-head" onclick="toggleCard('dx-comp-img')">🔎 Comparación CAD y EHH <span class="chevron">▼</span></div>
 <div class="card-body" style="padding:0">
-<div class="diagram-wrap">
-<img alt="Comparación entre Cetoacidosis Diabética y Estado Hiperosmolar Hiperglucémico" onclick="window.open(this.src,'_blank')" src="img/cad_ehh/diag_comparacion.png"/>
-<div class="diagram-caption">Toca la imagen para ampliarla en una pestaña nueva.</div>
-</div>
+<table>
+<tr><th>Aspecto</th><th>CAD</th><th>EHH</th></tr>
+<tr><td><b>Insulina</b></td><td>Déficit absoluto o casi absoluto</td><td>Déficit relativo; frena la cetogénesis</td></tr>
+<tr><td><b>Alteración dominante</b></td><td>Cetosis y acidosis metabólica</td><td>Hiperosmolalidad y deshidratación extrema</td></tr>
+<tr><td><b>Inicio</b></td><td>Horas a pocos días</td><td>Días a semanas</td></tr>
+<tr><td><b>Paciente habitual</b></td><td>Adulto joven con DM1; también DM2</td><td>Adulto mayor con DM2</td></tr>
+<tr><td><b>Clínica</b></td><td>Náuseas, vómitos, dolor abdominal, respiración de Kussmaul</td><td>Deterioro neurológico, signos focales, deshidratación marcada</td></tr>
+<tr><td><b>Glucosa</b></td><td>≥200 mg/dL o DM conocida</td><td>≥600 mg/dL</td></tr>
+<tr><td><b>Osmolalidad</b></td><td>Variable</td><td>Efectiva &gt;300 o total &gt;320 mOsm/kg</td></tr>
+</table>
+<div class="alert alert-amber">Más de un tercio de las crisis son mixtas: si hay β-OHB ≥3, pH &lt;7.30 o HCO₃ &lt;18, tratar como CAD.</div>
 </div>
 </div>
 <div class="card card-red" id="dx-cad-img">
 <div class="card-head" onclick="toggleCard('dx-cad-img')">🔴 Fisiopatología — Cetoacidosis Diabética (CAD) <span class="chevron">▼</span></div>
 <div class="card-body" style="padding:0">
-<div class="diagram-wrap">
-<img alt="Fisiopatología de la Cetoacidosis Diabética" onclick="window.open(this.src,'_blank')" src="img/cad_ehh/diag_cad.png"/>
-<div class="diagram-caption">Toca la imagen para ampliarla en una pestaña nueva.</div>
+<div class="flow-box box-red"><div class="flow-label">Falta de insulina + hormonas contrarreguladoras</div>Glucagón, catecolaminas, cortisol y hormona del crecimiento</div>
+<div class="flow-arrow">↓</div>
+<div class="branch">
+<div class="flow-box box-amber"><div class="flow-label">Hiperglucemia</div>Más producción hepática y menos captación de glucosa → diuresis osmótica → pérdida de agua, Na⁺ y K⁺ → hipovolemia</div>
+<div class="flow-box box-red"><div class="flow-label">Cetogénesis</div>Lipólisis → ácidos grasos libres → β-hidroxibutirato y acetoacetato en el hígado → acidosis metabólica</div>
 </div>
+<div class="flow-arrow">↓</div>
+<div class="flow-box box-blue"><div class="flow-label">Consecuencias</div>Kussmaul, K⁺ corporal bajo con K⁺ sérico normal o alto, caída del filtrado glomerular que agrava la hiperglucemia</div>
+<div class="flow-arrow">↓</div>
+<div class="flow-box box-green"><div class="flow-label">Diagnóstico: los 3 criterios</div>Glucosa ≥200 mg/dL o DM conocida · β-OHB ≥3.0 mmol/L u orina ≥2+ · pH &lt;7.30 y/o HCO₃ &lt;18</div>
 </div>
 </div>
 <div class="card card-blue" id="dx-ehh-img">
 <div class="card-head" onclick="toggleCard('dx-ehh-img')">🔵 Fisiopatología — Estado Hiperosmolar Hiperglucémico (EHH) <span class="chevron">▼</span></div>
 <div class="card-body" style="padding:0">
-<div class="diagram-wrap">
-<img alt="Fisiopatología del Estado Hiperosmolar Hiperglucémico" onclick="window.open(this.src,'_blank')" src="img/cad_ehh/diag_ehh.png"/>
-<div class="diagram-caption">Toca la imagen para ampliarla en una pestaña nueva.</div>
-</div>
+<div class="flow-box box-blue"><div class="flow-label">Déficit relativo de insulina</div>Alcanza para frenar la lipólisis y la cetogénesis, no para controlar la glucemia</div>
+<div class="flow-arrow">↓</div>
+<div class="flow-box box-amber"><div class="flow-label">Hiperglucemia extrema</div>Diuresis osmótica prolongada, con poca sed o poco acceso al agua</div>
+<div class="flow-arrow">↓</div>
+<div class="flow-box box-red"><div class="flow-label">Deshidratación e hiperosmolalidad</div>El agua sale de la célula → deshidratación neuronal → confusión, somnolencia, convulsiones, coma</div>
+<div class="flow-arrow">↓</div>
+<div class="flow-box box-green"><div class="flow-label">Diagnóstico: los 4 criterios</div>Glucosa ≥600 mg/dL · osmolalidad efectiva &gt;300 o total &gt;320 · β-OHB &lt;3.0 mmol/L u orina &lt;2+ · pH ≥7.30 y HCO₃ ≥15</div>
 </div>
 </div>
 <div class="card card-red" id="cad-sev">
@@ -237,7 +253,7 @@ b.hl{color:var(--text)}
 <tr><td>Conciencia</td><td>Normal</td><td>Normal o somnoliento</td><td>Estupor / Coma</td></tr>
 <tr><td>Lugar de manejo</td><td>Sala / observación</td><td>Cuidados intermedios</td><td>UCI</td></tr>
 </table>
-<div class="alert alert-amber">El consenso 2024 retiró el anion gap como criterio diagnóstico y de gravedad: se prefiere medir β-hidroxibutirato (capilar o sérico). Si no hay β-OHB, el AG corregido [AG + 2.5 × (4 – albúmina g/dL)] sigue siendo útil como apoyo. Cetoacidosis euglucémica: buscarla en usuarios de iSGLT2, embarazo, ayuno o alcohol aunque la glucemia sea &lt;200 mg/dL. EHH en UCI siempre.</div>
+<div class="alert alert-amber">El consenso 2024 retiró el anion gap como criterio diagnóstico y de gravedad: se prefiere medir β-hidroxibutirato (capilar o sérico). Si no hay β-OHB, el AG corregido [AG + 2.5 × (4 – albúmina g/dL)] sigue siendo útil como apoyo. Cetoacidosis euglucémica: buscarla en usuarios de iSGLT2, embarazo, ayuno o alcohol aunque la glucemia sea &lt;200 mg/dL; iniciar dextrosa 5–10% junto con el cristaloide desde el comienzo y suspender el iSGLT2. Tras la resolución no se recomienda reiniciarlo de rutina en DM2, y en DM1 no se usa. EHH en UCI siempre.</div>
 </div>
 </div>
 <div class="card card-blue" id="exams">
@@ -248,10 +264,10 @@ b.hl{color:var(--text)}
 <div style="font-size:11px;font-weight:600;color:var(--text2);margin-bottom:6px;text-transform:uppercase;letter-spacing:.5px">Laboratorio</div>
 <ul class="list">
 <li><b class="hl">Glucemia</b> capilar y venosa</li>
-<li><b class="hl">Gases arteriales</b> (pH, pCO₂, HCO₃)</li>
+<li><b class="hl">Gases venosos</b> (pH, HCO₃); arteriales solo si hay falla respiratoria o shock</li>
 <li><b class="hl">Electrolitos:</b> Na, K, Cl, Mg, P</li>
 <li><b class="hl">BUN / Creatinina</b></li>
-<li><b class="hl">Cetonas</b> en orina y/o sangre</li>
+<li><b class="hl">β-hidroxibutirato</b> en sangre; cetonas en orina si no hay</li>
 <li><b class="hl">Hemograma completo</b></li>
 <li><b class="hl">Osmolaridad sérica</b></li>
 <li><b class="hl">HbA1c</b> (si disponible)</li>
@@ -278,12 +294,12 @@ b.hl{color:var(--text)}
 <div class="card-body">
 <table>
 <tr><th>Causa</th><th>Claves clínicas</th></tr>
-<tr><td><b>Infección</b> (40%)</td><td>Fiebre, leucocitosis, foco evidente (neumonía, ITU, pie diabético)</td></tr>
+<tr><td><b>Infección</b> (14–58 % en CAD, 30–60 % en EHH)</td><td>Fiebre, leucocitosis, foco evidente (neumonía, ITU, pie diabético)</td></tr>
 <tr><td><b>Insulina insuficiente</b></td><td>Omisión de dosis, falla del dispositivo, errores en ajuste</td></tr>
 <tr><td><b>Inaugural</b> (DM1 nueva)</td><td>Joven, poliuria-polidipsia semanas antes, sin diagnóstico previo</td></tr>
 <tr><td><b>Infarto</b> (IAM / ACV)</td><td>ECG, troponinas, déficit neurológico focal</td></tr>
 <tr><td><b>Ingesta de alcohol / drogas</b></td><td>Antecedente social, toxicología</td></tr>
-<tr><td><b>Iatrogénico</b></td><td>Corticoides, SGLT2 inhibidores, antipsicóticos atípicos</td></tr>
+<tr><td><b>Iatrogénico</b></td><td>Corticoides, iSGLT2 (suspender al ingreso), antipsicóticos atípicos</td></tr>
 </table>
 </div>
 </div>
@@ -297,7 +313,7 @@ b.hl{color:var(--text)}
 </div></div>
 <div class="step"><div class="step-num">2</div><div class="step-body">
 <div class="step-title">Hidratación IV inmediata</div>
-<div class="step-detail">Cristaloide isotónico, de preferencia <b>balanceado (Ringer lactato o Plasma-Lyte)</b>; SSN 0.9% si no hay. <b>500–1000 mL/h durante las primeras 2–4 h</b> si no hay compromiso cardíaco o renal; en ancianos, IC o ERC usar bolos de 250 mL y reevaluar. Luego ajustar según hemodinamia, balance y Na corregido. Shock: reanimar como cualquier choque.</div>
+<div class="step-detail">Cristaloide isotónico, de preferencia <b>balanceado (Ringer lactato o Plasma-Lyte)</b>; SSN 0.9% si no hay. <b>500–1000 mL/h durante las primeras 2–4 h</b> si no hay compromiso cardíaco o renal; en ancianos, IC o ERC usar bolos de 250 mL y reevaluar. Luego ajustar según hemodinamia, balance y Na. Corregir el déficit en 24–48 h. Shock: reanimar como cualquier choque.</div>
 </div></div>
 <div class="step"><div class="step-num">3</div><div class="step-body">
 <div class="step-title">Evaluar K⁺ antes de insulina</div>
@@ -305,11 +321,11 @@ b.hl{color:var(--text)}
 </div></div>
 <div class="step"><div class="step-num">4</div><div class="step-body">
 <div class="step-title">Insulina regular EV en infusión</div>
-<div class="step-detail"><b>CAD moderada-grave:</b> 0.1 U/kg/h sin bolo. <b>CAD leve o moderada no complicada:</b> análogo rápido SC c/1–2 h es válido. <b>EHH:</b> 0.05 U/kg/h (si hay cetosis mixta, tratar como CAD). Con glucemia &lt;250 mg/dL añadir dextrosa al 5–10% sin suspender la insulina.</div>
+<div class="step-detail"><b>CAD moderada-grave:</b> 0.1 U/kg/h sin bolo. <b>CAD leve o moderada no complicada:</b> análogo rápido SC c/1–2 h es válido. <b>EHH:</b> 0.05 U/kg/h; 0.1 U/kg/h si es mixto (β-OHB ≥3, pH &lt;7.30 o HCO₃ &lt;18). Si ya usaba insulina basal, mantenerla. Con glucemia &lt;250 mg/dL añadir dextrosa al 5–10% y bajar la infusión a 0.05 U/kg/h, sin suspenderla.</div>
 </div></div>
 <div class="step"><div class="step-num">5</div><div class="step-body">
 <div class="step-title">Monitoreo frecuente</div>
-<div class="step-detail">Glucemia capilar c/1h. K⁺ a las 2 h de iniciar insulina y luego c/4h. β-OHB, pH venoso, electrolitos, fósforo y creatinina c/4h hasta resolución. Balance hídrico horario. Vigilar signos de edema cerebral: cefalea, deterioro neurológico, bradicardia.</div>
+<div class="step-detail">Glucemia capilar c/1h. K⁺ a las 2 h de iniciar insulina y luego c/4h. En EHH, osmolalidad c/4h. β-OHB, pH venoso, electrolitos, fósforo y creatinina c/4h hasta resolución. Balance hídrico horario. Vigilar signos de edema cerebral: cefalea, deterioro neurológico, bradicardia.</div>
 </div></div>
 <div class="step"><div class="step-num">6</div><div class="step-body">
 <div class="step-title">Criterios de resolución — Transición a SC</div>
@@ -318,7 +334,7 @@ b.hl{color:var(--text)}
 <div class="card card-green" id="flujo">
 <div class="card-head" onclick="toggleCard('flujo')">📊 Flujo de decisión rápida <span class="chevron">▼</span></div>
 <div class="card-body">
-<div class="flow-box box-red"><div class="flow-label">🚨 Paciente hiperglucémico en urgencias</div>Glucemia &gt;250, síntomas de descompensación, ± alteración de conciencia</div>
+<div class="flow-box box-red"><div class="flow-label">🚨 Paciente hiperglucémico en urgencias</div>Glucemia ≥200 o DM conocida con síntomas de descompensación, ± alteración de conciencia</div>
 <div class="flow-arrow">↓</div>
 <div class="flow-box box-amber"><div class="flow-label">📋 Clasificar: ¿CAD o EHH?</div>pH, HCO₃, cetonas, osmolaridad, glucemia, estado neurológico</div>
 <div class="flow-arrow">↓</div>
@@ -413,10 +429,10 @@ b.hl{color:var(--text)}
 <table>
 <tr><th>Fase</th><th>Fluido</th><th>Velocidad</th><th>Condición</th></tr>
 <tr><td>0–2/4h (expansión)</td><td>Ringer lactato / Plasma-Lyte (o SSN 0.9%)</td><td><b>500–1000 mL/h</b></td><td>Sin IC ni ERC. En ancianos/IC/ERC: bolos de 250 mL</td></tr>
-<tr><td>Después</td><td>Balanceado o SSN 0.45%</td><td>250–500 mL/h</td><td>Según hemodinamia, balance y Na corregido</td></tr>
+<tr><td>Después</td><td>Seguir con isotónico (balanceado o SSN 0.9%)</td><td>250–500 mL/h</td><td>Según hemodinamia, balance y Na; corregir el déficit en 24–48 h</td></tr>
 <tr><td>Glucemia &lt;250</td><td>Dextrosa 5–10% junto al cristaloide</td><td>150–250 mL/h</td><td>Mantener glucemia alrededor de 200 mg/dL hasta resolución de la cetonemia</td></tr>
 </table>
-<div class="alert alert-amber" style="margin-top:10px"><b>Na corr. 135–145:</b> SSN 0.9% · <b>Na corr. &gt;145:</b> SSN 0.45% · <b>Shock:</b> SSN 0.9% rápido o coloides</div>
+<div class="alert alert-amber" style="margin-top:10px"><b>SSN 0.45%:</b> no se elige por el Na corregido. El ascenso inicial del Na al bajar la glucosa es esperable; reservarla para cuando la osmolalidad no baja pese a buen balance hídrico e insulina. <b>Shock:</b> cristaloide isotónico rápido.</div>
 </div>
 </div>
 <div class="card card-blue" id="fl-ehh">
@@ -425,13 +441,13 @@ b.hl{color:var(--text)}
 <table>
 <tr><th>Fase</th><th>Fluido</th><th>Velocidad</th></tr>
 <tr><td>0–2/4h</td><td>Cristaloide isotónico (balanceado o SSN 0.9%)</td><td><b>500–1000 mL/h</b> (bolos de 250 mL si IC/ERC)</td></tr>
-<tr><td>Después</td><td>SSN 0.45% si Na corregido alto</td><td>Según balance y Na</td></tr>
-<tr><td>Glucemia &lt;250–300</td><td>Dextrosa 5% + SSN 0.45%</td><td>Mantener hasta resolución clínica</td></tr>
+<tr><td>Después</td><td>Seguir con isotónico. SSN 0.45% solo si la osmolalidad no baja pese a balance positivo e insulina adecuada</td><td>Según balance, Na y osmolalidad c/4h</td></tr>
+<tr><td>Glucemia &lt;250</td><td>Dextrosa 5–10% junto al cristaloide isotónico</td><td>Mantener hasta resolución clínica</td></tr>
 </table>
 <div class="alert alert-red" style="margin-top:10px"><b>⚠️ EHH: déficit hídrico total 8–15 litros.</b> Metas: glucemia que baje no más de 90–120 mg/dL/h, osmolalidad 3–8 mOsm/kg/h y Na no más de 10 mEq/L en 24 h. Los fluidos solos pueden bajar la glucemia 100–200 mg/dL.</div>
 </div>
 </div>
-<div class="alert alert-green"><b>Metas glucémicas durante tratamiento:</b> CAD → alrededor de 200 mg/dL (150–250) hasta resolución de la cetonemia · EHH → 250–300 mg/dL hasta recuperación neurológica y osmolalidad &lt;300</div>
+<div class="alert alert-green"><b>Metas glucémicas durante tratamiento:</b> CAD → alrededor de 200 mg/dL (150–200) hasta resolución de la cetonemia · EHH → 200–250 mg/dL hasta recuperación neurológica y osmolalidad &lt;300</div>
 </div>
 <!-- INSULINA -->
 <div class="section" id="tab-insulina">
@@ -441,7 +457,7 @@ b.hl{color:var(--text)}
 <div class="card-body">
 <div class="step"><div class="step-num">1</div><div class="step-body">
 <div class="step-title">Inicio: insulina regular IV en infusión</div>
-<div class="step-detail"><b>0.1 U/kg/h</b> sin bolo en CAD grave (o protocolo de tasa variable a cargo de enfermería). En CAD leve y moderada no complicada, el consenso 2024 recomienda análogo rápido SC (lispro/aspart) cada 1–2 h en sala con supervisión estrecha.</div>
+<div class="step-detail"><b>0.1 U/kg/h</b> en CAD grave, sin bolo de rutina (0.1 U/kg IV o IM solo si se prevé demora en el acceso venoso) (o protocolo de tasa variable a cargo de enfermería). En CAD leve y moderada no complicada, el consenso 2024 recomienda análogo rápido SC (lispro/aspart) cada 1–2 h en sala con supervisión estrecha.</div>
 </div></div>
 <div class="step"><div class="step-num">2</div><div class="step-body">
 <div class="step-title">Ajuste según respuesta glucémica</div>
@@ -449,24 +465,24 @@ b.hl{color:var(--text)}
 </div></div>
 <div class="step"><div class="step-num">3</div><div class="step-body">
 <div class="step-title">Glucemia &lt;250 mg/dL</div>
-<div class="step-detail">Agregar dextrosa 5–10%. <b>No suspender insulina IV.</b> Reducir a 0.05 U/kg/h si hace falta. Mantener glucemia alrededor de 200 mg/dL hasta β-OHB &lt;0.6 mmol/L.</div>
+<div class="step-detail">Agregar dextrosa 5–10%. <b>No suspender la insulina IV:</b> reducir a 0.05 U/kg/h y ajustar. Mantener glucemia alrededor de 200 mg/dL hasta β-OHB &lt;0.6 mmol/L.</div>
 </div></div>
 <div class="step"><div class="step-num">4</div><div class="step-body">
 <div class="step-title">Transición a insulina subcutánea</div>
-<div class="step-detail">Criterios: β-OHB &lt;0.6 mmol/L y pH ≥7.30 o HCO₃ ≥18, tolera VO. Esquema basal-bolo (0.3–0.6 U/kg/día o según dosis previa). Basal SC <b>1–2 horas ANTES</b> de suspender infusión IV.</div>
+<div class="step-detail">Criterios: β-OHB &lt;0.6 mmol/L y pH ≥7.30 o HCO₃ ≥18, tolera VO. Esquema basal-bolo: 0.5–0.6 U/kg/día si no usaba insulina, 0.3 U/kg/día si hay fragilidad o falla renal, o la dosis previa ajustada. La basal (0.15–0.3 U/kg) también puede darse desde el inicio de la infusión. Basal SC <b>1–2 horas ANTES</b> de suspender infusión IV.</div>
 </div></div>
 </div>
 </div>
 <div class="card card-blue" id="ins-ehh">
 <div class="card-head" onclick="toggleCard('ins-ehh')">💉 Insulina en EHH <span class="chevron">▼</span></div>
 <div class="card-body">
-<div class="alert alert-blue">En EHH la hidratación sola baja glucemia 100–200 mg/dL. Iniciar insulina tras la reposición hídrica inicial y con K⁺ ≥3.5. Si hay cetonemia significativa (β-OHB ≥3) se trata como CAD.</div>
+<div class="alert alert-blue">En EHH la hidratación sola baja glucemia 100–200 mg/dL. Iniciar insulina tras la reposición hídrica inicial y con K⁺ ≥3.5. Si hay β-OHB ≥3, pH &lt;7.30 o HCO₃ &lt;18, es un cuadro mixto y se trata como CAD.</div>
 <table>
 <tr><th>Parámetro</th><th>Indicación</th></tr>
 <tr><td>Dosis inicial</td><td>0.05 U/kg/h sin bolo (0.1 U/kg/h si cuadro mixto CAD-EHH)</td></tr>
 <tr><td>Meta descenso</td><td>No más de 90–120 mg/dL/hora</td></tr>
-<tr><td>Cambio a DAD 5%</td><td>Al llegar glucemia &lt;300 mg/dL</td></tr>
-<tr><td>Meta mantenimiento</td><td>250–300 mg/dL hasta osmolaridad normal</td></tr>
+<tr><td>Agregar dextrosa 5–10%</td><td>Al llegar glucemia &lt;250 mg/dL</td></tr>
+<tr><td>Meta mantenimiento</td><td>200–250 mg/dL hasta la resolución</td></tr>
 <tr><td>Criterio resolución</td><td>Osmolalidad &lt;300, glucemia &lt;250, diuresis ≥0.5 mL/kg/h, mejoría cognitiva</td></tr>
 </table>
 </div>
@@ -480,7 +496,6 @@ b.hl{color:var(--text)}
 <select id="ins-modo" onchange="calcIns()">
 <option value="0.1">0.1 U/kg/h — estándar CAD grave</option>
 <option value="0.05">0.05 U/kg/h — EHH inicial / mantenimiento CAD</option>
-<option value="0.14">0.14 U/kg/h — alternativa alta dosis</option>
 </select>
 </div>
 </div>
@@ -503,7 +518,7 @@ b.hl{color:var(--text)}
 <table>
 <tr><th>K⁺ sérico</th><th>Acción clínica</th><th>Dosis KCl IV</th></tr>
 <tr><td><span class="tag tag-red">&lt;3.5 mEq/L</span></td><td>⛔ NO insulina · Reponer KCl urgente · Monitoreo ECG</td><td>10 mEq/h (hasta 20 con monitoreo ECG) hasta K⁺ &gt;3.5</td></tr>
-<tr><td><span class="tag tag-amber">3.5–5.0 mEq/L</span></td><td>✅ Iniciar insulina + KCl en suero (caerá con insulina)</td><td>20–30 mEq/L de suero</td></tr>
+<tr><td><span class="tag tag-amber">3.5–5.0 mEq/L</span></td><td>✅ Iniciar insulina + KCl en suero (caerá con insulina)</td><td>10–20 mEq por litro de suero; 20–30 si hace falta para mantener K⁺ 4–5</td></tr>
 <tr><td><span class="tag tag-green">&gt;5.0 mEq/L</span></td><td>✅ Iniciar insulina · NO agregar K⁺ · Repetir en 2h</td><td>0 — esperar</td></tr>
 </table>
 <div class="alert alert-red" style="margin-top:10px">Meta: mantener K⁺ <b>4.0–5.0 mEq/L</b> durante toda la infusión de insulina. Medir al ingreso, a las 2 h de iniciar insulina y luego c/4h hasta resolución.</div>
@@ -516,7 +531,7 @@ b.hl{color:var(--text)}
 <li><b class="hl">Pseudo-hiperkalemia al ingreso:</b> La acidosis desplaza K⁺ intracelular al extracelular. El K⁺ sérico "normal" o alto puede ocultar un déficit total corporal de 3–5 mEq/kg.</li>
 <li><b class="hl">Caída dramática con insulina:</b> Activa Na⁺/K⁺-ATPasa → K⁺ entra a la célula en minutos. Puede caer 1–2 mEq/L rápidamente.</li>
 <li><b class="hl">Caída adicional con hidratación:</b> Dilución + corrección de acidosis → más entrada intracelular de K⁺.</li>
-<li><b class="hl">Riesgo de fibrilación ventricular:</b> K⁺ &lt;3.0 mEq/L con insulina activa = emergencia arrítmica. Por eso monitoreo cada 2h.</li>
+<li><b class="hl">Riesgo de fibrilación ventricular:</b> K⁺ &lt;3.0 mEq/L con insulina activa = emergencia arrítmica. Por eso se mide a las 2 h de iniciar la insulina y luego c/4h.</li>
 </ul>
 </div>
 </div>
@@ -527,7 +542,7 @@ b.hl{color:var(--text)}
 <tr><th>K⁺ (mEq/L)</th><th>Hallazgo en ECG</th><th>Acción</th></tr>
 <tr><td>&lt;2.5</td><td>T aplanada, onda U prominente, QT prolongado</td><td>KCl IV urgente + telemetría</td></tr>
 <tr><td>2.5–3.5</td><td>Onda T aplanada o invertida</td><td>Reposición IV continua</td></tr>
-<tr><td>3.5–5.0</td><td>Normal</td><td>Mantener y monitorear c/2h</td></tr>
+<tr><td>3.5–5.0</td><td>Normal</td><td>Mantener y medir a las 2 h y luego c/4h</td></tr>
 <tr><td>5.5–6.5</td><td>Onda T picuda y simétrica</td><td>No KCl, tratar causa subyacente</td></tr>
 <tr><td>&gt;6.5</td><td>PR prolongado, QRS ancho, onda seno</td><td>⚡ Gluconato Ca²⁺ IV urgente + bicarbonato + glucosa+insulina</td></tr>
 </table>
@@ -539,12 +554,12 @@ b.hl{color:var(--text)}
 <div class="card card-red" id="comp-edema">
 <div class="card-head" onclick="toggleCard('comp-edema')">🧠 Edema cerebral — La complicación más temida <span class="chevron">▼</span></div>
 <div class="card-body">
-<div class="alert alert-red"><b>Más frecuente en adultos jóvenes.</b> Mortalidad 20–40%. Buscar activamente durante el tratamiento.</div>
+<div class="alert alert-red"><b>Raro en adultos (&lt;0.1 % de las crisis), con mortalidad cercana al 30 %.</b> Ante cualquier cambio neurológico durante el tratamiento, pedir neuroimagen pronto.</div>
 <table style="margin-top:10px">
 <tr><th>Aspecto</th><th>Detalle</th></tr>
 <tr><td><b>Factores de riesgo</b></td><td>Corrección rápida de hiperglucemia, hipotensión, uso de bicarbonato, pCO₂ muy baja</td></tr>
 <tr><td><b>Síntomas de alarma</b></td><td>Cefalea intensa, deterioro neurológico DURANTE tratamiento, bradicardia + HTA, cambios pupilares</td></tr>
-<tr><td><b>Tratamiento</b></td><td>Manitol 1 g/kg IV · SSN hipertónica 3% · Cabecera 30° · Restricción hídrica · UCI</td></tr>
+<tr><td><b>Tratamiento</b></td><td>Manitol 1 g/kg IV · SSN hipertónica 3% · Cabecera 30° · Restricción hídrica · UCI · ventilación mecánica si la requiere</td></tr>
 <tr><td><b>Prevención</b></td><td>No bajar glucemia &gt;75 mg/dL/h · No usar bicarbonato rutinariamente · Corrección gradual de osmolaridad</td></tr>
 </table>
 </div>
@@ -566,11 +581,13 @@ b.hl{color:var(--text)}
 <div class="card-body">
 <table>
 <tr><th>Complicación</th><th>Prevención / Tratamiento</th></tr>
-<tr><td><b>Hipokalemia</b></td><td>Monitoreo K⁺ c/2h · Reposición proactiva según protocolo</td></tr>
-<tr><td><b>Hipoglucemia</b></td><td>No suspender abruptamente insulina IV · Agregar DAD antes de llegar a 250/300</td></tr>
-<tr><td><b>Hipernatremia</b></td><td>Calcular Na corregido · Usar SSN 0.45% si Na alto</td></tr>
-<tr><td><b>Hipofosfatemia</b></td><td>Reponer solo si &lt;1 mg/dL o disfunción cardiorrespiratoria. No rutinaria.</td></tr>
+<tr><td><b>Hipokalemia</b></td><td>K⁺ a las 2 h de iniciar insulina y luego c/4h · Reposición proactiva según protocolo</td></tr>
+<tr><td><b>Hipoglucemia</b></td><td>Al bajar de 250 mg/dL: dextrosa 5–10% e insulina a 0.05 U/kg/h · Glucemia c/1–2h</td></tr>
+<tr><td><b>Hipernatremia</b></td><td>Vigilar Na y osmolalidad · SSN 0.45% solo si la osmolalidad no baja</td></tr>
+<tr><td><b>Hipofosfatemia</b></td><td>No rutinaria. Reponer si es &lt;1.0 mmol/L (≈3.1 mg/dL) con debilidad muscular o compromiso respiratorio o cardíaco.</td></tr>
 <tr><td><b>Trombosis venosa</b></td><td>Profilaxis HBPM en todos salvo contraindicación (alta viscosidad en EHH)</td></tr>
+<tr><td><b>Lesión renal aguda</b></td><td>Cerca de la mitad de los adultos ingresados · Suele revertir con hidratación · Función renal diaria</td></tr>
+<tr><td><b>Desmielinización osmótica</b></td><td>Evitar cambios bruscos: osmolalidad 3–8 mOsm/kg/h y Na no más de 10 mEq/L en 24 h</td></tr>
 <tr><td><b>Acidosis hiperclorémica</b></td><td>Esperable con SSN 0.9% excesivo. Si AG se normaliza: cetosis resuelta aunque HCO₃ bajo.</td></tr>
 </table>
 </div>
@@ -686,7 +703,7 @@ function calcNa() {
   const glc = +document.getElementById('na-glc').value||0;
   const corr = +(na + 1.6*(glc-100)/100).toFixed(1);
   document.getElementById('na-corr').textContent = corr;
-  let interp = corr < 135 ? 'Hiponatremia' : corr <= 145 ? 'Na normal → SSN 0.9%' : corr <= 150 ? 'Leve ↑ → SSN 0.45%' : '⚠️ Alto → SSN 0.45%';
+  let interp = corr < 135 ? 'Hiponatremia → isotónico' : corr <= 145 ? 'Normal → isotónico' : '⚠️ Alto → isotónico; SSN 0.45% solo si la osmolalidad no baja';
   document.getElementById('na-interp2').textContent = interp;
 }
 
@@ -743,7 +760,7 @@ const allQuizzes = [
     correct:1, feedback:"La clave es que en EHH existe suficiente insulina residual para inhibir la lipolisis y cetogénesis, pero no para controlar la hiperglucemia. En CAD, el déficit insulínico permite la formación masiva de cuerpos cetónicos." },
   { q:"¿Cuál de los siguientes desencadenantes es el MÁS FRECUENTE de CAD?",
     opts:["Omisión de insulina","Infección (principalmente respiratoria y urinaria)","Infarto agudo de miocardio","Uso de corticoides"],
-    correct:1, feedback:"La infección es el desencadenante más frecuente (~40% de casos), seguida de la omisión o ajuste inadecuado de insulina. El IAM es menos frecuente pero debe buscarse activamente con ECG, especialmente en diabéticos tipo 2." },
+    correct:1, feedback:"La infección es el desencadenante más frecuente en el mundo (14–58% de los casos), seguida de la omisión o ajuste inadecuado de insulina. El IAM es menos frecuente pero debe buscarse activamente con ECG, especialmente en diabéticos tipo 2." },
   { q:"Un diabético tipo 1 tiene: glucemia 290 mg/dL, pH 7.28, HCO₃ 15, β-OHB 4.2 mmol/L, alerta. ¿Qué grado de CAD es?",
     opts:["CAD leve","CAD moderada","CAD grave","No es CAD, es EHH"],
     correct:0, feedback:"CAD LEVE: pH 7.25–7.30, HCO₃ 15–<18, β-OHB ≤6 y paciente alerta. El consenso 2024 recomienda manejarla con análogo rápido SC c/1–2 h en sala, sin necesidad de infusión IV." },
@@ -768,10 +785,10 @@ const allQuizzes = [
     correct:1, feedback:"En EHH la expansión de volumen redistribuye la glucosa y puede bajar la glucemia 100–200 mg/dL sin insulina. Además, con los déficits de 8–15L y la hiperglucemia extrema, los fluidos son la prioridad absoluta inicial." },
   { q:"¿Cuándo se debe agregar solución glucosada (DAD 5%) en el manejo de CAD?",
     opts:["Cuando pH > 7.25","Cuando HCO₃ > 15 mEq/L","Cuando glucemia < 250 mg/dL","Cuando el paciente solicite alimentación"],
-    correct:2, feedback:"Con glucemia < 250 mg/dL se agrega dextrosa 5–10% pero NO se suspende la insulina IV. El objetivo es mantener glucemia alrededor de 200 mg/dL hasta que el β-OHB baje de 0.6 mmol/L y el pH sea ≥7.30 (o HCO₃ ≥18)." },
+    correct:2, feedback:"Con glucemia < 250 mg/dL se agrega dextrosa 5–10% y la infusión se baja a 0.05 U/kg/h, sin suspenderla. El objetivo es mantener glucemia alrededor de 200 mg/dL hasta que el β-OHB baje de 0.6 mmol/L y el pH sea ≥7.30 (o HCO₃ ≥18)." },
   { q:"Paciente con CAD, Na⁺ medido 125 mEq/L, glucemia 700 mg/dL. ¿Cuál es el Na corregido aproximado y qué fluido corresponde?",
     opts:["Na corr. ~119 mEq/L → SSN 0.9%","Na corr. ~135 mEq/L → SSN 0.9%","Na corr. ~141 mEq/L → SSN 0.9% o 0.45%","Na corr. ~150 mEq/L → SSN 0.45%"],
-    correct:1, feedback:"Na corregido = 125 + 1.6×(700-100)/100 = 125 + 9.6 ≈ 134.6, aproximadamente 135 mEq/L. Con Na corregido normal, corresponde SSN 0.9% y reevaluación seriada según estado hemodinámico y sodio corregido." },
+    correct:1, feedback:"Na corregido = 125 + 1.6×(700-100)/100 = 125 + 9.6 ≈ 134.6, aproximadamente 135 mEq/L. Corresponde cristaloide isotónico y reevaluación seriada. La SSN 0.45% se reserva para cuando la osmolalidad no baja pese a fluidos e insulina adecuados." },
   { q:"¿Cuál es la dosis estándar de insulina regular IV para iniciar tratamiento de CAD grave según el consenso 2024?",
     opts:["Bolo de 0.1 U/kg seguido de 0.1 U/kg/h","0.1 U/kg/h en infusión continua sin bolo","0.05 U/kg/h en infusión continua","Bolo de 10 U seguido de 2 U/h fija"],
     correct:1, feedback:"El consenso 2024 recomienda 0.1 U/kg/h en infusión continua SIN bolo en CAD grave. En EHH la dosis es 0.05 U/kg/h, y en CAD leve o moderada no complicada se prefiere el análogo rápido SC." },
@@ -779,8 +796,8 @@ const allQuizzes = [
     opts:["Inmediatamente después de la inyección SC","A las 8:30 AM (30 minutos después)","Entre las 9:00–10:00 AM (1–2 horas después)","A las 14:00 (6 horas después)"],
     correct:2, feedback:"La insulina glargina SC tarda 1–2 horas en comenzar a actuar. Suspender la infusión IV antes crea una ventana sin cobertura insulínica que puede precipitar recaída cetoacidótica. Siempre solapar 1–2 horas." },
   { q:"¿Cuál es la meta de glucemia durante el tratamiento de mantenimiento en EHH (hasta resolución)?",
-    opts:["80–140 mg/dL","140–200 mg/dL","250–300 mg/dL","300–400 mg/dL"],
-    correct:2, feedback:"En EHH se mantiene glucemia en 250–300 mg/dL hasta que la osmolaridad sea normal y el estado de conciencia se haya recuperado. Bajar más agresivamente aumenta el riesgo de edema cerebral osmótico." }
+    opts:["80–140 mg/dL","140–180 mg/dL","200–250 mg/dL","300–400 mg/dL"],
+    correct:2, feedback:"En EHH se mantiene la glucemia en 200–250 mg/dL hasta que la osmolaridad sea normal y el estado de conciencia se haya recuperado. Bajar más agresivamente aumenta el riesgo de edema cerebral osmótico." }
 ],
 
 // QUIZ 3 — Potasio y complicaciones
@@ -792,11 +809,11 @@ const allQuizzes = [
     opts:["Porque la hiperglucemia retiene K⁺ en el riñón","Porque la acidosis desplaza K⁺ del compartimento intracelular al extracelular","Porque la insulina no ha actuado aún y el K⁺ está en el extracelular","Porque la deshidratación concentra el K⁺ sérico"],
     correct:1, feedback:"La acidosis metabólica provoca intercambio de H⁺ por K⁺ a nivel celular: por cada 0.1 de descenso en pH, el K⁺ sérico sube ~0.6 mEq/L. Así, con pH 7.0 el K⁺ sérico podría estar 1.2 mEq/L más alto que el K⁺ corporal real." },
   { q:"K⁺ = 4.2 mEq/L al ingreso de CAD. ¿Cuál es la conducta correcta respecto al potasio?",
-    opts:["No agregar K⁺ porque está normal","Agregar 20–30 mEq/L de KCl al suero e iniciar insulina","Esperar resultado de K⁺ urinario antes de reponer","Administrar bolo IV de 40 mEq de KCl en 30 min"],
-    correct:1, feedback:"Con K⁺ 3.5–5.0 mEq/L: iniciar insulina Y agregar K⁺ al suero (20–30 mEq/L), porque la insulina lo bajará. Agregar K⁺ proactivamente previene la hipokalemia que ocurrirá con el tratamiento." },
-  { q:"¿Cuál es la complicación más temida del tratamiento de CAD en adultos jóvenes?",
+    opts:["No agregar K⁺ porque está normal","Agregar KCl a cada litro de suero e iniciar insulina","Esperar resultado de K⁺ urinario antes de reponer","Administrar bolo IV de 40 mEq de KCl en 30 min"],
+    correct:1, feedback:"Con K⁺ 3.5–5.0 mEq/L: iniciar insulina Y agregar K⁺ al suero (10–20 mEq por litro, 20–30 si hace falta), porque la insulina lo bajará. Agregar K⁺ proactivamente previene la hipokalemia que ocurrirá con el tratamiento." },
+  { q:"¿Cuál es la complicación neurológica más temida del tratamiento de CAD?",
     opts:["Hiperkalemia rebote","Edema cerebral","Trombosis de senos venosos","Pancreatitis aguda"],
-    correct:1, feedback:"El edema cerebral es la complicación más grave, con mortalidad 20–40%. Se produce por corrección demasiado rápida de la hiperglucemia y la osmolaridad. Los síntomas durante el tratamiento (cefalea intensa, deterioro neurológico) deben alertar de inmediato." },
+    correct:1, feedback:"El edema cerebral es raro en adultos (<0.1 %), pero su mortalidad ronda el 30 %. Se asocia a cambios rápidos de la osmolalidad. Los síntomas durante el tratamiento (cefalea intensa, deterioro neurológico) deben alertar de inmediato." },
   { q:"¿Qué tratamiento se administra de PRIMERA LÍNEA ante edema cerebral por CAD?",
     opts:["Dexametasona IV 8 mg","Manitol 1 g/kg IV o solución salina hipertónica 3%","Furosemida IV para eliminar agua libre","Suspender fluidos y dar solo insulina"],
     correct:1, feedback:"Manitol 1 g/kg IV (o SSN hipertónica 3%) es el tratamiento de elección para edema cerebral en CAD. La dexametasona no está indicada. Se debe también elevar la cabecera 30°, restringir fluidos y trasladar a UCI." },
@@ -808,7 +825,7 @@ const allQuizzes = [
     correct:2, feedback:"La hiperviscosidad en EHH (y en CAD grave) aumenta el riesgo de trombosis venosa. La profilaxis con HBPM se indica en todos los pacientes con EHH y en CAD grave salvo contraindicación." },
   { q:"¿Cuál de los siguientes electrolitos NO se repone rutinariamente en CAD, solo si hay valores muy bajos o disfunción orgánica?",
     opts:["Potasio","Sodio","Fósforo","Magnesio"],
-    correct:2, feedback:"El fósforo (fosfato) se depleciona en CAD, pero su reposición rutinaria no ha demostrado beneficio clínico. Solo se repone si el fosfato sérico es < 1 mg/dL (consenso 2024: < 1.0 mmol/L) o hay disfunción cardíaca o respiratoria relacionada. El K⁺ sí se repone rutinariamente." }
+    correct:2, feedback:"El fósforo (fosfato) se depleciona en CAD, pero su reposición rutinaria no ha demostrado beneficio clínico. Solo se repone si es < 1.0 mmol/L (≈3.1 mg/dL) y hay debilidad muscular o compromiso respiratorio o cardíaco. El K⁺ sí se repone rutinariamente." }
 ]
 
 ];
