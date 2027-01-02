@@ -819,7 +819,7 @@ footer a{color:var(--accent)}
 
   <section id="v2-resumen">
     <h3>Resumen</h3>
-    <p class="lead">Caso guía: paciente de 70 kg, pH 7,1, glucosa 480 mg/dL y cetonas elevadas. El manejo se ordena en <b>líquidos → potasio → insulina → bicarbonato</b>, e incluye los 3 criterios de resolución y la transición a insulina subcutánea.</p>
+    <p class="lead">Caso guía: paciente de 70 kg, pH 7,1, glucosa 480 mg/dL y cetonas elevadas. El manejo se ordena en <b>líquidos → potasio → insulina → bicarbonato</b>, e incluye los criterios de resolución y la transición a insulina subcutánea.</p>
     <p>Mensajes centrales: medir el potasio <strong>antes de la primera unidad de insulina</strong>; cuando la glucosa baja, <strong>no apagar la insulina, agregar dextrosa</strong>; y la glucosa <strong>no</strong> es criterio de resolución.</p>
   </section>
 
@@ -923,9 +923,9 @@ footer a{color:var(--accent)}
           <li>Solo si <b>pH &lt; 7,0</b>: <span class="dose">100 mEq en 400 mL de agua</span> en 2 h + <span class="dose">20 mEq de K⁺</span>.</li>
           <li>Por qué tan poco: empeora la hipopotasemia, produce acidosis paradójica en SNC y no acelera la resolución.</li>
         </ul></li>
-      <li class="step"><span class="num">5</span><h4>¿Resuelta? 3 criterios</h4>
+      <li class="step"><span class="num">5</span><h4>¿Resuelta?</h4>
         <ul>
-          <li><b>pH ≥ 7,3</b> · <b>HCO₃ ≥ 15</b> · <b>β-OHB &lt; 0,6 mmol/L</b>.</li>
+          <li><b>β-OHB &lt; 0,6 mmol/L</b> y además <b>pH venoso ≥ 7,3</b> o <b>HCO₃ ≥ 18 mEq/L</b>.</li>
           <li>La glucosa <b>no está en la lista</b>.</li>
         </ul></li>
       <li class="step"><span class="num">→</span><h4>Paso a subcutánea</h4>
@@ -970,7 +970,7 @@ footer a{color:var(--accent)}
       <div class="vd"><span class="tag crit">Precaución</span><p><b>Volumen en cardiópatas y ERC:</b> el ritmo de 500–1000 mL/h es para un adulto sin comorbilidad. En IC o ERC, bolos más pequeños y reevaluación frecuente.</p></div>
       <div class="vd"><span class="tag crit">Precaución</span><p><b>Edema cerebral:</b> más frecuente en adultos jóvenes. Cefalea, deterioro de conciencia o bradicardia durante el tratamiento: manitol 0,5–1 g/kg o salina hipertónica. Evitar caídas de glucosa &gt; 100 mg/dL/h y de osmolaridad &gt; 3 mOsm/kg/h.</p></div>
     </div>
-    <div class="callout"><strong>Perla de turno:</strong> si la glucosa no baja al menos 50 mg/dL en la primera hora, revisa primero la hidratación y la vía de la bomba; si están bien, duplica la infusión de insulina.</div>
+    <div class="callout"><strong>Perla de turno:</strong> si la glucosa no baja al menos 50 mg/dL en la primera hora, revisa primero la hidratación, la bomba y la vía. Si están bien, sube la infusión de a 1 U/h hasta lograr la meta (JBDS): cetonas −0,5 mmol/L/h, bicarbonato +3 mmol/L/h o glucosa −54 mg/dL/h.</div>
   </section>
 
   <section id="v2-calc">
@@ -1599,7 +1599,7 @@ const QUIZ = {
      o:["Suspender la insulina","Pasar a insulina SC","Mantener la insulina y aumentar la dextrosa","Bolo de bicarbonato"], a:2,
      e:"La acidosis no se ha resuelto. La insulina sigue (≈ 0,05 U/kg/h) y la glucosa se sostiene con dextrosa."},
     {q:"¿Cuál NO es criterio de resolución de CAD según el consenso 2024?",
-     o:["pH ≥ 7,3","HCO₃ ≥ 15 mEq/L","β-OHB < 0,6 mmol/L","Glucosa < 200 mg/dL"], a:3,
+     o:["pH ≥ 7,3","HCO₃ ≥ 18 mEq/L","β-OHB < 0,6 mmol/L","Glucosa < 200 mg/dL"], a:3,
      e:"La glucosa se corrige mucho antes que la cetosis; no define resolución."},
     {q:"Paciente en tratamiento con empagliflozina: pH 7,15, β-OHB 5,2 mmol/L, glucosa 190 mg/dL. ¿Qué es lo más adecuado?",
      o:["Descartar CAD porque la glucosa es < 250","CAD euglucémica: insulina + dextrosa desde el inicio","Solo hidratación","Bicarbonato y observar"], a:1,
